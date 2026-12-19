@@ -1,67 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-19T01:33:01+01:00",
+ "mis_a_jour": "2026-12-19T14:08:15+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb451500-grand_ecran_chapelle",
-   "tmdb_id": 451500,
-   "titre": "Santa & Cie",
-   "cinema": "grand_ecran_chapelle",
-   "cinema_nom": "Grand Écran",
-   "letterboxd": "https://letterboxd.com/tmdb/451500/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "42ab09cf3aac",
-    "debut": "2026-12-19T13:45:00+01:00",
-    "fin_estimee": "2026-12-19T15:35:00+01:00",
-    "debut_texte": "sam. 19/12 13:45",
-    "fin_texte": "15:35",
-    "version": "VO française"
-   },
-   "autres_seances": [],
-   "notes": "Grand Écran — Fin estimée : 15:35\nSéance : sam. 19/12 13:45 (VO française)\nClé : tmdb451500-grand_ecran_chapelle"
-  },
-  {
-   "cle": "tmdb47620-cinematographe",
-   "tmdb_id": 47620,
-   "titre": "Poison",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47620/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "d7f9b4481cbb",
-    "debut": "2026-12-19T14:00:00+01:00",
-    "fin_estimee": "2026-12-19T15:40:00+01:00",
-    "debut_texte": "sam. 19/12 14:00",
-    "fin_texte": "15:40",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 20/12 20:45 (VO)",
-    "lun. 21/12 15:45 (VO)",
-    "jeu. 24/12 14:00 (VO)",
-    "sam. 26/12 18:30 (VO)",
-    "dim. 27/12 16:00 (VO)",
-    "mar. 29/12 20:45 (VO)",
-    "mer. 30/12 19:00 (VO)",
-    "jeu. 31/12 16:30 (VO)",
-    "ven. 01/01 20:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 15:40\nSéance : sam. 19/12 14:00 (VO)\nAutres séances : dim. 20/12 20:45 (VO), lun. 21/12 15:45 (VO), jeu. 24/12 14:00 (VO), sam. 26/12 18:30 (VO), dim. 27/12 16:00 (VO), mar. 29/12 20:45 (VO), mer. 30/12 19:00 (VO), jeu. 31/12 16:30 (VO), ven. 01/01 20:45 (VO)\nClé : tmdb47620-cinematographe"
-  },
   {
    "cle": "tmdb961-cinematographe",
    "tmdb_id": 961,
@@ -817,6 +757,40 @@
    "notes": "Le Cinématographe — Fin estimée : 23:20\nSéance : dim. 20/12 20:15 (VO)\nAutres séances : mar. 22/12 13:30 (VO), sam. 26/12 20:15 (VO), mar. 29/12 20:15 (VO)\nClé : tmdb949-cinematographe"
   },
   {
+   "cle": "tmdb47620-cinematographe",
+   "tmdb_id": 47620,
+   "titre": "Poison",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47620/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "6350767ef81c",
+    "debut": "2026-12-20T20:45:00+01:00",
+    "fin_estimee": "2026-12-20T22:25:00+01:00",
+    "debut_texte": "dim. 20/12 20:45",
+    "fin_texte": "22:25",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "lun. 21/12 15:45 (VO)",
+    "jeu. 24/12 14:00 (VO)",
+    "sam. 26/12 18:30 (VO)",
+    "dim. 27/12 16:00 (VO)",
+    "mar. 29/12 20:45 (VO)",
+    "mer. 30/12 19:00 (VO)",
+    "jeu. 31/12 16:30 (VO)",
+    "ven. 01/01 20:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : dim. 20/12 20:45 (VO)\nAutres séances : lun. 21/12 15:45 (VO), jeu. 24/12 14:00 (VO), sam. 26/12 18:30 (VO), dim. 27/12 16:00 (VO), mar. 29/12 20:45 (VO), mer. 30/12 19:00 (VO), jeu. 31/12 16:30 (VO), ven. 01/01 20:45 (VO)\nClé : tmdb47620-cinematographe"
+  },
+  {
    "cle": "tmdb10757-pathe_atlantis",
    "tmdb_id": 10757,
    "titre": "La Famille indienne",
@@ -1528,10 +1502,6 @@
    "titre": "Safe"
   },
   {
-   "tmdb_id": 451500,
-   "titre": "Santa & Cie"
-  },
-  {
    "tmdb_id": 1567605,
    "titre": "Scrooge"
   },
@@ -1580,5 +1550,5 @@
    "titre": "Zébulon, le dragon"
   }
  ],
- "ids_a_l_affiche": ",22968,1300926,880,32117,1084728,1003596,21032,1538497,34474,1613021,1061821,289,1421967,1568223,11299,1001139,13320,1084814,1170608,755881,12493,1378791,1437696,4978,1782614,1510333,949,1300968,1193614,1455247,1260649,1502759,1418998,1145110,21135,31527,11293,1422041,47117,10757,42943,52989,284,1585,429,1117898,4935,28978,943042,961,1777575,31203,46326,946,677558,1563891,1887,1670563,559525,1400336,1381273,47620,64758,1607826,32646,451500,1567605,875,1923,1430815,137,1480672,1078446,1421903,891621,791523,1765072,570701,"
+ "ids_a_l_affiche": ",22968,1300926,880,32117,1084728,1003596,21032,1538497,34474,1613021,1061821,289,1421967,1568223,11299,1001139,13320,1084814,1170608,755881,12493,1378791,1437696,4978,1782614,1510333,949,1300968,1193614,1455247,1260649,1502759,1418998,1145110,21135,31527,11293,1422041,47117,10757,42943,52989,284,1585,429,1117898,4935,28978,943042,961,1777575,31203,46326,946,677558,1563891,1887,1670563,559525,1400336,1381273,47620,64758,1607826,32646,1567605,875,1923,1430815,137,1480672,1078446,1421903,891621,791523,1765072,570701,"
 }
