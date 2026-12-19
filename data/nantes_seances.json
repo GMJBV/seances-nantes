@@ -1,6 +1,6 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-19T01:11:39+01:00",
+ "mis_a_jour": "2026-12-19T01:33:01+01:00",
  "horizon": {
   "debut": "2026-12-19",
   "fin": "2027-01-01"
@@ -9,43 +9,43 @@
  "statut_sources": {
   "pathe_nantes": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 228,
    "erreur": null
   },
   "pathe_atlantis": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 334,
    "erreur": null
   },
   "katorza": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 108,
    "erreur": null
   },
   "cineville_saint_sebastien": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 172,
    "erreur": null
   },
   "cine_pole_sud": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
-   "nb_seances": 206,
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
+   "nb_seances": 188,
    "erreur": null
   },
   "grand_ecran_chapelle": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 115,
    "erreur": null
   },
   "cinematographe": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-19T01:11:39+01:00",
+   "derniere_reussite": "2026-12-19T01:33:01+01:00",
    "nb_seances": 173,
    "erreur": null
   }
@@ -3728,7 +3728,7 @@
       "evenement": null,
       "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible,Internal.Data.AlmostSoldOut&perfd=20261219&perft=16:35"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=16:35"
      },
      {
       "id": "e8daad6ff6ba",
@@ -6411,32 +6411,6 @@
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:50"
      },
      {
-      "id": "df77506cc37d",
-      "debut": "2026-12-19T15:45:00+01:00",
-      "fin_estimee": "2026-12-19T17:32:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=15:45"
-     },
-     {
-      "id": "843f957d780f",
-      "debut": "2026-12-19T20:25:00+01:00",
-      "fin_estimee": "2026-12-19T22:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=20:25"
-     },
-     {
       "id": "20e9376750f9",
       "debut": "2026-12-20T10:50:00+01:00",
       "fin_estimee": "2026-12-20T12:37:00+01:00",
@@ -6448,19 +6422,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=10:50"
-     },
-     {
-      "id": "7e6165622139",
-      "debut": "2026-12-20T15:45:00+01:00",
-      "fin_estimee": "2026-12-20T17:32:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=15:45"
      },
      {
       "id": "59b378f867ee",
@@ -6476,19 +6437,6 @@
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=20:25"
      },
      {
-      "id": "3fc788156afd",
-      "debut": "2026-12-20T22:25:00+01:00",
-      "fin_estimee": "2026-12-21T00:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "nuit",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=22:25"
-     },
-     {
       "id": "b3bf5c9cdf1b",
       "debut": "2026-12-21T10:50:00+01:00",
       "fin_estimee": "2026-12-21T12:37:00+01:00",
@@ -6500,32 +6448,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=10:50"
-     },
-     {
-      "id": "3f5a45c4640c",
-      "debut": "2026-12-21T15:45:00+01:00",
-      "fin_estimee": "2026-12-21T17:32:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=15:45"
-     },
-     {
-      "id": "beecd00e8515",
-      "debut": "2026-12-21T20:25:00+01:00",
-      "fin_estimee": "2026-12-21T22:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=20:25"
      },
      {
       "id": "9f0937bf1b3d",
@@ -8492,19 +8414,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000038378&tags=Localization.Language.French,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261220&perft=15:35"
-     },
-     {
-      "id": "f1a1c025bc6c",
-      "debut": "2026-12-20T20:15:00+01:00",
-      "fin_estimee": "2026-12-20T22:00:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000038378&tags=Localization.Language.French,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261220&perft=20:15"
      },
      {
       "id": "db2f45f7f6dc",
@@ -12998,11 +12907,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261219&perft=15:35"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=15:35"
      },
      {
       "id": "35e0c6b9cae6",
@@ -13013,11 +12920,9 @@
       "tranche": "soiree",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261219&perft=18:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=18:50"
      },
      {
       "id": "76308fbf5a5b",
@@ -13056,11 +12961,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261220&perft=15:35"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=15:35"
      },
      {
       "id": "7016154504c9",
@@ -13071,11 +12974,9 @@
       "tranche": "soiree",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261220&perft=18:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=18:50"
      },
      {
       "id": "20b0ee34f3e3",
@@ -13114,11 +13015,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261221&perft=15:35"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=15:35"
      },
      {
       "id": "8f6a6648043f",
@@ -13129,11 +13028,9 @@
       "tranche": "soiree",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261221&perft=18:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=18:50"
      },
      {
       "id": "5962f1c3a554",
@@ -13809,32 +13706,6 @@
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:50"
      },
      {
-      "id": "fa7416904c3e",
-      "debut": "2026-12-19T13:40:00+01:00",
-      "fin_estimee": "2026-12-19T15:22:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=13:40"
-     },
-     {
-      "id": "ece9620de65b",
-      "debut": "2026-12-19T22:30:00+01:00",
-      "fin_estimee": "2026-12-20T00:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "nuit",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=22:30"
-     },
-     {
       "id": "c647df07e6da",
       "debut": "2026-12-20T10:50:00+01:00",
       "fin_estimee": "2026-12-20T12:32:00+01:00",
@@ -13846,19 +13717,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=10:50"
-     },
-     {
-      "id": "30bae500f599",
-      "debut": "2026-12-20T13:40:00+01:00",
-      "fin_estimee": "2026-12-20T15:22:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=13:40"
      },
      {
       "id": "be958c75b488",
@@ -13885,32 +13743,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=10:50"
-     },
-     {
-      "id": "502cad943c9d",
-      "debut": "2026-12-21T13:40:00+01:00",
-      "fin_estimee": "2026-12-21T15:22:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=13:40"
-     },
-     {
-      "id": "9335a3345417",
-      "debut": "2026-12-21T22:30:00+01:00",
-      "fin_estimee": "2026-12-22T00:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "nuit",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000022995&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=22:30"
      },
      {
       "id": "866a9566346a",
@@ -16650,11 +16482,9 @@
       "tranche": "matin",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:50"
      },
      {
       "id": "cb3980278604",
@@ -16691,11 +16521,9 @@
       "tranche": "matin",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261220&perft=10:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=10:50"
      },
      {
       "id": "d69c94b01c0c",
@@ -16732,11 +16560,9 @@
       "tranche": "matin",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261221&perft=10:50"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.275256&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=10:50"
      },
      {
       "id": "65563a9130d0",
@@ -17735,24 +17561,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261219&perft=13:15"
-     },
-     {
-      "id": "dd50937b9477",
-      "debut": "2026-12-19T17:55:00+01:00",
-      "fin_estimee": "2026-12-19T19:55:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
       "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=17:55"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=13:15"
      },
      {
       "id": "a94214972144",
@@ -17778,24 +17589,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261220&perft=13:15"
-     },
-     {
-      "id": "1c90d8698cd3",
-      "debut": "2026-12-20T17:55:00+01:00",
-      "fin_estimee": "2026-12-20T19:55:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
       "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=17:55"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=13:15"
      },
      {
       "id": "69648e2e78bf",
@@ -17838,24 +17634,9 @@
       "tranche": "apres_midi",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261221&perft=13:15"
-     },
-     {
-      "id": "2b6ac7c713e3",
-      "debut": "2026-12-21T17:55:00+01:00",
-      "fin_estimee": "2026-12-21T19:55:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
       "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=17:55"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000016814&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=13:15"
      },
      {
       "id": "d264a04b4f48",
@@ -19447,11 +19228,9 @@
       "tranche": "nuit",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261219&perft=22:05"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261219&perft=22:05"
      },
      {
       "id": "81c287690fdb",
@@ -19462,11 +19241,9 @@
       "tranche": "nuit",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261220&perft=22:05"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261220&perft=22:05"
      },
      {
       "id": "df20afefc386",
@@ -19477,11 +19254,9 @@
       "tranche": "nuit",
       "tags": [],
       "evenement": null,
-      "formats": [
-       "Laser"
-      ],
+      "formats": [],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261221&perft=22:05"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312651&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261221&perft=22:05"
      },
      {
       "id": "37be2f7bb990",
@@ -19962,19 +19737,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "e6801c206359",
-      "debut": "2026-12-19T10:45:00+01:00",
-      "fin_estimee": "2026-12-19T13:12:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "matin",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.296439&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261219&perft=10:45"
-     },
-     {
       "id": "00ae815c5f6d",
       "debut": "2026-12-19T15:00:00+01:00",
       "fin_estimee": "2026-12-19T17:27:00+01:00",
@@ -20001,19 +19763,6 @@
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.296439&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261219&perft=18:30"
      },
      {
-      "id": "45f59dc79a47",
-      "debut": "2026-12-20T10:45:00+01:00",
-      "fin_estimee": "2026-12-20T13:12:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "matin",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.296439&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261220&perft=10:45"
-     },
-     {
       "id": "ed0f7ec7aef7",
       "debut": "2026-12-20T15:00:00+01:00",
       "fin_estimee": "2026-12-20T17:27:00+01:00",
@@ -20038,19 +19787,6 @@
       "formats": [],
       "cinepass": false,
       "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.296439&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261220&perft=17:40"
-     },
-     {
-      "id": "1bc77826f5fe",
-      "debut": "2026-12-21T10:45:00+01:00",
-      "fin_estimee": "2026-12-21T13:12:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "matin",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.296439&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261221&perft=10:45"
      },
      {
       "id": "a99be7f2a7d2",
