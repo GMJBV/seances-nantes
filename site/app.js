@@ -14,6 +14,8 @@ const LIBELLES_TAGS = { preview: "Avant-première", rediff: "Reprise", evenement
 const JOURS_COURTS = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
 const MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
 const SEMAINE = "semaine";
+// Cinémas signalés par un tag sur la fiche repliée (clé -> libellé court)
+const CINEMAS_TAGUES = { pathe_nantes: "Pathé Nantes", cinematographe: "Cinématographe" };
 
 // ------------------------------------------------------------------ stockage local (toujours protégé)
 
@@ -46,6 +48,7 @@ const etat = {
   watchlist: new Set(),
   filmCible: null,          // ID TMDB (chaîne) si ?film=
   ordreCinemas: [],
+  ouverts: new Set(),       // fiches dont les horaires sont dépliés (le temps de la visite)
 };
 
 // ------------------------------------------------------------------ utilitaires
@@ -297,14 +300,25 @@ function elementFilm({ film, salles }) {
                  width: "112", height: "168", referrerpolicy: "no-referrer" })
     : h("div", { class: "affiche affiche--vide", "aria-hidden": "true" }, "🎬");
 
-  return h("article", { class: `film${dansListe ? " film--liste" : ""}`, id: `film-${film.cle}` },
+  // Horaires repliés par défaut : un clic sur le titre les déplie (toujours dépliés avec ?film=)
+  const ouvert = !!etat.filmCible || etat.ouverts.has(film.cle);
+  const idHoraires = `horaires-${film.cle}`;
+  const nbSeances = salles.reduce((n, [, l]) => n + l.length, 0);
+  const resume = `${nbSeances} séance${nbSeances > 1 ? "s" : ""} · ${salles.length} cinéma${salles.length > 1 ? "s" : ""}`;
+  const cinemasTagues = salles.map(([c]) => c).filter((c) => CINEMAS_TAGUES[c]);
+
+  return h("article", { class: `film${dansListe ? " film--liste" : ""}${ouvert ? " film--ouvert" : ""}`, id: `film-${film.cle}` },
     affiche,
     h("div", { class: "film__corps" },
       h("h2", { class: "film__titre" },
-        film.letterboxd ? h("a", { href: film.letterboxd, target: "_blank", rel: "noopener" }, film.titre) : film.titre),
+        h("button", {
+          type: "button", class: "film__bascule", "aria-expanded": String(ouvert), "aria-controls": idHoraires,
+          onclick: (e) => basculerHoraires(film.cle, e.currentTarget),
+        }, film.titre, h("span", { class: "film__resume" }, resume))),
       meta ? h("p", { class: "film__meta" }, meta) : null,
       h("div", { class: "film__badges" },
         dansListe ? h("span", { class: "badge badge--liste" }, "⭐ Dans ma liste") : null,
+        cinemasTagues.map((c) => h("span", { class: `badge badge--salle badge--${c}` }, CINEMAS_TAGUES[c])),
         [...tags].map(([t, texte]) => h("span", { class: `badge badge--${t}` }, texte))),
       film.synopsis ? h("details", { class: "synopsis" }, h("summary", {}, "Synopsis"), h("p", {}, film.synopsis)) : null,
       h("div", { class: "film__actions" },
@@ -315,8 +329,17 @@ function elementFilm({ film, salles }) {
         }, dansListe ? "★ Retirer de ma liste" : "☆ Ajouter à ma liste") : null,
         etat.filmCible ? null : h("button", { type: "button", class: "action", onclick: () => masquer(film.cle) }, "Masquer ce film")),
     ),
-    h("div", { class: "horaires" }, salles.map(([c, l]) => elementSalle(c, l))),
+    h("div", { class: "horaires", id: idHoraires, hidden: !ouvert }, salles.map(([c, l]) => elementSalle(c, l))),
   );
+}
+
+/** Déplie / replie les horaires d'une fiche sans tout redessiner. */
+function basculerHoraires(cle, bouton) {
+  const ouvert = !etat.ouverts.has(cle);
+  if (ouvert) etat.ouverts.add(cle); else etat.ouverts.delete(cle);
+  bouton.setAttribute("aria-expanded", String(ouvert));
+  document.getElementById(`horaires-${cle}`).hidden = !ouvert;
+  bouton.closest(".film").classList.toggle("film--ouvert", ouvert);
 }
 
 // ------------------------------------------------------------------ rendu : alertes, compteurs, contenu
