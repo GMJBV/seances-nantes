@@ -1,0 +1,96 @@
+{
+  "verifie_le": "2026-12-19T00:35:03+01:00",
+  "salles": {
+    "pathe_nantes": {
+      "nom": "Pathé Nantes",
+      "code_allocine": "P0196",
+      "libelle_allocine": "Pathé Nantes Centre ville",
+      "adresse": "12, place du Commerce, 44000 Nantes",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 14,
+        "seances": 54,
+        "prochaine_date": null
+      }
+    },
+    "pathe_atlantis": {
+      "nom": "Pathé Atlantis",
+      "code_allocine": "P0667",
+      "libelle_allocine": "Pathé Atlantis Nantes - Saint-Herblain - IMAX",
+      "adresse": "8, allée La Pérouse, 44800 Saint-Herblain",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 17,
+        "seances": 64,
+        "prochaine_date": null
+      }
+    },
+    "katorza": {
+      "nom": "Katorza",
+      "code_allocine": "P0052",
+      "libelle_allocine": "Katorza",
+      "adresse": "3, rue Corneille, 44000 Nantes",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 12,
+        "seances": 24,
+        "prochaine_date": null
+      }
+    },
+    "cineville_saint_sebastien": {
+      "nom": "Cinéville Saint-Sébastien",
+      "code_allocine": "P4024",
+      "libelle_allocine": "Cinéville Saint-Sébastien-sur-Loire",
+      "adresse": "Rue Marie Curie (périph. sud sortie 46, porte de Saint-Sébastien), 44230 Saint-Sébastien-sur-Loire",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 13,
+        "seances": 36,
+        "prochaine_date": null
+      }
+    },
+    "cine_pole_sud": {
+      "nom": "Ciné Pôle Sud",
+      "code_allocine": "P5385",
+      "libelle_allocine": "Ciné Pôle Sud",
+      "adresse": "Centre commercial Pôle Sud - Route de Clisson, 44115 Basse-Goulaine",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 14,
+        "seances": 51,
+        "prochaine_date": null
+      }
+    },
+    "grand_ecran_chapelle": {
+      "nom": "Grand Écran (La Chapelle-sur-Erdre)",
+      "code_allocine": "W4424",
+      "libelle_allocine": "La Chapelle-sur-Erdre",
+      "adresse": "20 Avenue des Perrières, 44240 La Chapelle-sur-Erdre",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 9,
+        "seances": 28,
+        "prochaine_date": null
+      }
+    },
+    "cinematographe": {
+      "nom": "Le Cinématographe",
+      "code_allocine": "P1199",
+      "libelle_allocine": "Le Cinematographe",
+      "adresse": "7 ALLÉE DES TANNEURS, 44000 NANTES",
+      "statut": "ok",
+      "validation": {
+        "ok": true,
+        "films": 11,
+        "seances": 11,
+        "prochaine_date": null
+      }
+    }
+  }
+}

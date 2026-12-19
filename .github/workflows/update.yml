@@ -1,0 +1,103 @@
+name: Mise à jour des séances
+
+# Les crons GitHub sont en UTC : chaque horaire de Paris est déclaré deux fois
+# (variante été UTC+2, variante hiver UTC+1). L'étape « Créneau » arrête la variante
+# qui ne correspond pas à la saison en cours (voir seances/creneau.py).
+# Minute 7 plutôt que 0 : GitHub recommande d'éviter le début d'heure (forte charge, retards).
+on:
+  schedule:
+    - cron: "7 6 * * *"    # 8 h 07 Paris en été
+    - cron: "7 7 * * *"    # 8 h 07 Paris en hiver
+    - cron: "7 11 * * *"   # 13 h 07 Paris en été
+    - cron: "7 12 * * *"   # 13 h 07 Paris en hiver
+    - cron: "7 8 * * 3"    # mercredi 10 h 07 Paris en été
+    - cron: "7 9 * * 3"    # mercredi 10 h 07 Paris en hiver
+  workflow_dispatch:
+  push:
+    branches: [main]
+    paths: ["site/**"]     # modification de l'interface : redéploiement seul, sans collecte
+
+concurrency:
+  group: mise-a-jour-seances
+  cancel-in-progress: false
+
+permissions:
+  contents: write
+  pages: write
+  id-token: write
+
+jobs:
+  collecte:
+    runs-on: ubuntu-latest
+    timeout-minutes: 30
+    outputs:
+      lancer: ${{ steps.creneau.outputs.lancer }}
+    steps:
+      - uses: actions/checkout@v7
+
+      - uses: actions/setup-python@v7
+        with:
+          python-version: "3.12"
+          cache: pip
+
+      - name: Dépendances
+        run: pip install -r requirements.txt
+
+      - name: Créneau (heure d'été / hiver)
+        id: creneau
+        env:
+          CRON: ${{ github.event.schedule }}
+        run: |
+          if python -m seances.creneau "$CRON"; then
+            echo "lancer=oui" >> "$GITHUB_OUTPUT"
+          else
+            echo "lancer=non" >> "$GITHUB_OUTPUT"
+          fi
+
+      - name: Collecte AlloCiné + TMDB
+        if: steps.creneau.outputs.lancer == 'oui' && github.event_name != 'push'
+        env:
+          TMDB_API_KEY: ${{ secrets.TMDB_API_KEY }}
+        run: python fetch_showtimes.py
+
+      - name: Commit des données (uniquement si elles ont changé)
+        if: steps.creneau.outputs.lancer == 'oui' && github.event_name != 'push'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add data/nantes_seances.json data/nantes_seances_ios.json data/tmdb_cache.json
+          if git diff --cached --quiet; then
+            echo "Aucun changement : pas de commit."
+          else
+            git commit -m "Mise à jour des séances ($(TZ=Europe/Paris date '+%d/%m %H:%M'))"
+            git pull --rebase --autostash
+            git push
+          fi
+
+      - name: Préparation du site
+        if: steps.creneau.outputs.lancer == 'oui'
+        run: |
+          mkdir -p _site/data
+          if [ -d site ]; then cp -r site/. _site/; fi
+          for f in nantes_seances.json nantes_seances_ios.json; do
+            if [ -f "data/$f" ]; then cp "data/$f" _site/data/; fi
+          done
+
+      - uses: actions/configure-pages@v6
+        if: steps.creneau.outputs.lancer == 'oui'
+
+      - uses: actions/upload-pages-artifact@v5
+        if: steps.creneau.outputs.lancer == 'oui'
+        with:
+          path: _site
+
+  deploiement:
+    needs: collecte
+    if: needs.collecte.outputs.lancer == 'oui'
+    runs-on: ubuntu-latest
+    environment:
+      name: github-pages
+      url: ${{ steps.deploiement.outputs.page_url }}
+    steps:
+      - id: deploiement
+        uses: actions/deploy-pages@v5

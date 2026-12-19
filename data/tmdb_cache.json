@@ -1,0 +1,1326 @@
+{
+ "correspondances": {
+  "1000001705": {
+   "candidats": [
+    299579,
+    339543,
+    141476
+   ],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "score insuffisant (titre_seul) : meilleur 0.70",
+   "titre": "Il faut sauver Noël",
+   "tmdb_id": null
+  },
+  "1000004507": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Angry Birds - La grande envolée",
+   "tmdb_id": 1300926
+  },
+  "1000004528": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "tmdb_id": 1300968
+  },
+  "1000014226": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Everybody Digs Bill Evans",
+   "tmdb_id": 1378791
+  },
+  "1000014559": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Paper Tiger",
+   "tmdb_id": 1381273
+  },
+  "1000016814": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "tmdb_id": 1400336
+  },
+  "1000018371": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Changer l'eau des fleurs",
+   "tmdb_id": 1421967
+  },
+  "1000018384": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "original+annee+duree",
+   "score": 1.0,
+   "titre": "Karma",
+   "tmdb_id": 1418998
+  },
+  "1000018715": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Werwulf : La Bête Maudite",
+   "tmdb_id": 1421903
+  },
+  "1000022216": {
+   "candidats": [
+    1587905,
+    1587907
+   ],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "ambigu (original+annee) : scores 1.00/1.00",
+   "titre": "La Petite fanfare de Noël",
+   "tmdb_id": null
+  },
+  "1000022460": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Je vois des immeubles tomber comme la foudre",
+   "tmdb_id": 1455247
+  },
+  "1000022995": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Jupiter",
+   "tmdb_id": 1502759
+  },
+  "1000024810": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Bola Negra",
+   "tmdb_id": 1422041
+  },
+  "1000027155": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Hair, Paper, Water...",
+   "tmdb_id": 1510333
+  },
+  "1000027620": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un bon petit soldat",
+   "tmdb_id": 1430815
+  },
+  "1000031015": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un peu avant minuit",
+   "tmdb_id": 1480672
+  },
+  "1000031164": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "original+annee+duree",
+   "score": 1.0,
+   "titre": "Fatherland",
+   "tmdb_id": 1437696
+  },
+  "1000033622": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Mariage au goût d'orange",
+   "tmdb_id": 1563891
+  },
+  "1000034007": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Scrooge",
+   "tmdb_id": 1567605
+  },
+  "1000038378": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Claude",
+   "tmdb_id": 1568223
+  },
+  "1000039097": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "original+annee+duree",
+   "score": 1.0,
+   "titre": "King",
+   "tmdb_id": 1145110
+  },
+  "1000039483": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Il faut brûler Maman",
+   "tmdb_id": 1193614
+  },
+  "1000041096": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Noël d'Ernest et Célestine",
+   "tmdb_id": 1777575
+  },
+  "1000044062": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Merci d'être venu",
+   "tmdb_id": 1670563
+  },
+  "1000046705": {
+   "candidats": [
+    1271932
+   ],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "score insuffisant (titre_seul) : meilleur 0.70",
+   "titre": "À la poursuite de l’Affreunard",
+   "tmdb_id": null
+  },
+  "1000047461": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Route Algéricaine",
+   "tmdb_id": 1607826
+  },
+  "1000051707": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "You Can See Everything",
+   "tmdb_id": 1765072
+  },
+  "1000052290": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Gruffalo, de père en fils",
+   "tmdb_id": 1782614
+  },
+  "1000054151": {
+   "candidats": [],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "aucun résultat TMDB",
+   "titre": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "tmdb_id": null
+  },
+  "108016": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Mécano de la Générale",
+   "tmdb_id": 961
+  },
+  "11861": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Allons donc, papa !",
+   "tmdb_id": 22968
+  },
+  "122": {
+   "candidats": [],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "aucun résultat TMDB",
+   "titre": "Avoir 20 ans dans les Aurès",
+   "tmdb_id": null
+  },
+  "12587": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Safe",
+   "tmdb_id": 32646
+  },
+  "129660": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Le Petit Nicolas",
+   "tmdb_id": 31203
+  },
+  "14046": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Heat",
+   "tmdb_id": 949
+  },
+  "15131": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Balto chien-loup, héros des neiges",
+   "tmdb_id": 21032
+  },
+  "193": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Femme et le pantin",
+   "tmdb_id": 42943
+  },
+  "19395": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Bon, la brute et le truand",
+   "tmdb_id": 429
+  },
+  "204864": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Chat chapeauté",
+   "tmdb_id": 1117898
+  },
+  "2252": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "original+annee+duree",
+   "score": 1.0,
+   "titre": "La Garçonnière",
+   "tmdb_id": 284
+  },
+  "232534": {
+   "candidats": [],
+   "le": "2026-12-19T00:59:04+01:00",
+   "raison": "aucun résultat TMDB",
+   "titre": "Le Petit monde de Leo: 5 contes de Lionni",
+   "tmdb_id": null
+  },
+  "2406": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Cirque",
+   "tmdb_id": 28978
+  },
+  "253125": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Santa & Cie",
+   "tmdb_id": 451500
+  },
+  "2594": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Quai des brumes",
+   "tmdb_id": 46326
+  },
+  "261749": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Mimi & Lisa, les lumières de Noël",
+   "tmdb_id": 559525
+  },
+  "2623": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Shanghai Express",
+   "tmdb_id": 875
+  },
+  "2645": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "titre_seul+duree",
+   "score": 0.88,
+   "titre": "Casablanca",
+   "tmdb_id": 289
+  },
+  "26519": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Drôle de frimousse",
+   "tmdb_id": 13320
+  },
+  "2681": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Lettre d'une inconnue",
+   "tmdb_id": 946
+  },
+  "268289": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Zébulon, le dragon",
+   "tmdb_id": 570701
+  },
+  "269068": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Avengers: Doomsday",
+   "tmdb_id": 1003596
+  },
+  "274111": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Jumanji : Bienvenue dans notre monde",
+   "tmdb_id": 1260649
+  },
+  "275256": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Léo, le chant des océans",
+   "tmdb_id": 677558
+  },
+  "280452": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "En attendant la neige",
+   "tmdb_id": 755881
+  },
+  "29599": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Faille",
+   "tmdb_id": 47117
+  },
+  "296439": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Wildwood : La Prophétie de la forêt",
+   "tmdb_id": 791523
+  },
+  "29758": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Antonia et ses filles",
+   "tmdb_id": 880
+  },
+  "298024": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Wild Horse Nine",
+   "tmdb_id": 891621
+  },
+  "299135": {
+   "le": "2026-12-19T00:59:04+01:00",
+   "methode": "titre_seul+duree",
+   "score": 0.7,
+   "titre": "Le Grand jour du Lièvre",
+   "tmdb_id": 943042
+  },
+  "302095": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Du fioul dans les artères",
+   "tmdb_id": 1084814
+  },
+  "312529": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Billie, à la croisée des mondes",
+   "tmdb_id": 1538497
+  },
+  "312651": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Violent Night 2",
+   "tmdb_id": 1078446
+  },
+  "313265": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Astérix - Le Royaume de Nubie",
+   "tmdb_id": 1084728
+  },
+  "316136": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Camembert",
+   "tmdb_id": 1613021
+  },
+  "319971": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Carmen, l’oiseau rebelle",
+   "tmdb_id": 1061821
+  },
+  "324508": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Dune : Troisième partie",
+   "tmdb_id": 1170608
+  },
+  "328094": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Des femmes comme les autres",
+   "tmdb_id": 1001139
+  },
+  "33488": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "L'Eclipse",
+   "tmdb_id": 21135
+  },
+  "427": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Fievel et le nouveau monde",
+   "tmdb_id": 4978
+  },
+  "42928": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Famille indienne",
+   "tmdb_id": 10757
+  },
+  "50409": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Château ambulant",
+   "tmdb_id": 4935
+  },
+  "52309": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 0.825,
+   "titre": "Cowboy Bebop",
+   "tmdb_id": 11299
+  },
+  "54790": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Entre le ciel et l'enfer",
+   "tmdb_id": 12493
+  },
+  "57392": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Quand la mer monte",
+   "tmdb_id": 64758
+  },
+  "5762": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Vie est belle",
+   "tmdb_id": 1585
+  },
+  "57887": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Marie Antoinette",
+   "tmdb_id": 1887
+  },
+  "617": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "L'Impératrice rouge",
+   "tmdb_id": 31527
+  },
+  "7122": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Blonde Vénus",
+   "tmdb_id": 34474
+  },
+  "71577": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Barbe à papa",
+   "tmdb_id": 11293
+  },
+  "7234": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Poison",
+   "tmdb_id": 47620
+  },
+  "7401": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Twin Peaks - Fire Walk With Me",
+   "tmdb_id": 1923
+  },
+  "8066": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un jour sans fin",
+   "tmdb_id": 137
+  },
+  "8101": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Aprile",
+   "tmdb_id": 32117
+  },
+  "91394": {
+   "le": "2026-12-19T00:55:33+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "La Flèche bleue",
+   "tmdb_id": 52989
+  }
+ },
+ "durees": {
+  "1145110": 197,
+  "1157724": 63,
+  "1157902": 63,
+  "1271932": 26,
+  "1418998": 140,
+  "1437696": 82,
+  "1587905": 41,
+  "1587907": 41,
+  "1660580": null,
+  "1669639": 17,
+  "1732066": 3,
+  "1802918": 4,
+  "284": 125,
+  "289": 102,
+  "299579": 81,
+  "339543": 84,
+  "364520": 90,
+  "775312": 10,
+  "943042": 48
+ },
+ "films": {
+  "1001139": {
+   "affiche": "https://image.tmdb.org/t/p/w342/uzqiJGMAEqd9mrRi3xhN83VEZMQ.jpg",
+   "date_sortie_fr": "2027-04-07",
+   "duree_min": null,
+   "id": 1001139,
+   "synopsis": "Simone et Jeannine fréquentent le même club de broderie à Montpellier. Elles sont voisines. Un jour, Jeannine ne brode plus qu’en rouge. Simone, elle, n’est plus la même depuis l’arrivée de Léa, une aide à domicile dont elle estime ne pas avoir besoin. Est-ce la jeunesse désinvolte de Léa, les fantômes de Jeannine ou les paroles insupportables entendues au club qui font vaciller leur amitié ? Et s’il était temps de dire ce qui compte vraiment ?",
+   "titre": "Des femmes comme les autres",
+   "titre_original": "Des femmes comme les autres"
+  },
+  "1003596": {
+   "affiche": "https://image.tmdb.org/t/p/w342/xKkL4f32x48xDD9Js7OAeHaAp4S.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 165,
+   "id": 1003596,
+   "synopsis": "Les Avengers, les Wakandais, les Quatre Fantastiques, les New Avengers et les X-Men, tous héros issus de trois univers distincts se retrouvent sur une trajectoire de collision mortelle et font face à une menace existentielle sans précédent, comme ils n'en ont jamais rencontré auparavant, le Docteur Doom.",
+   "titre": "Avengers : Doomsday",
+   "titre_original": "Avengers: Doomsday"
+  },
+  "1061821": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7jRPTuYdxXXRLddO4FQG22axu9e.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 90,
+   "id": 1061821,
+   "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
+   "titre": "Carmen, l’oiseau rebelle",
+   "titre_original": "Carmen, l'oiseau rebelle"
+  },
+  "10757": {
+   "affiche": "https://image.tmdb.org/t/p/w342/bTDV0KLrVdjk1EwP4tpf976oIgt.jpg",
+   "date_sortie_fr": "2004-05-26",
+   "duree_min": 210,
+   "id": 10757,
+   "synopsis": "Yash et son épouse ont élevé leurs fils avec amour tout en leur inculquant le respect des traditions familiales. Ce que dit leur père, Rahul et Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux de Anjali, une jeune fille de Dehli.",
+   "titre": "La famille indienne",
+   "titre_original": "कभी ख़ुशी कभी ग़म"
+  },
+  "1078446": {
+   "affiche": "https://image.tmdb.org/t/p/w342/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 110,
+   "id": 1078446,
+   "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
+   "titre": "Violent Night 2",
+   "titre_original": "Violent Night 2"
+  },
+  "1084728": {
+   "affiche": "https://image.tmdb.org/t/p/w342/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg",
+   "date_sortie_fr": "2026-11-22",
+   "duree_min": 86,
+   "id": 1084728,
+   "synopsis": "Quand un élixir de jouvence tombe par erreur dans leur potion magique, les irréductibles gaulois sont transformés en enfants et Astérix et Obélix doivent rejoindre le lointain royaume de Nubie pour trouver l'antidote et sauver le village.",
+   "titre": "Astérix : Le Royaume de Nubie",
+   "titre_original": "Astérix - Le Royaume de Nubie"
+  },
+  "1084814": {
+   "affiche": "https://image.tmdb.org/t/p/w342/f2MApfmXnpDnWhLEA0k6bZo8kOl.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 91,
+   "id": 1084814,
+   "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu'il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d'exister.",
+   "titre": "Du fioul dans les artères",
+   "titre_original": "Du fioul dans les artères"
+  },
+  "1117898": {
+   "affiche": "https://image.tmdb.org/t/p/w342/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 108,
+   "id": 1117898,
+   "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
+   "titre": "Le Chat Chapeauté",
+   "titre_original": "The Cat in the Hat"
+  },
+  "11293": {
+   "affiche": "https://image.tmdb.org/t/p/w342/jcqfJzjob8PJPimEhshhlpkFWiC.jpg",
+   "date_sortie_fr": "1973-12-13",
+   "duree_min": 102,
+   "id": 11293,
+   "synopsis": "Kansas, dans les années 30, Moses Pray, escroc à la petite semaine, assiste à l’enterrement d’une ex-maîtresse et accepte d’emmener sa prétendue fille de 9 ans, Addie, chez une tante. Pendant leur trajet, leurs rapports sont tendus. L’orpheline est persuadée que celui-ci est son père, en raison de la ressemblance de leur menton mais Moses refuse d’endosser ce rôle. Étonnamment mûre pour son âge, la petite Addie s’avère être une coéquipière très efficace : c’est le début de leur épopée.",
+   "titre": "La Barbe à papa",
+   "titre_original": "Paper Moon"
+  },
+  "11299": {
+   "affiche": "https://image.tmdb.org/t/p/w342/uyoWJ03austozXLHNR2HpbRyhcV.jpg",
+   "date_sortie_fr": "2003-10-01",
+   "duree_min": 116,
+   "id": 11299,
+   "synopsis": "Sur la planète Mars, en 2071, un camion-citerne explose dans le cratère d'Alba City. Aux dizaines de victimes tuées par l'explosion s'ajoutent des centaines de personnes qui succombent à une mystérieuse maladie. Les autorités soupçonnent une attaque biologique terroriste et offrent une énorme récompense pour la capture des responsables.Sans un sou en poche, les chasseurs de prime du Bebop voient là l'occasion de se renflouer et entament leur enquête. Une ombre entraperçue, une capsule de poison, un consortium pharmaceutique, un tatouage, un suspect mort depuis longtemps et une unité militaire spéciale, telles sont les pièces du puzzle qu'il leur faudra rassembler pour espérer percer le secret...",
+   "titre": "Cowboy Bebop, le film",
+   "titre_original": "カウボーイビバップ 天国の扉"
+  },
+  "1145110": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
+   "date_sortie_fr": "2026-12-24",
+   "duree_min": 197,
+   "id": 1145110,
+   "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre tout en étant confronté à des conflits émotionnels déchirants et à une histoire d'amour.",
+   "titre": "King",
+   "titre_original": "किंग"
+  },
+  "1170608": {
+   "affiche": "https://image.tmdb.org/t/p/w342/kAGuZsiwtwerp1ilWBBLqpWuQ6W.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 150,
+   "id": 1170608,
+   "synopsis": "L'empereur Paul Atreides fait face aux retombées de son ascensions au pouvoir alors que des complots politiques et une guerre sainte à l'échelle de la galaxie mettent en danger l'avenir que lui seul peut voir.",
+   "titre": "Dune : Troisième partie",
+   "titre_original": "Dune: Part Three"
+  },
+  "1193614": {
+   "affiche": "https://image.tmdb.org/t/p/w342/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
+   "date_sortie_fr": "2026-11-11",
+   "duree_min": 95,
+   "id": 1193614,
+   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes.  Comment s’accorder pour brûler maman ?",
+   "titre": "Il faut brûler maman",
+   "titre_original": "Il faut brûler maman"
+  },
+  "12493": {
+   "affiche": "https://image.tmdb.org/t/p/w342/6uyLsTcEubEEJud3AhnYm4S9XuV.jpg",
+   "date_sortie_fr": "1976-06-09",
+   "duree_min": 143,
+   "id": 12493,
+   "synopsis": "À Yokohama, un malfaiteur kidnappe un enfant, qu'il prend pour le fils d'un industriel japonais. Il s'agit en fait du fils de son chauffeur. Le commissaire Tokura est chargé de l'affaire.",
+   "titre": "Entre le ciel et l'enfer",
+   "titre_original": "天国と地獄"
+  },
+  "1260649": {
+   "affiche": "https://image.tmdb.org/t/p/w342/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
+   "date_sortie_fr": "2026-12-23",
+   "duree_min": 121,
+   "id": 1260649,
+   "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
+   "titre": "Jumanji : Bienvenue dans notre Monde",
+   "titre_original": "Jumanji: Open World"
+  },
+  "1300926": {
+   "affiche": "https://image.tmdb.org/t/p/w342/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg",
+   "date_sortie_fr": "2026-12-23",
+   "duree_min": 96,
+   "id": 1300926,
+   "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !.",
+   "titre": "Angry Birds : La grande envolée",
+   "titre_original": "The Angry Birds Movie 3"
+  },
+  "1300968": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7w6v7FHdTbxuKqAPiMqKxEq8hro.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 159,
+   "id": 1300968,
+   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "titre_original": "The Hunger Games: Sunrise on the Reaping"
+  },
+  "13320": {
+   "affiche": "https://image.tmdb.org/t/p/w342/yrEN1CZbU3rsRoF0Fclpvp4WTiJ.jpg",
+   "date_sortie_fr": "1957-11-15",
+   "duree_min": 99,
+   "id": 13320,
+   "synopsis": "Une jeune libraire du village new-yorkais, adepte de l'empathie, se voit propulsée, par un journal, à Paris pour présenter la collection d'un grand couturier. Là elle rencontre le grand maître « empathicaliste » qui ne reste pas insensible à ses charmes tandis que le photographe du journal la poursuit de ses assiduités. Une musique de Gershwin pour cette suave comédie musicale qui propose un Paris très hollywoodien.",
+   "titre": "Drôle de Frimousse",
+   "titre_original": "Funny Face"
+  },
+  "137": {
+   "affiche": "https://image.tmdb.org/t/p/w342/49ThJPqijvMmBCPuwVK2FDayi0N.jpg",
+   "date_sortie_fr": "1993-07-28",
+   "duree_min": 101,
+   "id": 137,
+   "synopsis": "Phil Connors, présentateur météo grincheux et arrogant, doit tourner un reportage sur la fête de la marmotte. Mais lorsqu'il se réveille le lendemain, il découvre avec stupeur que la date n'a pas changé et qu'il est condamné à revivre un par un les événements de la veille. Connors se voit dès lors obligé de faire face à la répétition infinie du Jour de la marmotte.",
+   "titre": "Un jour sans fin",
+   "titre_original": "Groundhog Day"
+  },
+  "1378791": {
+   "affiche": "https://image.tmdb.org/t/p/w342/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 102,
+   "id": 1378791,
+   "synopsis": null,
+   "titre": "Everybody Digs Bill Evans",
+   "titre_original": "Everybody Digs Bill Evans"
+  },
+  "1381273": {
+   "affiche": "https://image.tmdb.org/t/p/w342/iceyq180BysRLlB8s1rf8r5wqin.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 115,
+   "id": 1381273,
+   "synopsis": "New York, 1986. Irwin et Hester Pearl mènent une existence tranquille dans le quartier de Queens, avec leurs deux garçons adolescents, Scott et Ben. Un soir, Gary, le frère d'Irwin, réapparaît après une longue absence et lui propose de s'associer.",
+   "titre": "Paper Tiger",
+   "titre_original": "Paper Tiger"
+  },
+  "1400336": {
+   "affiche": "https://image.tmdb.org/t/p/w342/tAJeM7WTjgkvGeCH8zjIA7kFlHW.jpg",
+   "date_sortie_fr": "2026-11-26",
+   "duree_min": 105,
+   "id": 1400336,
+   "synopsis": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "titre_original": "Focker In-Law"
+  },
+  "1418998": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hwEZ6fOtXX9mIZHSZPoOJW7AvmP.jpg",
+   "date_sortie_fr": "2026-10-21",
+   "duree_min": 140,
+   "id": 1418998,
+   "synopsis": "Dans un village au nord de l’Espagne, Jeanne tente de reconstruire sa vie avec Daniel, qui ne connaît rien de son passé trouble. Un jour, Mateo, le filleul de Jeanne âgé de six ans, disparaît mystérieusement… Afin d’échapper à la police qui la soupçonne rapidement, Jeanne se réfugie en France dans une communauté religieuse dans laquelle elle est née et qu’elle a fuie quelques années auparavant. Daniel ne croit pas à la culpabilité de la femme qu’il aime et va tout faire pour la retrouver avant la police.",
+   "titre": "Karma",
+   "titre_original": "Karma"
+  },
+  "1421903": {
+   "affiche": "https://image.tmdb.org/t/p/w342/aksIcsrJ3GpmdZOSCc7agbtcFqX.jpg",
+   "date_sortie_fr": "2027-01-06",
+   "duree_min": 120,
+   "id": 1421903,
+   "synopsis": "L’histoire terrifiante d’un homme tourmenté qui lutte contre une malédiction se manifestant à chaque pleine lune. Tout commence dans la campagne anglaise, en 1305, alors qu’un prédateur que personne n’a vu sème la destruction dans un village.",
+   "titre": "Werwulf : la bête maudite",
+   "titre_original": "Werwulf"
+  },
+  "1421967": {
+   "affiche": "https://image.tmdb.org/t/p/w342/nXCS8xCMx4VRIZV1LAqHqWDdu7E.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 138,
+   "id": 1421967,
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
+   "titre": "Changer l'Eau des Fleurs",
+   "titre_original": "Changer l'Eau des Fleurs"
+  },
+  "1422041": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ttsFxxHKwCHrtAGJt58rpNqHdFw.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 155,
+   "id": 1422041,
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
+   "titre": "La bola negra",
+   "titre_original": "La bola negra"
+  },
+  "1430815": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qB2CQasxpBJsooKTG0bDm3EjZ18.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 102,
+   "id": 1430815,
+   "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti doit travailler à réconcilier le bien-être des salariés avec les objectifs de performance de l’entreprise. Jusqu’à ce qu’elle découvre un cas de management toxique dans un des services dont elle a la responsabilité. Entre compromis et compromissions, la ligne de crête sur laquelle elle évolue devient de plus en plus étroite.",
+   "titre": "Un bon petit soldat",
+   "titre_original": "Un bon petit soldat"
+  },
+  "1437696": {
+   "affiche": "https://image.tmdb.org/t/p/w342/z8qlHO94lYIsZ7EKS4FVe6TwsGo.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 82,
+   "id": 1437696,
+   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika, actrice, écrivain et pilote de rallye. Au volant d'une Buick noire, ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui, seize ans plus tôt, lors de la prise de pouvoir du parti nazi. De Francfort, sous domination américaine, jusqu’à Weimar, contrôlée par les Soviétiques, père et fille traversent une Allemagne en ruines, coupée en deux par la guerre froide.",
+   "titre": "Fatherland",
+   "titre_original": "Fatherland"
+  },
+  "1455247": {
+   "affiche": "https://image.tmdb.org/t/p/w342/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 109,
+   "id": 1455247,
+   "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
+   "titre": "Je vois des immeubles tomber comme la foudre",
+   "titre_original": "I See Buildings Fall Like Lightning"
+  },
+  "1480672": {
+   "affiche": "https://image.tmdb.org/t/p/w342/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 107,
+   "id": 1480672,
+   "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
+   "titre": "Un peu avant minuit",
+   "titre_original": "Un peu avant minuit"
+  },
+  "1502759": {
+   "affiche": "https://image.tmdb.org/t/p/w342/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 87,
+   "id": 1502759,
+   "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
+   "titre": "Jupiter",
+   "titre_original": "Jupiter"
+  },
+  "1510333": {
+   "affiche": "https://image.tmdb.org/t/p/w342/An8yeXt9EdQWDYtvFJgN1lVi5Eo.jpg",
+   "date_sortie_fr": "2026-09-09",
+   "duree_min": 71,
+   "id": 1510333,
+   "synopsis": "Dans une grotte, il y a plus de soixante ans, elle est née. Aujourd’hui, elle vit dans un village, entourée de ses enfants et petits-enfants. Parfois, dans ses rêves, sa mère défunte l’appelle – là-bas, dans la grotte.",
+   "titre": "Hair, Paper, Water...",
+   "titre_original": "Tóc, giấy và nước..."
+  },
+  "1538497": {
+   "affiche": "https://image.tmdb.org/t/p/w342/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 103,
+   "id": 1538497,
+   "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…",
+   "titre": "Billie, à la croisée des mondes",
+   "titre_original": "Hexed"
+  },
+  "1563891": {
+   "affiche": "https://image.tmdb.org/t/p/w342/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 115,
+   "id": 1563891,
+   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
+   "titre": "Mariage au goût d'orange",
+   "titre_original": "Mariage au goût d'orange"
+  },
+  "1567605": {
+   "affiche": "https://image.tmdb.org/t/p/w342/nc4imzy22Le6FG2zF4frq4xsHan.jpg",
+   "date_sortie_fr": "2026-11-11",
+   "duree_min": 115,
+   "id": 1567605,
+   "synopsis": "Ebenezer Scrooge est un vieil homme avare, pingre et solitaire. Bien évidemment, il déteste et méprise Noël et tout ce qui engendre le bonheur. C'est alors qu'il reçoit la visite du fantôme d'un ancien associé ainsi que par les esprits de Noëls du passé, du présent et du futur.",
+   "titre": "Scrooge",
+   "titre_original": "Ebenezer"
+  },
+  "1568223": {
+   "affiche": "https://image.tmdb.org/t/p/w342/pLm5YMcyL6vNeRDNac9LcYp1yxh.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 90,
+   "id": 1568223,
+   "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
+   "titre": "Claude",
+   "titre_original": "Claude"
+  },
+  "1585": {
+   "affiche": "https://image.tmdb.org/t/p/w342/niniH26VfSTF7fefLWwipvNFGbL.jpg",
+   "date_sortie_fr": "1947-12-10",
+   "duree_min": 136,
+   "id": 1585,
+   "synopsis": "Bedford Falls, petite ville de l'État de New York, la veille de Noël. De chaque foyer s'élève une prière. Les paroles murmurées avec ferveur concernent toutes le même homme – George Bailey –, qu'elles proviennent de la bouche de son épouse, de ses enfants, de ses amis et collègues… et de manière générale de tous ceux qui tiennent à lui. Les prières vont être exaucées et Clarence, un ange sans ailes est envoyé au secours de George afin de gagner ses ailes. Avec lui, nous revivons les années écoulées dans la vie de George. Ayant renoncé à son rêve d'enfant de devenir explorateur, pour reprendre la banque de son père, il a toujours consacré son énergie et son argent à l'amélioration des conditions de vie des habitants de la ville, en luttant contre le désir de puissance d'un homme d'affaires sans scrupules.",
+   "titre": "La vie est belle",
+   "titre_original": "It's a Wonderful Life"
+  },
+  "1607826": {
+   "affiche": "https://image.tmdb.org/t/p/w342/wPMofaJvicrgXNS1vlxrBsyKaaG.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 108,
+   "id": 1607826,
+   "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon de voyage, découvrent bientôt les deux hommes agonisants et leur portent secours...",
+   "titre": "Route Algéricaine",
+   "titre_original": "Route Algéricaine"
+  },
+  "1613021": {
+   "affiche": "https://image.tmdb.org/t/p/w342/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 92,
+   "id": 1613021,
+   "synopsis": "Stan, trentenaire d’origine modeste, rencontre pour la première fois la famille de sa petite amie Cléo. Mais le clan Roussel n’est pas exactement comme les autres : France, l’impressionnante maîtresse de maison, est la directrice d’un prestigieux festival de photographie. Autour d’elle gravitent un amant tout aussi brillant et cultivé, un père professeur de philosophie, un fils journaliste, une sœur professeur aux beaux-arts et un neveu en prépa littéraire. Stan découvre alors la tradition familiale : à chaque anniversaire de France, on lance une partie de Trivial Pursuit. Il sait qu’il n’a aucune chance face à ces amoureux de la culture, mais il n’a pas le choix : toute la famille doit participer, sans exception. Qu’est-ce qui pourrait mal tourner ? Après tout ce n’est qu’un jeu de société…",
+   "titre": "Camembert",
+   "titre_original": "Camembert"
+  },
+  "1670563": {
+   "affiche": "https://image.tmdb.org/t/p/w342/IfFdFMprWquDfJok7WqTJ7Y1an.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 86,
+   "id": 1670563,
+   "synopsis": "Ceci est l’histoire d’un filmeur. Alain Cavalier, toujours accompagné de sa caméra continue de filmer passionnément la vie, apprenant encore sur lui et surtout sur les autres.  Cependant il prend de l’âge et voit sa vitesse, sa fraîcheur, son audace, sa légèreté baisser.  La gorge un peu serrée mais en riant, il tient un journal filmé de son adieu au cinéma.  Cela sera son dernier film.",
+   "titre": "Merci d'être venu",
+   "titre_original": "Merci d'être venu"
+  },
+  "1765072": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
+   "date_sortie_fr": "2026-12-01",
+   "duree_min": 175,
+   "id": 1765072,
+   "synopsis": "Trente-quatre jours avant son incarcération, Elizabeth Holmes, ancienne figure de la Silicon Valley et fondatrice déchue de Theranos, condamnée à plus de onze ans de prison pour avoir escroqué ses investisseurs, invite une équipe à filmer son quotidien.Mais ce qui devait être le portrait intime d’une figure aussi énigmatique que controversée se transforme en une odyssée vertigineuse de trois ans, où les frontières entre vérité, illusion et manipulation se brouillent dangereusement. Avec YOU CAN SEE EVERYTHING, Nathan Fielder et Lance Oppenheim repoussent les frontières du cinéma et nous entraînent dans une expérience aussi troublante qu’imprévisible",
+   "titre": "You Can See Everything",
+   "titre_original": "You Can See Everything"
+  },
+  "1777575": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7MkyPjYtscKP5oxPVZT6XjZJU99.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 71,
+   "id": 1777575,
+   "synopsis": "La vie d’Ernest et Célestine est toujours pleine de surprises et de fantaisie : cuisiner de délicieuses charabiettes au miel, chercher le cadeau parfait ou encore préparer un spectacle de patinage… les deux complices ne s’ennuient jamais. Et au moment de préparer Noël, tout devient encore plus palpitant ! Avec Ernest et Célestine, Noël est une célébration pleine de poésie, de douceur et de tendresse !",
+   "titre": "Le Noël d'Ernest et Célestine",
+   "titre_original": "Le Noël d'Ernest et Célestine"
+  },
+  "1782614": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ryW5ekGYtJiVar8TgqnkYOBpN74.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 53,
+   "id": 1782614,
+   "synopsis": "Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?",
+   "titre": "Gruffalo, de père en fils",
+   "titre_original": "Gruffalo, de père en fils"
+  },
+  "1887": {
+   "affiche": "https://image.tmdb.org/t/p/w342/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg",
+   "date_sortie_fr": "2006-05-24",
+   "duree_min": 123,
+   "id": 1887,
+   "synopsis": "Évocation de la vie de la reine d'origine autrichienne, épouse mal-aimée de Louis XVI, guillotinée en 1793. Au sortir de l'adolescence, une jeune fille découvre un monde hostile et codifié, un univers frivole où chacun observe et juge l'autre sans aménité. Mariée à un homme maladroit qui la délaisse, elle est rapidement lassée par les devoirs de représentation qu'on lui impose. Elle s'évade dans l'ivresse de la fête et les plaisirs des sens pour réinventer un monde à elle. Y a-t-il un prix à payer à chercher le bonheur que certains vous refusent ?",
+   "titre": "Marie-Antoinette",
+   "titre_original": "Marie Antoinette"
+  },
+  "1923": {
+   "affiche": "https://image.tmdb.org/t/p/w342/1uJjOuN7rA66V1Nc6BK4UWIxmIq.jpg",
+   "date_sortie_fr": "1992-06-03",
+   "duree_min": 135,
+   "id": 1923,
+   "synopsis": "Dans la tranquille bourgade de Twin Peaks, Laura Palmer, jolie lycéenne de bonne famille, mène une double vie. Étudiante rangée le jour, elle se transforme, la nuit venue, en adolescente débauchée. Protégée par Donna, sa meilleure amie qui lui sert d'alibi, elle se livre à des orgies monstrueuses en compagnie d'hommes malsains. Adepte de poudre blanche, elle est victime de terrifiantes hallucinations et de cauchemars peuplés d'êtres étranges. Au cours de sa descente aux enfers, Laura devient la proie de forces maléfiques qui la conduisent à des excès physiques et émotionnels destructeurs.",
+   "titre": "Twin Peaks : Les 7 derniers jours de Laura Palmer",
+   "titre_original": "Twin Peaks: Fire Walk with Me"
+  },
+  "21032": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hvW8zxRumDjqWDR1MoCoPzxflS9.jpg",
+   "date_sortie_fr": "1996-07-10",
+   "duree_min": 74,
+   "id": 21032,
+   "synopsis": "En 1925, dans le village de Nome, en Alaska, vit Balto, moitié loup - moitié husky, rejeté par les autres chiens et souffrant terriblement de sa condition. Un jour, une grave épidémie s'abat sur le village. Toutes les routes sont bloquées par un violent blizzard. Le seul moyen de faire venir des médicaments jusque-là est d'envoyer des chiens braver la tempête. Balto va enfin pouvoir faire la preuve de son courage, de son adversité et de sa loyauté.",
+   "titre": "Balto : Chien-loup, héros des neiges",
+   "titre_original": "Balto"
+  },
+  "21135": {
+   "affiche": "https://image.tmdb.org/t/p/w342/AqlatSuJvfzzGqKHMPpnF4RRGyM.jpg",
+   "date_sortie_fr": "1962-08-25",
+   "duree_min": 118,
+   "id": 21135,
+   "synopsis": "À Rome, Vittoria est une femme complexe, inquiète. Elle est très différente de sa mère, qui ne pense qu'à s'enrichir à la Bourse, et de Piero, qui aide les autres à s'enrichir et vit selon un rythme accéléré. Vittoria se promène dans la ville moderne avec la curiosité de quelqu'un qui veut bien plus qu'être riche, et qui a un sens poétique de la vie. Piero est son opposé, et de leur rencontre sortiront des sentiments très délicats.",
+   "titre": "L'Éclipse",
+   "titre_original": "L'eclisse"
+  },
+  "22968": {
+   "affiche": "https://image.tmdb.org/t/p/w342/nqGO8WJwha5Shc4I640s5xBndOM.jpg",
+   "date_sortie_fr": "1951-06-01",
+   "duree_min": 82,
+   "id": 22968,
+   "synopsis": "Kay et Buckley Dunstan attendent un bébé... Les deux parents se disputent sans cesse et n'ont qu'un mot à la bouche : \"divorce\". La grand-mère, fière de sa future descendance multiplie les mondanités pour en informer tout leur entourage. Quant à Stanley, le père de Kay, il s'imagine mal dans son futur rôle de grand-père attentionné, au point d'en faire des cauchemars. Quand enfin l'enfant arrive, la vie s'organise bon an mal an autour du nourrisson. Et comme en plus, il s'appelle Stanley junior, le grand-père n'a d'autres choix que d'assumer ses responsabilités.",
+   "titre": "Allons donc, papa !",
+   "titre_original": "Father's Little Dividend"
+  },
+  "284": {
+   "affiche": "https://image.tmdb.org/t/p/w342/jLnfigRYCOtWctAKEbAjPFnUiBg.jpg",
+   "date_sortie_fr": "1960-09-15",
+   "duree_min": 125,
+   "id": 284,
+   "synopsis": "C.C. Baxter est employé à la Sauvegarde, grande compagnie d'assurance. Dans l'espoir d'un avancement il prête souvent son appartement à ses supérieurs qui y emmènent leurs petites amies. Un jour le chef du personnel le convoque et lui apprend qu'il sait tout et lui demande aussi sa clé. Baxter est enfin promu. Mais ce qu'il ignorait c'est que le chef du personnel emmenait dans son appartement la femme dont il était amoureux.",
+   "titre": "La Garçonnière",
+   "titre_original": "The Apartment"
+  },
+  "289": {
+   "affiche": "https://image.tmdb.org/t/p/w342/5tVekU5MvJjws4MDr3lXYL8tLjf.jpg",
+   "date_sortie_fr": "1947-05-21",
+   "duree_min": 102,
+   "id": 289,
+   "synopsis": "À Casablanca, pendant la Seconde Guerre mondiale, le night‐club le plus couru de la ville est tenu par Rick Blaine, un Américain en exil. Mais l’établissement sert également de refuge à ceux qui voudraient se procurer les papiers nécessaires pour quitter le pays. Lorsque Rick voit débarquer un soir le dissident politique Victor Laszlo et son épouse Ilsa, quelle n’est pas sa surprise de retrouver dans ces circonstances le grand amour de sa vie.",
+   "titre": "Casablanca",
+   "titre_original": "Casablanca"
+  },
+  "28978": {
+   "affiche": "https://image.tmdb.org/t/p/w342/aHKujBeEinMivQpPufqRJQgazU4.jpg",
+   "date_sortie_fr": "1969-04-16",
+   "duree_min": 72,
+   "id": 28978,
+   "synopsis": "Charlot, pris pour un pickpocket, se réfugie dans un cirque et déboule sur la piste en plein spectacle. Son arrivée fait rire le public et le directeur l'engage aussitôt comme clown. Charlot devient amoureux de l'écuyère mais son rival le fait renvoyer.",
+   "titre": "Le Cirque",
+   "titre_original": "The Circus"
+  },
+  "31203": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hANHPZ4CdCdGSWlE1QPWHJyiSsd.jpg",
+   "date_sortie_fr": "2009-09-30",
+   "duree_min": 90,
+   "id": 31203,
+   "synopsis": "Nicolas mène une existence paisible. Il a des parents qui l'aiment, une bande de chouettes copains avec lesquels il s'amuse bien, et il n'a pas du tout envie que cela change… Mais un jour, Nicolas surprend une conversation entre ses parents qui lui laisse penser que sa mère est enceinte. Il panique alors et imagine le pire : bientôt un petit frère sera là, qui prendra tellement de place que ses parents ne s'occuperont plus de lui, et qu'ils finiront même par l'abandonner dans la forêt comme le Petit Poucet…",
+   "titre": "Le Petit Nicolas",
+   "titre_original": "Le Petit Nicolas"
+  },
+  "31527": {
+   "affiche": "https://image.tmdb.org/t/p/w342/xsto42HkxJI5M6ZranjyJDRUc9r.jpg",
+   "date_sortie_fr": "1934-08-31",
+   "duree_min": 104,
+   "id": 31527,
+   "synopsis": "Comment la jeune princesse Sophia Frederica devient la grande Catherine II de Russie. Face aux folies de la cour, celle-ci se laissera séduire par Alexei puis par le chef des gardes du palais, Orloff.",
+   "titre": "L'Impératrice rouge",
+   "titre_original": "The Scarlet Empress"
+  },
+  "32117": {
+   "affiche": "https://image.tmdb.org/t/p/w342/o91KMDyn5hQWXUsdeGahn9WiDFS.jpg",
+   "date_sortie_fr": "1998-05-13",
+   "duree_min": 78,
+   "id": 32117,
+   "synopsis": "Journal filmé qui commence le 28 mars 1994, le jour du resultat des éléctions où la droite a gagné, pour se terminer en août 1997, le jour du quarante-quatrième anniversaire de l'auteur. Pendant ce temps, le gouvernement a changé, un bébé est né, une comédie musicale est en gestation et un documentaire sur l'Italie est realisé...",
+   "titre": "Aprile",
+   "titre_original": "Aprile"
+  },
+  "32646": {
+   "affiche": "https://image.tmdb.org/t/p/w342/tpWqk0ZfqABK49XAMMwD1OUwLZW.jpg",
+   "date_sortie_fr": "1996-04-17",
+   "duree_min": 118,
+   "id": 32646,
+   "synopsis": "Carol White, une femme au foyer aisée et passive, partage son temps entre les séances d'aérobic, la cuisine et les achats pour sa maison. Son univers douillet bascule lorsqu'elle développe une allergie à ce qui l'entoure. En proie a la dépression, elle finit dans un inquiétant centre de traitement new-age.",
+   "titre": "Safe",
+   "titre_original": "Safe"
+  },
+  "34474": {
+   "affiche": "https://image.tmdb.org/t/p/w342/nQIXGfF81TuOrdq7d7eGTunVgTc.jpg",
+   "date_sortie_fr": "1932-11-25",
+   "duree_min": 93,
+   "id": 34474,
+   "synopsis": "Helen, une ancienne danseuse de cabaret venue d'Allemagne est mariée à un chimiste américain, Edward Faraday, malheureusement gravement irradié par du radium. Pour gagner de l'argent et ainsi faire soigner son mari en Europe, Helen retourne sur scène, dans le rôle de « Vénus blonde », et obtient chaque nuit un vif succès. Elle se sent aussi très attirée par un fringant homme politique : Nick Townsend captivé par la Vénus blonde, qui va lui offrir un soutien financier…",
+   "titre": "Blonde Vénus",
+   "titre_original": "Blonde Venus"
+  },
+  "429": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qEr65B4yGlsmLQjcM0xjSUMfZS2.jpg",
+   "date_sortie_fr": "1968-03-08",
+   "duree_min": 161,
+   "id": 429,
+   "synopsis": "Pendant la guerre de Sécession, Tuco et Joe se lancent à la recherche d'un coffre contenant 200 000 dollars en pièces d'or volés à l'armée sudiste. Ayant des indices complémentaires sur la cache, chacun a besoin de l'autre. Mais un troisième homme entre dans la course : Sentenza, un tueur qui ne recule devant rien pour parvenir à ses fins.",
+   "titre": "Le Bon, la Brute et le Truand",
+   "titre_original": "Il buono, il brutto, il cattivo"
+  },
+  "42943": {
+   "affiche": "https://image.tmdb.org/t/p/w342/rM4F0ECnfzDcpWBA87VFJ5mDyj5.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 80,
+   "id": 42943,
+   "synopsis": "Un jeune Espagnol complotant contre le régime tombe amoureux d'une chanteuse de cabaret. Il s'ennivrera de cette femme fatale.",
+   "titre": "La Femme et le Pantin",
+   "titre_original": "The Devil Is a Woman"
+  },
+  "451500": {
+   "affiche": "https://image.tmdb.org/t/p/w342/mrz2fC1F9H8kbdKu2vOwyeMAzvg.jpg",
+   "date_sortie_fr": "2017-12-06",
+   "duree_min": 95,
+   "id": 451500,
+   "synopsis": "Rien ne va plus à l'approche du réveillon : les 92 000 lutins chargés de fabriquer les cadeaux des enfants tombent tous malades en même temps ! C'est un coup dur pour Santa (Claus), plus connu sous le nom de Père Noël... il n'a pas le choix : il doit se rendre d'urgence sur Terre avec ses rennes pour chercher un remède. À son arrivée, il devra trouver des alliés pour l'aider à sauver la magie de Noël.",
+   "titre": "Santa & Cie",
+   "titre_original": "Santa & Cie"
+  },
+  "46326": {
+   "affiche": "https://image.tmdb.org/t/p/w342/wVeviPHvt2nI4ckGXJm324aZiLZ.jpg",
+   "date_sortie_fr": "1938-05-18",
+   "duree_min": 93,
+   "id": 46326,
+   "synopsis": "Déserteur, Jean arrive au Havre et cherche à se cacher avant de pouvoir quitter le pays. Grâce à un sympathique clochard, il trouve refuge dans une baraque du port où il fait la connaissance d'un peintre singulier et de Nelly, une belle jeune fille dont il tombe amoureux. Au moment où il se croit sauvé, un destin tragique va l'emporter, malgré la passion de Nelly et sa nouvelle envie de vivre...",
+   "titre": "Le Quai des Brumes",
+   "titre_original": "Le quai des brumes"
+  },
+  "47117": {
+   "affiche": "https://image.tmdb.org/t/p/w342/35E3PGymIEFSXR5MH7dVOaOSCzT.jpg",
+   "date_sortie_fr": "1975-06-18",
+   "duree_min": 110,
+   "id": 47117,
+   "synopsis": "Grèce 1974 - pendant l'ère brutale du gouvernement militaire, un responsable touristique innocent est accusé d'être membre du mouvement de résistance illégale. Deux agents secrets amènent la victime innocente à Athènes. Pendant leur voyage, leur voiture tombe en panne et ils s'arrêtent dans un petit village. Désormais, tout le monde se bat, et un jeu psychologique du chat et de la souris commence ...",
+   "titre": "La Faille",
+   "titre_original": "La Faille"
+  },
+  "47620": {
+   "affiche": "https://image.tmdb.org/t/p/w342/MW47kViKJcFtt8hQV3EYaOw6zI.jpg",
+   "date_sortie_fr": "1991-11-27",
+   "duree_min": 85,
+   "id": 47620,
+   "synopsis": "Un essai en forme d'hommage à Jean Genet, contant en trois volets, trois petites histoires sur la déviance sous toutes ses formes : \"Héros\", ou comment un garçon de 7 ans en arrive à tuer son beau-père ; \"Horror\" ou comment un scientifique désireux de percer le mystère de la libido devient accidentellement un meurtrier ; \"Homo\", ou l'histoire d'amour entre deux prisonniers.",
+   "titre": "Poison",
+   "titre_original": "Poison"
+  },
+  "4935": {
+   "affiche": "https://image.tmdb.org/t/p/w342/45PVXJUYfH6yIINcQKelQ0SJPvh.jpg",
+   "date_sortie_fr": "2005-01-12",
+   "duree_min": 119,
+   "id": 4935,
+   "synopsis": "La jeune Sophie, âgée de 18 ans, travaille sans relâche dans la boutique de chapelier que tenait son père avant de mourir. Lors de l’une de ses rares sorties en ville, elle fait la connaissance de Hauru le Magicien. Celui‐ci est extrêmement séduisant, mais n’a pas beaucoup de caractère… Se méprenant sur leur relation, une sorcière jette un épouvantable sort sur Sophie et la transforme en vieille femme de 90 ans. Accablée, Sophie s’enfuit et erre dans les terres désolées. Par hasard, elle pénètre dans le Château Ambulant de Hauru et, cachant sa véritable identité, s’y fait engager comme femme de ménage. Cette « vieille dame » aussi mystérieuse que dynamique va bientôt redonner une nouvelle vie à l’ancienne demeure. Plus énergique que jamais, Sophie accomplit des miracles. Quel fabuleux destin l’attend  ? Et si son histoire avec Hauru n’en était qu’à son véritable commencement  ?",
+   "titre": "Le Château ambulant",
+   "titre_original": "ハウルの動く城"
+  },
+  "4978": {
+   "affiche": "https://image.tmdb.org/t/p/w342/kA3fobuOC4joIXPA65F5YhJ7Cgg.jpg",
+   "date_sortie_fr": "1987-02-04",
+   "duree_min": 77,
+   "id": 4978,
+   "synopsis": "En Russie, en 1885, les souris sont de plus en plus menacées par les chats. Fievel et sa famille décident alors d’émigrer aux États‐Unis où on dit que les rues sont pavées de fromage et qu’il n’y a aucun chat. Après de multiples aventures, Fievel arrive dans la grande métropole et découvre que la vérité est toute autre.",
+   "titre": "Fievel et le nouveau monde",
+   "titre_original": "An American Tail"
+  },
+  "52989": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ixbnZFDJkOBJgbaWG4mi94auEAM.jpg",
+   "date_sortie_fr": "1997-12-03",
+   "duree_min": 92,
+   "id": 52989,
+   "synopsis": "La fée Befana distribue les jouets aux enfants la nuit de l'Epiphanie. Mais cette fois, le méchant Scarafoni lui fait des misères. Les jouets prennent alors leur destin en main et partent à la rencontre des enfants démunis.",
+   "titre": "La Flèche Bleue",
+   "titre_original": "La freccia azzurra"
+  },
+  "559525": {
+   "affiche": "https://image.tmdb.org/t/p/w342/8t5JLCVX9KzPN578XclvRKFOYvB.jpg",
+   "date_sortie_fr": "2018-11-21",
+   "duree_min": 45,
+   "id": 559525,
+   "synopsis": "Timide et non-voyante, Mimi perçoit le monde différemment grâce à ses autres sens. Lisa, sa voisine délurée, est toujours prête à provoquer des situations amusantes. Les deux petites filles reviennent dans ce nouveau programme de 4 courts métrages afin de nous faire vivre la magie de Noël, avec l’imagination pour seule frontière.",
+   "titre": "Mimi & Lisa, les lumières de Noël",
+   "titre_original": "Mimi a Líza: Záhada vianočného svetla"
+  },
+  "570701": {
+   "affiche": "https://image.tmdb.org/t/p/w342/xRgakY65BYEn1RKhGHxYhFgNdT6.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 27,
+   "id": 570701,
+   "synopsis": "Zébulon est un jeune dragon aussi attachant que maladroit qui aspire à devenir le meilleur élève de son école. Pour y arriver, il devra montrer une grande ténacité et traverser beaucoup d'épreuves, comme réussir à capturer une princesse...",
+   "titre": "Zébulon, le dragon",
+   "titre_original": "Zog"
+  },
+  "64758": {
+   "affiche": "https://image.tmdb.org/t/p/w342/n6hQ1asjGJYZdpXgIYP4e2y2RpH.jpg",
+   "date_sortie_fr": "2004-10-27",
+   "duree_min": 90,
+   "id": 64758,
+   "synopsis": "Irène est en tournée avec Sale affaire, un one woman show, dans le nord de la France. Elle rencontre Dries, un porteur de géants... C'est le début d'une histoire d'amour ! Histoire d'amour, qui a d'étranges résonances avec le spectacle qu'Irène joue sur scène...",
+   "titre": "Quand la mer monte",
+   "titre_original": "Quand la mer monte"
+  },
+  "677558": {
+   "affiche": "https://image.tmdb.org/t/p/w342/84zJwdVV4fl3o9ex7oTV9pFV5Ge.jpg",
+   "date_sortie_fr": "2026-12-16",
+   "duree_min": 91,
+   "id": 677558,
+   "synopsis": "Vincent est le fils orphelin du dernier chanteur de baleines, dont le chant magique protégeait autrefois les océans. Hanté par la perte de ses parents, Vincent doute de ses propres capacités. Lorsque le monstrueux Léviathan s'échappe d'un iceberg en train de fondre, menaçant toute la vie marine, Vincent doit trouver son propre chant pour arrêter la menace.",
+   "titre": "Léo, le chant des océans",
+   "titre_original": "The Last Whale Singer"
+  },
+  "755881": {
+   "affiche": "https://image.tmdb.org/t/p/w342/y04lmdzKNie3SSTLMAJUxLq7wyA.jpg",
+   "date_sortie_fr": "2020-11-18",
+   "duree_min": 47,
+   "id": 755881,
+   "synopsis": "C’est bientôt l’hiver… Une grand-mère amasse de drôles d’objets dans sa maison bientôt remplie jusqu’au toit… un chien perdu trouve enfin une amie, le petit tigre ses rayures… un lynx s’égare dans une ville inconnue pendant que doucement les flocons de neige recouvrent le sol d’une foret endormie par le froid…",
+   "titre": "En attendant la neige",
+   "titre_original": "En attendant la neige"
+  },
+  "791523": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ygksy1vwcudJLscSD0tk6cLJiIQ.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 132,
+   "id": 791523,
+   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
+   "titre": "Wildwood : La prophétie de la forêt",
+   "titre_original": "Wildwood"
+  },
+  "875": {
+   "affiche": "https://image.tmdb.org/t/p/w342/cQnLAKvJTnX4gS4yiMy70q7qRZJ.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 78,
+   "id": 875,
+   "synopsis": "En pleine guerre civile en Chine, Shanghai Lily, une séduisante jeune femme à la réputation sulfureuse, monte dans un train à destination de Shanghai. Cette femme séduisante enflamme la passion profonde de deux hommes à bords. Beaucoup de surprises sont réservées dans le Shanghai Express, elles ne seront pas toutes dues à la guerre…",
+   "titre": "Shanghaï Express",
+   "titre_original": "Shanghai Express"
+  },
+  "880": {
+   "affiche": "https://image.tmdb.org/t/p/w342/774YCGVNZUJ5TTAmk80u37SHqUN.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 880,
+   "synopsis": "Dans une petite ferme de la campagne hollandaise, Antonia, vieille dame de 90 ans, entame sa dernière journée. Par sa façon d'être, son comportement entier et excentrique, Antonia a révolutionné le village. Mais, peu à peu, les rancœurs et les préjugés se sont éteints et Antonia laisse le flambeau à ses filles.",
+   "titre": "Antonia et ses filles",
+   "titre_original": "Antonia"
+  },
+  "891621": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg",
+   "date_sortie_fr": "2026-11-04",
+   "duree_min": 119,
+   "id": 891621,
+   "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
+   "titre": "Wild Horse Nine",
+   "titre_original": "Wild Horse Nine"
+  },
+  "943042": {
+   "affiche": "https://image.tmdb.org/t/p/w342/9ANnTrU9PUtd88C2RlfbpClmH1Q.jpg",
+   "date_sortie_fr": "2022-03-23",
+   "duree_min": 48,
+   "id": 943042,
+   "synopsis": "Programme de 4 films d’animations en marionnettes par les Studios AB.  Programme :  - Les Petits pois de Dace Rīdūze (2020, 14') : Huit petits pois profitent de la chaleur de leur cosse toute douillette. Mais un ver affamé vient perturber leur tranquillité !  - Le Grand jour du lièvre de Dace Rīdūze (2015, 10') : Pâques approche à grands pas. Toute la famille Lapin travaille dur afin que les œufs soient prêts à temps !  - Vaïkiki de Māris Brinkmanis (2017, 10 ') : Un soir dans une pâtisserie, une truffe au chocolat tombe de son étagère et atterrit dans une assiette de sucreries.  - Le Grain de poussière de Dace Rīdūze (2018, 13') : Dès qu’un petit garçon quitte sa chambre, des petits grains de poussière sortent de leur cachette et mènent la belle vie.",
+   "titre": "Le grand jour du lièvre",
+   "titre_original": "Le grand jour du lièvre"
+  },
+  "946": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7G309Morm6sNt2S17Z5qz2W2Fzw.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 87,
+   "id": 946,
+   "synopsis": "Un célèbre pianiste vieillissant reçoit un jour une lettre d'une jeune femme inconnue de lui, Lisa Berndle. Celle-ci lui retrace l'amour qu'elle a éprouvé secrètement pour lui depuis son enfance. Elle évoque les rares étreintes que ce volage amant voulut bien lui accorder d'où d'ailleurs naquit un enfant, mort depuis du typhus. Elle a épousé un diplomate sans lui cacher que son cœur était ailleurs. C'est sur son lit de mort qu'elle rédige cette terrible missive. Le pianiste comprend alors pourquoi un diplomate viennois l'a provoqué en duel la veille.",
+   "titre": "Lettre d'une inconnue",
+   "titre_original": "Letter from an Unknown Woman"
+  },
+  "949": {
+   "affiche": "https://image.tmdb.org/t/p/w342/e0xv5Y7UVrhKEVy1g3URMLLVDYB.jpg",
+   "date_sortie_fr": "1996-02-21",
+   "duree_min": 170,
+   "id": 949,
+   "synopsis": "Neil McCauley est un braqueur qui a de l'expérience. Il veille, au cours de ses vols, à ne pas commettre d'impairs. Ses complices n'ont pas autant de scrupules ni de «conscience professionnelle». Lors d'une opération pourtant bien planifiée, l'un d'entre eux tire sur deux vigiles. Ce double meurtre intéresse au plus au point le lieutenant Hanna, qui ne met guère de temps à identifier McCauley comme étant le cerveau de la bande. Les deux hommes apprennent à se connaître par dossier et surveillance interposée. A tel point qu'il finissent par se rencontrer. Chacun jure alors de mettre l'autre en échec. Un duel s'engage, à la limite de la légalité.",
+   "titre": "Heat",
+   "titre_original": "Heat"
+  },
+  "961": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ex8MlNRaariy2gRBFpMbLAoLwWT.jpg",
+   "date_sortie_fr": "1927-02-23",
+   "duree_min": 67,
+   "id": 961,
+   "synopsis": "En 1861, en Géorgie à Marietta, Johnnie Gray à deux amours : sa locomotive, la « Générale », qu'il conduit pour la compagnie ferroviaire « Western et Atlantique » et sa fiancée, Annabelle Lee. Mais la guerre de Sécession éclate. Le père et le frère d'Annabelle s'enrôlent dans l'armée des Sudistes. Sur les demande et pression de sa fiancée, Johnnie, se présente au bureau de recrutement. Mais il jugé plus utile pour le Sud à son poste de conducteur. Ce refus militaire entache la réputation de Johnnie et dépose un soupçon de couardise de la part de sa fiancée et de sa belle-famille. Un an plus tard, pour répondre à un plan militaire établi, des soldats yankees volent sa « Générale » et enlèvent dans la foulée sa fiancée, Annabelle, qui était également dans le train. Johnnie part à la poursuite de ses deux amours et devra relever bien des défis...",
+   "titre": "Le Mécano de la Générale",
+   "titre_original": "The General"
+  }
+ }
+}

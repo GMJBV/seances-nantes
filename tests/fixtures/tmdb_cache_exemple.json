@@ -1,0 +1,1227 @@
+{
+ "_avertissement": "Cache d'EXEMPLE pour --dry-run : ID TMDB fictifs, ne pas utiliser en production.",
+ "correspondances": {
+  "1000001705": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Il faut sauver Noël",
+   "tmdb_id": null
+  },
+  "1000004507": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Angry Birds - La grande envolée",
+   "tmdb_id": 99000056
+  },
+  "1000004528": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "tmdb_id": 99000057
+  },
+  "1000014226": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Everybody Digs Bill Evans",
+   "tmdb_id": 99000058
+  },
+  "1000014559": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Paper Tiger",
+   "tmdb_id": 99000059
+  },
+  "1000016814": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "tmdb_id": 99000060
+  },
+  "1000018371": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Changer l'eau des fleurs",
+   "tmdb_id": 99000061
+  },
+  "1000018384": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Karma",
+   "tmdb_id": null
+  },
+  "1000022216": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Petite fanfare de Noël",
+   "tmdb_id": 99000063
+  },
+  "1000022460": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Je vois des immeubles tomber comme la foudre",
+   "tmdb_id": 99000064
+  },
+  "1000022995": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Jupiter",
+   "tmdb_id": 99000065
+  },
+  "1000024810": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Bola Negra",
+   "tmdb_id": 99000066
+  },
+  "1000027155": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Hair, Paper, Water...",
+   "tmdb_id": 99000067
+  },
+  "1000027620": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Un bon petit soldat",
+   "tmdb_id": 99000068
+  },
+  "1000031015": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Un peu avant minuit",
+   "tmdb_id": null
+  },
+  "1000031164": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Fatherland",
+   "tmdb_id": 99000070
+  },
+  "1000033622": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Mariage au goût d'orange",
+   "tmdb_id": 99000071
+  },
+  "1000034007": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Scrooge",
+   "tmdb_id": 99000072
+  },
+  "1000038378": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Claude",
+   "tmdb_id": 99000073
+  },
+  "1000039097": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "King",
+   "tmdb_id": 99000074
+  },
+  "1000039483": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Il faut brûler Maman",
+   "tmdb_id": 99000075
+  },
+  "1000041096": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Le Noël d'Ernest et Célestine",
+   "tmdb_id": null
+  },
+  "1000044062": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Merci d'être venu",
+   "tmdb_id": 99000077
+  },
+  "1000046705": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "À la poursuite de l’Affreunard",
+   "tmdb_id": 99000078
+  },
+  "1000047461": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Route Algéricaine",
+   "tmdb_id": 99000079
+  },
+  "1000051707": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "You Can See Everything",
+   "tmdb_id": 99000080
+  },
+  "1000052290": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Gruffalo, de père en fils",
+   "tmdb_id": 99000081
+  },
+  "1000054151": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
+   "tmdb_id": null
+  },
+  "108016": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Mécano de la Générale",
+   "tmdb_id": 99000033
+  },
+  "11861": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Allons donc, papa !",
+   "tmdb_id": 99000016
+  },
+  "122": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Avoir 20 ans dans les Aurès",
+   "tmdb_id": 99000000
+  },
+  "12587": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Safe",
+   "tmdb_id": 99000017
+  },
+  "129660": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Le Petit Nicolas",
+   "tmdb_id": null
+  },
+  "14046": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Heat",
+   "tmdb_id": 99000018
+  },
+  "15131": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Balto chien-loup, héros des neiges",
+   "tmdb_id": 99000019
+  },
+  "193": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Femme et le pantin",
+   "tmdb_id": 99000001
+  },
+  "19395": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Le Bon, la brute et le truand",
+   "tmdb_id": null
+  },
+  "204864": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Chat chapeauté",
+   "tmdb_id": 99000035
+  },
+  "2252": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Garçonnière",
+   "tmdb_id": 99000004
+  },
+  "232534": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Petit monde de Leo: 5 contes de Lionni",
+   "tmdb_id": 99000036
+  },
+  "2406": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Cirque",
+   "tmdb_id": 99000005
+  },
+  "253125": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Santa & Cie",
+   "tmdb_id": 99000037
+  },
+  "2594": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Le Quai des brumes",
+   "tmdb_id": null
+  },
+  "261749": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Mimi & Lisa, les lumières de Noël",
+   "tmdb_id": 99000038
+  },
+  "2623": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Shanghai Express",
+   "tmdb_id": 99000007
+  },
+  "2645": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Casablanca",
+   "tmdb_id": 99000008
+  },
+  "26519": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Drôle de frimousse",
+   "tmdb_id": 99000021
+  },
+  "2681": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Lettre d'une inconnue",
+   "tmdb_id": 99000009
+  },
+  "268289": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Zébulon, le dragon",
+   "tmdb_id": 99000039
+  },
+  "269068": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Avengers: Doomsday",
+   "tmdb_id": 99000040
+  },
+  "274111": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Jumanji : Bienvenue dans notre monde",
+   "tmdb_id": null
+  },
+  "275256": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Léo, le chant des océans",
+   "tmdb_id": 99000042
+  },
+  "280452": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "En attendant la neige",
+   "tmdb_id": 99000043
+  },
+  "29599": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Faille",
+   "tmdb_id": 99000022
+  },
+  "296439": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Wildwood : La Prophétie de la forêt",
+   "tmdb_id": 99000044
+  },
+  "29758": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Antonia et ses filles",
+   "tmdb_id": 99000023
+  },
+  "298024": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Wild Horse Nine",
+   "tmdb_id": 99000045
+  },
+  "299135": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Grand jour du Lièvre",
+   "tmdb_id": 99000046
+  },
+  "302095": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Du fioul dans les artères",
+   "tmdb_id": 99000047
+  },
+  "312529": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Billie, à la croisée des mondes",
+   "tmdb_id": null
+  },
+  "312651": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Violent Night 2",
+   "tmdb_id": 99000049
+  },
+  "313265": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Astérix - Le Royaume de Nubie",
+   "tmdb_id": 99000050
+  },
+  "316136": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Camembert",
+   "tmdb_id": 99000051
+  },
+  "319971": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Carmen, l’oiseau rebelle",
+   "tmdb_id": 99000052
+  },
+  "324508": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Dune : Troisième partie",
+   "tmdb_id": 99000053
+  },
+  "328094": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Des femmes comme les autres",
+   "tmdb_id": 99000054
+  },
+  "33488": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "L'Eclipse",
+   "tmdb_id": 99000024
+  },
+  "427": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Fievel et le nouveau monde",
+   "tmdb_id": 99000002
+  },
+  "42928": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Famille indienne",
+   "tmdb_id": 99000025
+  },
+  "50409": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Le Château ambulant",
+   "tmdb_id": 99000026
+  },
+  "52309": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Cowboy Bebop",
+   "tmdb_id": null
+  },
+  "54790": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Entre le ciel et l'enfer",
+   "tmdb_id": 99000028
+  },
+  "57392": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Quand la mer monte",
+   "tmdb_id": 99000029
+  },
+  "5762": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Vie est belle",
+   "tmdb_id": 99000010
+  },
+  "57887": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Marie Antoinette",
+   "tmdb_id": 99000030
+  },
+  "617": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "L'Impératrice rouge",
+   "tmdb_id": 99000003
+  },
+  "7122": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Blonde Vénus",
+   "tmdb_id": 99000011
+  },
+  "71577": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Barbe à papa",
+   "tmdb_id": 99000031
+  },
+  "7234": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Poison",
+   "tmdb_id": 99000012
+  },
+  "7401": {
+   "candidats": [],
+   "le": "2026-12-19T00:00:00+01:00",
+   "raison": "exemple : non identifié",
+   "titre": "Twin Peaks - Fire Walk With Me",
+   "tmdb_id": null
+  },
+  "8066": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Un jour sans fin",
+   "tmdb_id": 99000014
+  },
+  "8101": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "Aprile",
+   "tmdb_id": 99000015
+  },
+  "91394": {
+   "le": "2026-12-19T00:00:00+01:00",
+   "methode": "exemple",
+   "score": 1.0,
+   "titre": "La Flèche bleue",
+   "tmdb_id": 99000032
+  }
+ },
+ "films": {
+  "99000000": {
+   "affiche": "https://fr.web.img4.acsta.net/medias/nmedia/18/65/93/66/20242125.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 100,
+   "id": 99000000,
+   "synopsis": "Un groupe de Bretons réfractaires et pacifistes est envoyé en Algérie. Ces êtres confrontés aux horreurs de la guerre deviennent peu à peu des machines à tuer. L'un d'entre eux ne l'acceptera pas.",
+   "titre": "Avoir 20 ans dans les Aurès",
+   "titre_original": "Avoir 20 ans dans les Aurès"
+  },
+  "99000001": {
+   "affiche": "https://fr.web.img4.acsta.net/img/a7/5e/a75ef157cfd9dc224302c4b7f2b0487c.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 80,
+   "id": 99000001,
+   "synopsis": "Lors du Carnaval de Séville, Antonio rencontre la célèbre et énigmatique Concha Perez, à laquelle il fixe un rendez-vous pour le soir même. Il retrouve entre temps un ancien compagnon d'armes, Don Pasqual qui entreprend de le dissuader de se rendre à ce rendez-vous amoureux.",
+   "titre": "La Femme et le pantin",
+   "titre_original": "The Devil Is A Woman"
+  },
+  "99000002": {
+   "affiche": "https://fr.web.img5.acsta.net/pictures/16/05/11/12/32/353217.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 77,
+   "id": 99000002,
+   "synopsis": "Persécuté par les chats en Russie, Fievel embarque avec sa famille pour le Nouveau Monde : l’Amérique. Au cours du voyage en bateau, Fievel tombe à l’eau pendant une terrible tempête et échoue dans le port de New-York. ",
+   "titre": "Fievel et le nouveau monde",
+   "titre_original": "An American Tail"
+  },
+  "99000003": {
+   "affiche": "https://fr.web.img6.acsta.net/img/c2/14/c21476a654cd655a9f74a388e2977539.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 105,
+   "id": 99000003,
+   "synopsis": "En 1744, la jeune princesse prussienne Sophie Frédérique est envoyée en Russie pour épouser le grand-duc Pierre, neveu de l'impératrice Élisabeth. Frustrée par cette union sans amour, elle multiplie les conquêtes...",
+   "titre": "L'Impératrice rouge",
+   "titre_original": "The Scarlet Empress"
+  },
+  "99000004": {
+   "affiche": "https://fr.web.img5.acsta.net/img/d2/a6/d2a6e942e015403e8ed8f1a427488ec3.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 125,
+   "id": 99000004,
+   "synopsis": "C.C. Baxter est employé à la Sauvegarde, grande compagnie d'assurance. Dans l'espoir d'un avancement il prête souvent son appartement à ses supérieurs qui y emmènent leurs petites amies. Un jour le chef du personnel le convoque et lui apprend qu'il sait tout...",
+   "titre": "La Garçonnière",
+   "titre_original": "The Apartment"
+  },
+  "99000005": {
+   "affiche": "https://fr.web.img2.acsta.net/pictures/19/06/24/15/18/4330164.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 72,
+   "id": 99000005,
+   "synopsis": "En fuyant la police, un vagabond se retrouve sur la piste d’un cirque. Ses étourderies provoquent l’hilarité du public et incitent le directeur de l’établissement à l’embaucher comme clown…",
+   "titre": "Le Cirque",
+   "titre_original": "The Circus"
+  },
+  "99000007": {
+   "affiche": "https://fr.web.img4.acsta.net/img/af/df/afdf6901a0bd6fa581c5118456295b8b.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 82,
+   "id": 99000007,
+   "synopsis": "Dans une Chine secouée par la guerre civile, les passagers du train reliant Pékin à Shanghai se retrouvent confrontés à des rebelles chinois. Parmi les voyageurs, l’aventurière que l’on surnomme Shanghai Lily retrouve son ancien amant.",
+   "titre": "Shanghai Express",
+   "titre_original": "Shanghai Express"
+  },
+  "99000008": {
+   "affiche": "https://fr.web.img6.acsta.net/medias/nmedia/18/64/83/80/20247449.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 99000008,
+   "synopsis": "Dans son night-club marocain, le cynique Rick Blaine ferme les yeux sur la misère de la Seconde Guerre mondiale jusqu’à ce que son ancienne amante, Ilsa Lund, entre dans la pièce, forçant Rick à choisir entre vivre avec la femme qu’il aime et devenir le héros dont elle a besoin.",
+   "titre": "Casablanca",
+   "titre_original": "Casablanca"
+  },
+  "99000009": {
+   "affiche": "https://fr.web.img5.acsta.net/pictures/22/01/06/15/02/2604600.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 87,
+   "id": 99000009,
+   "synopsis": "Vienne 1900. Quelques heures avant l’aube et sur le point d’affronter en duel un adversaire, un mari trompé, qu’il a d’ailleurs l’intention de fuir, Stefan Brand, ex-pianiste célèbre, homme à femmes, reçoit une longue missive d’une inconnue, Lisa Berndle.",
+   "titre": "Lettre d'une inconnue",
+   "titre_original": "Letter From an Unknown Woman"
+  },
+  "99000010": {
+   "affiche": "https://fr.web.img6.acsta.net/img/c4/69/c46930fc64babca03dd65d2ab4c76dd8.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 129,
+   "id": 99000010,
+   "synopsis": "Le décès de son père oblige un homme à reprendre l'entreprise familiale de prêts à la construction, qui permet aux plus déshérités de se loger. Il entre en conflit avec l'homme le plus riche de la ville, qui tente de ruiner ses efforts...",
+   "titre": "La Vie est belle",
+   "titre_original": "It's a Wonderful Life"
+  },
+  "99000011": {
+   "affiche": "https://fr.web.img6.acsta.net/img/7d/05/7d05da085687f65e4a6f83e1a9fc2209.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 92,
+   "id": 99000011,
+   "synopsis": "Mariée à un chimiste américain gravement irradié, une ancienne chanteuse de cabaret se voit contrainte de reprendre son métier pour lui permettre de se faire soigner en Europe. Sous le nom de \"La vénus blonde\", elle obtient chaque soir un large succès... ",
+   "titre": "Blonde Vénus",
+   "titre_original": "Blonde Venus"
+  },
+  "99000012": {
+   "affiche": "https://fr.web.img6.acsta.net/img/a1/21/a121efee1c71929e8f315558156b698a.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 85,
+   "id": 99000012,
+   "synopsis": "Un essai en forme d'hommage à Jean Genet, contant en trois volets, trois petites histoires sur la déviance sous toutes ses formes : \"Héros\", ou comment un garçon de 7 ans en arrive à tuer son beau-père ; \"Horror\" ou comment un scientifique désireux de percer le mystère de la libido devient accidentellement un meurtrier ; \"Homo\", ou l'histoire d'amour entre deux prisonniers.",
+   "titre": "Poison",
+   "titre_original": "Poison"
+  },
+  "99000014": {
+   "affiche": "https://fr.web.img6.acsta.net/pictures/22/06/30/15/33/1931558.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 101,
+   "id": 99000014,
+   "synopsis": "Bill Murray et Andie MacDowell sont réunis dans cette comédie romantique où Phil, un Monsieur Météo bien égoïste, se réveille à chaque fois le même jour. Il revit sans cesse la plus terrible journée de sa vie et peut déterminer les événements de la journée... jusqu'à la perfection ! \"C’est Le Jour de la Marmotte !\" ...De nouveau... ?",
+   "titre": "Un jour sans fin",
+   "titre_original": "Groundhog Day"
+  },
+  "99000015": {
+   "affiche": "https://fr.web.img6.acsta.net/img/cc/68/cc68fec53d84f9db91e5fab663ba815f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 78,
+   "id": 99000015,
+   "synopsis": "La vie de Nanni, \"splendide quadragénaire\", entre les élections de 94 (remportées par Berlusconi) et 97. Les doutes, pannes d'inspiration et interrogations sur l'avenir de la gauche italienne, mais aussi l'entrée dans la paternité. Un autre enjeu, non des moindres : Nanni parviendra-t-il afin à lancer son projet de comédie musicale sur un pâtissier trotskyste ?",
+   "titre": "Aprile",
+   "titre_original": "Aprile"
+  },
+  "99000016": {
+   "affiche": "https://fr.web.img5.acsta.net/img/71/18/71180fc287805bf1e1b96733626df985.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 82,
+   "id": 99000016,
+   "synopsis": "Stanley, le père de la jeune mariée, est dans tous ses états. Un heureux évènement se prépare chez la famille Dunstan. Kay attend un bébé. Pour Stanley l'art d'être grand-père est une source de cauchemars tandis qu'Ellie, son épouse, s'en trouve bien aise et redouble de mondanités pour mettre toutes ses amies au courant.",
+   "titre": "Allons donc, papa !",
+   "titre_original": "Father's Little Dividend"
+  },
+  "99000017": {
+   "affiche": "https://fr.web.img6.acsta.net/img/1d/fe/1dfed9d7867585bb7dd807c63d9382a4.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 119,
+   "id": 99000017,
+   "synopsis": "",
+   "titre": "Safe",
+   "titre_original": "Safe"
+  },
+  "99000018": {
+   "affiche": "https://fr.web.img6.acsta.net/medias/nmedia/00/02/56/90/aff.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 170,
+   "id": 99000018,
+   "synopsis": "À travers l'affrontement d'un chef de gang redoutable et d'un lieutenant de police opiniâtre, ce film explore l'univers policier de Los Angeles et entrecroise les destinées de trois couples en crise.",
+   "titre": "Heat",
+   "titre_original": "Heat"
+  },
+  "99000019": {
+   "affiche": "https://fr.web.img6.acsta.net/pictures/18/10/18/18/23/1539132.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 74,
+   "id": 99000019,
+   "synopsis": "En 1925, à Nome, en Alaska, vit Balto, moitié loup - moitié husky, rejeté par les autres chiens et souffrant de sa condition. Mais quand les enfants du village son atteints d'une grave épidémie, l'animal trouve le moyen de retrouver sa dignité.",
+   "titre": "Balto chien-loup, héros des neiges",
+   "titre_original": "Balto"
+  },
+  "99000021": {
+   "affiche": "https://fr.web.img5.acsta.net/pictures/18/10/09/09/36/1498530.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 103,
+   "id": 99000021,
+   "synopsis": "Choisie comme égérie par un grand magazine de mode new-yorkais, une libraire de Greenwich Village s’envole vers les podiums parisiens. Mais la jeune femme délaisse vite les sirènes de la mode au profit des discussions philosophiques de Saint-Germain-des-Prés. Le photographe du journal est chargé d’y mettre bon ordre...",
+   "titre": "Drôle de frimousse",
+   "titre_original": "Funny Face"
+  },
+  "99000022": {
+   "affiche": "https://fr.web.img6.acsta.net/img/34/a5/34a55b1cdb133f168f5e871651de7a73.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 111,
+   "id": 99000022,
+   "synopsis": "Dans un pays imaginaire, un homme est arrêté pour une raison qu'il ignore. Deux inspecteurs d'une police spéciale l'escortent en voiture pour mieux l'interroger à la \"Centrale\"",
+   "titre": "La Faille",
+   "titre_original": "La Faille"
+  },
+  "99000023": {
+   "affiche": "https://fr.web.img6.acsta.net/img/d1/18/d1186418b0cee465ee2677e7aee7dd8e.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 99000023,
+   "synopsis": "A la fin de la guerre, Antonia rentre avec sa fille au village où elle est née. Les deux femmes fonderont une grande famille élargie. Pendant quarante ans, tout arrive : amour, mort, travail, religion, sexe, haine et vengeance, mais aussi philosophie, courage et poésie...",
+   "titre": "Antonia et ses filles",
+   "titre_original": "Antonia's Line"
+  },
+  "99000024": {
+   "affiche": "https://fr.web.img5.acsta.net/img/aa/7a/aa7abfcaa6aa903d82f5876cf37c12df.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 118,
+   "id": 99000024,
+   "synopsis": "À Rome, Vittoria quitte un compagnon avec lequel elle ne partage plus rien. Lorsqu'elle rencontre Piero, un jeune agent de change ambitieux, une nouvelle relation semble possible. Mais dans un monde dominé par la vitesse, l'argent et les apparences, les sentiments peinent à trouver leur place.",
+   "titre": "L'Eclipse",
+   "titre_original": "L'Eclisse"
+  },
+  "99000025": {
+   "affiche": "https://fr.web.img5.acsta.net/img/1a/5f/1a5f691db61ef1404623f1abfd4852b1.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 210,
+   "id": 99000025,
+   "synopsis": "Un homme d'affaires et sa femme ont beau aimer leurs enfants, ils décident de déshériter leur fils adoptif quand ce dernier épouse une femme d'un milieu social inférieur. ",
+   "titre": "La Famille indienne",
+   "titre_original": "Kabhi Khushi Kabhie Gham..."
+  },
+  "99000026": {
+   "affiche": "https://fr.web.img6.acsta.net/medias/nmedia/18/35/48/22/18399898.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 119,
+   "id": 99000026,
+   "synopsis": "La jeune Sophie, 18 ans, travaille inlassablement dans la chapellerie autrefois tenue par son père, malheureusement décédé. Résignée à son sort, c’est lors de l’une de ses rares sorties en ville qu’elle fait la connaissance du beau Hauru, un magicien. Mais la sorcière des Landes, jalouse de cette rencontre, jette un sort à Sophie, la transformant en vieille dame. Accablée par sa nouvelle apparence, Sophie s’enfuit dans les montagnes et tombe sur la demeure de Hauru : son Château Ambulant. Et si tout ceci n’était que le commencement d’une merveilleuse histoire ?",
+   "titre": "Le Château ambulant",
+   "titre_original": "Hauru no ugoku shiro"
+  },
+  "99000028": {
+   "affiche": "https://fr.web.img3.acsta.net/img/5a/17/5a17cc68c0097baf304c5c94bed73d0f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 143,
+   "id": 99000028,
+   "synopsis": "Industriel au sein d’une grande fabrique de chaussures, Kingo Gondo décide de rassembler tous ses biens afin de racheter les actions nécessaires pour devenir majoritaire. C’est à ce moment-là qu’il apprend que son fils Jun a été enlevé et qu’une rançon est exigée. Se produit alors un véritable coup de théâtre : ce n’est pas Jun mais Shin’ichi, le fils de son chauffeur, qui a été enlevé. Gondo est désormais face à un dilemme : doit-il dépenser toute sa fortune pour sauver l’enfant d’un autre ?",
+   "titre": "Entre le ciel et l'enfer",
+   "titre_original": "Tengoku to jigoku"
+  },
+  "99000029": {
+   "affiche": "https://fr.web.img5.acsta.net/img/e4/0e/e40ec5a326a553f59ec77a5265c3c488.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 93,
+   "id": 99000029,
+   "synopsis": "Irène est en tournée avec un one woman show dans le nord de la France. Elle rencontre Dries, un porteur de géants... C'est le début d'une histoire d'amour ! Histoire d'amour qui a d'étranges résonances avec le spectacle qu'Irène joue sur scène...",
+   "titre": "Quand la mer monte",
+   "titre_original": "Quand la mer monte"
+  },
+  "99000030": {
+   "affiche": "https://fr.web.img2.acsta.net/medias/nmedia/18/36/20/98/18612764.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 123,
+   "id": 99000030,
+   "synopsis": "Évocation de la vie de la reine d'origine autrichienne, épouse mal-aimée de Louis XVI, guillotinée en 1793.",
+   "titre": "Marie Antoinette",
+   "titre_original": "Marie Antoinette"
+  },
+  "99000031": {
+   "affiche": "https://fr.web.img3.acsta.net/pictures/210/262/21026259_20130812114240114.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 99000031,
+   "synopsis": "Kansas, dans les années 30, Moses Pray, escroc à la petite semaine, assiste à l’enterrement d’une ex-maîtresse et accepte d’emmener sa prétendue fille de 9 ans, Addie, chez une tante. Pendant leur trajet, leurs rapports sont tendus.",
+   "titre": "La Barbe à papa",
+   "titre_original": "Paper Moon"
+  },
+  "99000032": {
+   "affiche": "https://fr.web.img6.acsta.net/pictures/20/06/29/16/09/5826819.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 90,
+   "id": 99000032,
+   "synopsis": "",
+   "titre": "La Flèche bleue",
+   "titre_original": "La Freccia azzurra"
+  },
+  "99000033": {
+   "affiche": "https://fr.web.img2.acsta.net/pictures/17/05/19/16/07/057072.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 89,
+   "id": 99000033,
+   "synopsis": "Le cheminot Johnnie Gray partage sa vie entre sa fiancée Annabelle Lee et sa locomotive, la Générale. En pleine Guerre de Sécession, il souhaite s'engager dans l'armée sudiste, mais celle-ci estime qu'il se montrera plus utile en restant mécanicien. ",
+   "titre": "Le Mécano de la Générale",
+   "titre_original": "The General"
+  },
+  "99000035": {
+   "affiche": "https://fr.web.img6.acsta.net/img/f6/50/f6509a9e13b24278f5961d06bbbbf393.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 107,
+   "id": 99000035,
+   "synopsis": "Le Chat Chapeauté s’embarque pour sa mission la plus délicate de sa carrière : redonner le sourire à Gabby et Sebastian, tous deux frère et sœur, qui ont beaucoup de mal à s’adapter à leur nouvelle vie depuis qu’ils ont déménagé.",
+   "titre": "Le Chat chapeauté",
+   "titre_original": "The Cat In The Hat"
+  },
+  "99000036": {
+   "affiche": "https://fr.web.img4.acsta.net/pictures/14/10/24/10/16/128500.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 30,
+   "id": 99000036,
+   "synopsis": "Venez découvrir le beau monde de Leo Lionni ! Un programme de cinq courts-métrages rempli de douceur, de poésie et surtout... Plein de philosophie pour les plus petits !",
+   "titre": "Le Petit monde de Leo: 5 contes de Lionni",
+   "titre_original": "Le Petit monde de Leo: 5 contes de Lionni"
+  },
+  "99000037": {
+   "affiche": "https://fr.web.img3.acsta.net/pictures/17/11/14/10/34/0411882.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 92,
+   "id": 99000037,
+   "synopsis": "Rien ne va plus à l'approche du réveillon : les 92 000 lutins chargés de fabriquer les cadeaux des enfants tombent tous malades en même temps ! C'est un coup dur pour Santa (Claus), plus connu sous le nom de Père Noël... il n'a pas le choix : il doit se rendre d'urgence sur Terre avec ses rennes...",
+   "titre": "Santa & Cie",
+   "titre_original": "Santa & Cie"
+  },
+  "99000038": {
+   "affiche": "https://fr.web.img6.acsta.net/pictures/18/10/08/13/44/4450800.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 47,
+   "id": 99000038,
+   "synopsis": "Timide et non-voyante, Mimi perçoit le monde différemment grâce à ses autres sens. Lisa, sa voisine délurée, est toujours prête à provoquer des situations amusantes. Les deux petites filles reviennent dans ce nouveau programme de 4 courts métrages afin de nous faire vivre la magie de Noël, avec l'imagination pour seule frontière.",
+   "titre": "Mimi & Lisa, les lumières de Noël",
+   "titre_original": "Mimi & Lisa, les lumières de Noël"
+  },
+  "99000039": {
+   "affiche": "https://fr.web.img4.acsta.net/pictures/19/10/31/12/49/1927541.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 39,
+   "id": 99000039,
+   "synopsis": "Un ensemble de 3 courts-métrages, dont Zébulon le dragon dans lequel un jeune dragon aussi attachant que maladroit aspire à devenir le meilleur élève de son école. Pour y arriver, il devra montrer une grande ténacité et traverser beaucoup d'épreuves, comme réussir à capturer une princesse…",
+   "titre": "Zébulon, le dragon",
+   "titre_original": "Zébulon, le dragon"
+  },
+  "99000040": {
+   "affiche": "https://fr.web.img6.acsta.net/img/96/b8/96b820cf08a6a55ab2349f24a374567f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 151,
+   "id": 99000040,
+   "synopsis": "Ce nouveau chapitre de la saga Avengers réunit pour la première fois sur grand écran les X-Men, les Quatre Fantastiques et les Avengers. Le film allie une envergure spectaculaire à une histoire de personnages intime, drôle et chargée d'émotion.",
+   "titre": "Avengers: Doomsday",
+   "titre_original": "Avengers: Doomsday"
+  },
+  "99000042": {
+   "affiche": "https://fr.web.img5.acsta.net/img/97/66/97666bf650063193c0d28528d50df967.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 91,
+   "id": 99000042,
+   "synopsis": "Léo, jeune baleine à bosse, rêve de trouver sa voix pour suivre la destinée de son père, dont le chant magique protégeait autrefois les fonds marins. Quand le redoutable Léviathan se réveille, seul Léo a le pouvoir de l’arrêter.",
+   "titre": "Léo, le chant des océans",
+   "titre_original": "Der letzte Walsänger"
+  },
+  "99000043": {
+   "affiche": "https://fr.web.img5.acsta.net/pictures/20/07/30/14/39/5308745.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 47,
+   "id": 99000043,
+   "synopsis": "C’est bientôt l’hiver… Une grand-mère amasse de drôles d’objets dans sa maison bientôt remplie jusqu’au toit… un chien perdu trouve enfin une amie, le petit tigre ses rayures… un lynx s’égare dans une ville inconnue pendant que doucement les flocons de neige recouvrent le sol d’une foret endormie par le froid…",
+   "titre": "En attendant la neige",
+   "titre_original": "En attendant la neige"
+  },
+  "99000044": {
+   "affiche": "https://fr.web.img6.acsta.net/img/26/74/26749337cd4b0bd93e25962079780a8f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 132,
+   "id": 99000044,
+   "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. ",
+   "titre": "Wildwood : La Prophétie de la forêt",
+   "titre_original": "Wildwood"
+  },
+  "99000045": {
+   "affiche": "https://fr.web.img5.acsta.net/img/19/2c/192c21b88207a32bb9c1a043c51f053b.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 118,
+   "id": 99000045,
+   "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
+   "titre": "Wild Horse Nine",
+   "titre_original": "Wild Horse Nine"
+  },
+  "99000046": {
+   "affiche": "https://fr.web.img2.acsta.net/pictures/21/12/29/14/57/5092659.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 48,
+   "id": 99000046,
+   "synopsis": "Programme de 4 films d’animations en marionnettes par les Studios AB.",
+   "titre": "Le Grand jour du Lièvre",
+   "titre_original": "Le Grand jour du Lièvre"
+  },
+  "99000047": {
+   "affiche": "https://fr.web.img6.acsta.net/img/0e/76/0e7668d9363d3f802f54dc5dd2e92ae3.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 91,
+   "id": 99000047,
+   "synopsis": "Étienne est routier. Accroché à la route, il réduit sa vie affective à des rencontres anonymes et éphémères sur des parkings. Quand il croise Bartosz, un camionneur polonais, sa solitude est bouleversée.",
+   "titre": "Du fioul dans les artères",
+   "titre_original": "Du fioul dans les artères"
+  },
+  "99000049": {
+   "affiche": "https://fr.web.img6.acsta.net/img/5c/71/5c713bfabf643dd093071a507cb30c5a.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 110,
+   "id": 99000049,
+   "synopsis": "Si vous êtes sages, vous aurez des cadeaux du Père Noël.Si vous ne l’êtes pas, vous aurez ce que vous méritez.",
+   "titre": "Violent Night 2",
+   "titre_original": "Violent Night 2"
+  },
+  "99000050": {
+   "affiche": "https://fr.web.img5.acsta.net/img/5d/82/5d822abd6caebdff0b065a16e93b7f76.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 86,
+   "id": 99000050,
+   "synopsis": "Un village d’irréductibles Gaulois résiste encore et toujours à l’envahisseur… Mais pour combien de temps encore ? Un élixir de jouvence accidentellement versé dans la potion magique a transformé tout le village en enfants !",
+   "titre": "Astérix - Le Royaume de Nubie",
+   "titre_original": "Astérix - Le Royaume de Nubie"
+  },
+  "99000051": {
+   "affiche": "https://fr.web.img6.acsta.net/img/de/01/de019123ff2a620ecfc2c45bc743ab01.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 91,
+   "id": 99000051,
+   "synopsis": "Stan rencontre pour la première fois la famille de sa petite amie Cléo. Il découvre alors la tradition familiale : à chaque anniversaire de France, l’impressionnante maîtresse de maison, on lance une partie de Trivial Pursuit ©.",
+   "titre": "Camembert",
+   "titre_original": "Camembert"
+  },
+  "99000052": {
+   "affiche": "https://fr.web.img5.acsta.net/img/99/f5/99f561c6fd04c19f09b4622b4b71ee5a.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 90,
+   "id": 99000052,
+   "synopsis": "Dans les ruelles de Séville, Salva, Belén et leur bande de gamins des rues vont affronter tous les dangers pour éloigner la menace qui plane sur Carmen, jeune femme libre et flamboyante. Le destin de Carmen, oiseau rebelle, est entre leurs mains.",
+   "titre": "Carmen, l’oiseau rebelle",
+   "titre_original": "Carmen, l’oiseau rebelle"
+  },
+  "99000053": {
+   "affiche": "https://fr.web.img2.acsta.net/img/21/29/2129fe829e43bdd836a3219ee3636b3c.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 151,
+   "id": 99000053,
+   "synopsis": "Près de vingt ans après avoir pris le contrôle de l’Empire, Paul Atréides règne désormais en empereur impitoyable. Alors que d’anciens alliés refont surface et que la trahison rôde à chaque instant, Paul doit affronter les conséquences de la brutalité de son règne.",
+   "titre": "Dune : Troisième partie",
+   "titre_original": "Dune: Part Three"
+  },
+  "99000054": {
+   "affiche": "https://fr.web.img6.acsta.net/img/1d/96/1d96cb22b084d54e0db546aaaa036e4f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 0,
+   "id": 99000054,
+   "synopsis": "Simone et Jeannine fréquentent le même club de broderie à Montpellier. Elles sont voisines. Un jour, Jeannine ne brode plus qu’en rouge. Simone, elle, n’est plus la même depuis l’arrivée de Léa, une aide à domicile dont elle estime ne pas avoir besoin. ",
+   "titre": "Des femmes comme les autres",
+   "titre_original": "Des femmes comme les autres"
+  },
+  "99000056": {
+   "affiche": "https://fr.web.img5.acsta.net/img/ab/52/ab526f846201e888649223195b50d77d.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 98,
+   "id": 99000056,
+   "synopsis": "En cette période de fêtes de fin d’année, un Angry Bird va devoir relever son plus grand défi : survivre à la paternité… tout en sauvant le monde !",
+   "titre": "Angry Birds - La grande envolée",
+   "titre_original": "The Angry Birds Movie 3"
+  },
+  "99000057": {
+   "affiche": "https://fr.web.img5.acsta.net/img/f1/24/f124e39fa139536fceb9005cab53fc04.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 158,
+   "id": 99000057,
+   "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ᵉ Hunger Games, les plus cruels jamais organisés.",
+   "titre": "Hunger Games : Lever de soleil sur la moisson",
+   "titre_original": "The Hunger Games: Sunrise On The Reaping"
+  },
+  "99000058": {
+   "affiche": "https://fr.web.img6.acsta.net/img/b0/80/b080f924e51f37dd658477a75c20f920.jpeg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 99000058,
+   "synopsis": "Juin 1961, New York : le légendaire pianiste de jazz Bill Evans a trouvé sa voix musicale et a créé le trio parfait, comprenant le bassiste Scott LaFaro. Une résidence au Village Vanguard de New York culmine avec l'enregistrement en direct de deux des plus grands disques de jazz de tous les temps en une seule nuit. Dix jours plus tard, LaFaro meurt dans un accident de voiture. Affaibli par le chagrin, Evans arrête de jouer. ",
+   "titre": "Everybody Digs Bill Evans",
+   "titre_original": "Everybody Digs Bill Evans"
+  },
+  "99000059": {
+   "affiche": "https://fr.web.img6.acsta.net/img/1b/6d/1b6dc1a4bbc7a3ae72b48a29cff63b90.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 114,
+   "id": 99000059,
+   "synopsis": "Deux frères que tout oppose s’unissent pour une affaire douteuse liée à la mafia russe. Mais ce qui devait être une opportunité devient un cauchemar, mettant en péril leur famille, leur intégrité, et leur lien fraternel.",
+   "titre": "Paper Tiger",
+   "titre_original": "Paper Tiger"
+  },
+  "99000060": {
+   "affiche": "https://fr.web.img3.acsta.net/img/e7/b2/e7b2d3047feb71205387d7e2b34d02a2.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 106,
+   "id": 99000060,
+   "synopsis": "Un nouveau film de la franchise Mon beau-père et moi.",
+   "titre": "Mon beau-père, ma belle-fille et moi",
+   "titre_original": "Focker In-Law"
+  },
+  "99000061": {
+   "affiche": "https://fr.web.img6.acsta.net/img/03/32/0332a2d334cbea8daf1ef07ddbe68a6f.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 138,
+   "id": 99000061,
+   "synopsis": "Violette, la quarantaine, est garde-cimetière dans une petite ville de Bourgogne. Son quotidien est rythmé par les confidences des personnes de passage ou habitués du lieu, qui viennent trouver un peu de réconfort dans sa loge. Un jour, elle reçoit la visite d'un policier, Julien Seul, venu déposer les cendres de sa mère sur la tombe de l'homme qu'elle aimait. Intrigué par l’histoire de Violette, dont le mari a disparu mystérieusement, peu de temps après leur arrivée au cimetière, il décide d’enquêter, faisant sans le vouloir remonter à la surface de douloureux souvenirs ainsi que des vérités salvatrices pour Violette.",
+   "titre": "Changer l'eau des fleurs",
+   "titre_original": "Changer l'eau des fleurs"
+  },
+  "99000063": {
+   "affiche": "https://fr.web.img6.acsta.net/img/48/1f/481fc08aa772fbef3dfa015ec35a929e.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 40,
+   "id": 99000063,
+   "synopsis": "Au cœur de l’hiver, la neige recouvre tout, et le silence s’installe doucement. Mais écoutez bien : dans ce grand calme blanc, mille sons vont bientôt éclore ! Tendez l’oreille et vous entendrez la forêt qui fredonne tout bas, la joyeuse cacophonie des petits yétis et la grande fanfare des ours et des renards. L’hiver a sa propre musique : saurez-vous l’entendre ? Car c’est avec la musique que la magie de Noël peut commencer !",
+   "titre": "La Petite fanfare de Noël",
+   "titre_original": "La Petite fanfare de Noël"
+  },
+  "99000064": {
+   "affiche": "https://fr.web.img6.acsta.net/img/95/a8/95a8bd858ab190fb111b99e7b5574923.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 109,
+   "id": 99000064,
+   "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien.",
+   "titre": "Je vois des immeubles tomber comme la foudre",
+   "titre_original": "I See Buildings Fall Like Lightning"
+  },
+  "99000065": {
+   "affiche": "https://fr.web.img6.acsta.net/img/2f/ab/2fabb861ff01b7c43b24c0cdafb0931a.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 87,
+   "id": 99000065,
+   "synopsis": "Fraîchement élu, le président Paul Archambault doit affronter une crise sans précédent : son homologue russe, cible d'un attentat, brandit un ultimatum nucléaire menaçant un allié de la France. Face au risque d'escalade militaire, le président réunit son état-major dans le bunker de l'Elysée. Dans le secret du Poste de Commandement Jupiter, Paul va devoir prendre une décision vertigineuse.",
+   "titre": "Jupiter",
+   "titre_original": "Jupiter"
+  },
+  "99000066": {
+   "affiche": "https://fr.web.img2.acsta.net/img/2a/aa/2aaaeec1f24dd816fb91b12be2a8d8d9.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 160,
+   "id": 99000066,
+   "synopsis": "Espagne 1932, 1937, 2017. Trois hommes. Trois époques. Un même fil invisible de désir, de douleur et d'héritage. LA BOLA NEGRA traverse le temps pour révéler ce qui les unit.",
+   "titre": "La Bola Negra",
+   "titre_original": "La Bola Negra"
+  },
+  "99000067": {
+   "affiche": "https://fr.web.img6.acsta.net/img/79/0a/790a91b9d0845235474a4781b2b80e25.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 71,
+   "id": 99000067,
+   "synopsis": "Dans une grotte, il y a plus de soixante ans, Madame Hậu est née. Aujourd'hui, elle vit dans un village avec ses petits-enfants, à qui elle transmet avec amour les savoirs ancestraux et la fragile langue Rục. Cheveux, papier, eau... ",
+   "titre": "Hair, Paper, Water...",
+   "titre_original": "Tóc, giấy và nước..."
+  },
+  "99000068": {
+   "affiche": "https://fr.web.img5.acsta.net/img/e8/48/e848a27240bab4b74850de107f5fd010.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 102,
+   "id": 99000068,
+   "synopsis": "Nouvellement embauchée dans le département des Ressources Humaines d’une grande compagnie d’assurances, Carla Moretti découvre un cas de management toxique dans un des services dont elle a la responsabilité.",
+   "titre": "Un bon petit soldat",
+   "titre_original": "Un bon petit soldat"
+  },
+  "99000070": {
+   "affiche": "https://fr.web.img4.acsta.net/img/7f/46/7f464f4f65963547a0178df4eb1ea0f1.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 82,
+   "id": 99000070,
+   "synopsis": "En 1949, Thomas Mann, lauréat du prix Nobel de littérature, retourne pour la première fois en Allemagne depuis la fin de la guerre, accompagné de sa fille Erika. Ils entreprennent un voyage éprouvant dans un pays qu’ils ont fui lors de la prise de pouvoir du parti nazi. ",
+   "titre": "Fatherland",
+   "titre_original": "Fatherland"
+  },
+  "99000071": {
+   "affiche": "https://fr.web.img2.acsta.net/img/1b/50/1b50049fc981113046fe9dc7c9aaa209.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 115,
+   "id": 99000071,
+   "synopsis": "La fratrie Puig comprend sept enfants. Et c’est aujourd’hui qu’on marie le petit dernier : Jacques. Nous sommes en mars 1978 dans les faubourgs de Nantes. Le père n’assiste pas aux noces, il a été banni de la famille. Les frères et les sœurs eux sont tous là, heureux de se retrouver. Jacques va épouser Martine. Entre eux deux, c’est un mariage d’amour. Mais est-ce que l’amour peut sauver des blessures de l’enfance ?",
+   "titre": "Mariage au goût d'orange",
+   "titre_original": "Mariage au goût d'orange"
+  },
+  "99000072": {
+   "affiche": "https://fr.web.img4.acsta.net/img/ee/1d/ee1d9a9f275b9d7332cf8dff0c5dfd27.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 116,
+   "id": 99000072,
+   "synopsis": "Pour changer son futur, Scrooge va revivre son passé.",
+   "titre": "Scrooge",
+   "titre_original": "Ebenezer"
+  },
+  "99000073": {
+   "affiche": "https://fr.web.img6.acsta.net/img/6b/d1/6bd13f369a26f94b8d556c14ace58657.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 90,
+   "id": 99000073,
+   "synopsis": "Claude, 75 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. ",
+   "titre": "Claude",
+   "titre_original": "Claude"
+  },
+  "99000074": {
+   "affiche": "https://fr.web.img5.acsta.net/img/7d/6e/7d6e3900a628e9d2ec12df35461214c9.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 197,
+   "id": 99000074,
+   "synopsis": "Un tueur à gages redoutable évolue dans le milieu de la pègre, tout en étant confronté à des conflits émotionnels déchirants liés à son histoire d'amour. ",
+   "titre": "King",
+   "titre_original": "King"
+  },
+  "99000075": {
+   "affiche": "https://fr.web.img6.acsta.net/img/b7/22/b722617d1263956a4b556c739a49afc3.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 81,
+   "id": 99000075,
+   "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes. Comment s’accorder pour brûler Maman ?",
+   "titre": "Il faut brûler Maman",
+   "titre_original": "Il faut brûler Maman"
+  },
+  "99000077": {
+   "affiche": "https://fr.web.img4.acsta.net/img/7c/64/7c6421b192e7900a1fc602eab7f61260.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 86,
+   "id": 99000077,
+   "synopsis": "Ceci est l’histoire d’un filmeur, Alain Cavalier. Toujours accompagné de sa caméra il continue de filmer passionnément la vie, apprenant encore sur lui et surtout sur les autres. Cependant il prend de l’âge et voit sa vitesse, sa fraîcheur, son audace et sa légèreté baisser. La gorge un peu serrée mais riant, il tient un journal filmé de ses adieux au cinéma. Cela sera son dernier film. ",
+   "titre": "Merci d'être venu",
+   "titre_original": "Merci d'être venu"
+  },
+  "99000078": {
+   "affiche": "https://fr.web.img3.acsta.net/img/35/4b/354bc7d7ff4fe73b99cf45ba32ac48a7.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 44,
+   "id": 99000078,
+   "synopsis": "Un programme de 3 courts-métrages d’animation.",
+   "titre": "À la poursuite de l’Affreunard",
+   "titre_original": "À la poursuite de l’Affreunard"
+  },
+  "99000079": {
+   "affiche": "https://fr.web.img3.acsta.net/img/b9/59/b959b138229fef2217754790d265380b.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 108,
+   "id": 99000079,
+   "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon de voyage, découvrent bientôt les deux hommes agonisants et leur portent secours...",
+   "titre": "Route Algéricaine",
+   "titre_original": "Route Algéricaine"
+  },
+  "99000080": {
+   "affiche": "https://fr.web.img4.acsta.net/img/b4/56/b45682ba461782651cb4202b9a1c41f6.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 174,
+   "id": 99000080,
+   "synopsis": "Trente-quatre jours avant son incarcération, la célèbre fondatrice de Theranos, Elizabeth Holmes, invite une équipe de tournage sceptique à documenter ses moindres faits et gestes. Ce qui commence comme un portrait intime devient un voyage époustouflant de trois ans. ",
+   "titre": "You Can See Everything",
+   "titre_original": "You Can See Everything"
+  },
+  "99000081": {
+   "affiche": "https://fr.web.img6.acsta.net/img/84/76/8476e2ac768c5221cd67cda165f5e31e.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 53,
+   "id": 99000081,
+   "synopsis": "Les monstres les plus attachants de la littérature jeunesse sont de retour sur grand écran ! Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris.",
+   "titre": "Gruffalo, de père en fils",
+   "titre_original": "Gruffalo, de père en fils"
+  }
+ }
+}

@@ -1,0 +1,87 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+  <meta name="color-scheme" content="dark">
+  <meta name="theme-color" content="#0c0a0d">
+  <meta name="robots" content="noindex">
+  <title>Séances à Nantes</title>
+  <link rel="stylesheet" href="style.css">
+  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
+  <script src="app.js" defer></script>
+</head>
+<body>
+  <header class="entete">
+    <div class="entete__ligne">
+      <h1 class="titre-site">Séances <span>à Nantes</span></h1>
+      <p class="maj" id="maj" aria-live="polite">Chargement…</p>
+    </div>
+    <nav class="jours" id="jours" aria-label="Choix du jour"></nav>
+    <div class="barre-filtres">
+      <button type="button" class="bouton-filtres" id="bouton-filtres" aria-expanded="false" aria-controls="filtres">
+        Filtres <span class="compteur" id="nb-filtres" hidden></span>
+      </button>
+      <input type="search" id="recherche" class="recherche" placeholder="Rechercher un film…" aria-label="Rechercher un film" autocomplete="off">
+      <button type="button" class="lien-masques" id="ouvrir-masques" hidden>Films masqués (<span id="nb-masques">0</span>)</button>
+    </div>
+    <section class="filtres" id="filtres" hidden aria-label="Filtres">
+      <fieldset>
+        <legend>Cinémas</legend>
+        <div class="puces" id="filtre-cinemas"></div>
+      </fieldset>
+      <fieldset>
+        <legend>Version</legend>
+        <div class="segments" id="filtre-version" role="radiogroup">
+          <button type="button" data-valeur="VO">VO</button>
+          <button type="button" data-valeur="VF">VF</button>
+          <button type="button" data-valeur="toutes">Toutes</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Horaire</legend>
+        <div class="puces" id="filtre-tranches">
+          <button type="button" data-valeur="matin">Matin</button>
+          <button type="button" data-valeur="apres_midi">Après-midi</button>
+          <button type="button" data-valeur="soiree">Soirée</button>
+          <button type="button" data-valeur="nuit">Nuit</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Séances</legend>
+        <div class="segments" id="filtre-type" role="radiogroup">
+          <button type="button" data-valeur="toutes">Toutes</button>
+          <button type="button" data-valeur="speciales">Spéciales uniquement</button>
+        </div>
+      </fieldset>
+      <fieldset>
+        <legend>Raccourcis</legend>
+        <div class="puces">
+          <button type="button" id="filtre-watchlist">⭐ Mes films à l’affiche</button>
+          <button type="button" id="filtre-cinepass">CinéPass</button>
+        </div>
+      </fieldset>
+      <button type="button" class="reinitialiser" id="reinitialiser">Réinitialiser les filtres</button>
+    </section>
+  </header>
+
+  <div class="alertes" id="alertes"></div>
+  <main id="contenu" class="contenu" aria-live="polite">
+    <p class="etat">Chargement des séances…</p>
+  </main>
+
+  <dialog class="tiroir" id="tiroir-masques" aria-labelledby="titre-masques">
+    <div class="tiroir__entete">
+      <h2 id="titre-masques">Films masqués</h2>
+      <button type="button" class="fermer" id="fermer-masques" aria-label="Fermer">✕</button>
+    </div>
+    <ul class="liste-masques" id="liste-masques"></ul>
+    <button type="button" class="reinitialiser" id="tout-reafficher">Tout réafficher</button>
+  </dialog>
+
+  <footer class="pied">
+    Séances : AlloCiné · Fiches : <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a> (ce site n’est ni approuvé ni certifié par TMDB) ·
+    Badge CinéPass indicatif · Heure de fin estimée (durée + marge)
+  </footer>
+</body>
+</html>

@@ -1,0 +1,83 @@
+# Configuration de la collecte des séances (lue par seances/config.py)
+
+[general]
+horizon_jours = 14          # nombre de jours collectés à partir d'aujourd'hui
+marge_fin_min = 15          # marge ajoutée à la durée pour estimer l'heure de fin (pubs, bandes-annonces)
+fuseau = "Europe/Paris"
+fichier_sortie = "data/nantes_seances.json"
+fichier_cache_tmdb = "data/tmdb_cache.json"
+fichier_overrides_tmdb = "data/tmdb_overrides.json"
+seuil_rediff_mois = 12      # sortie FR initiale plus ancienne que ça => #rediff
+
+# Tranches horaires : [heure de début incluse, heure de fin exclue[
+# Une séance après minuit (avant `nuit_jusqua`) est classée « nuit ».
+[tranches]
+matin = [0, 12]
+apres_midi = [12, 18]
+soiree = [18, 22]
+nuit = [22, 24]
+nuit_jusqua = 5
+
+[reseau]
+timeout_s = 20
+max_essais = 4              # tentatives par requête (backoff exponentiel 1 s, 2 s, 4 s…)
+pause_min_s = 1.0           # pause de politesse entre deux requêtes AlloCiné
+pause_max_s = 2.0
+user_agent = "Mozilla/5.0 (Windows NT 10.0; Win64; x64) AppleWebKit/537.36 (KHTML, like Gecko) Chrome/131.0.0.0 Safari/537.36"
+
+[tmdb]
+seuil_confiance = 0.80      # score minimal pour accepter une correspondance
+ecart_minimal = 0.10        # écart minimal avec le 2e candidat, sinon « ambigu »
+reessai_non_identifies_jours = 7   # un film non identifié est retenté après ce délai
+taille_affiche = "w342"
+
+# Codes vérifiés par scripts/decouvrir_salles.py le 19/12/2026
+[[cinemas]]
+cle = "pathe_nantes"
+nom = "Pathé Nantes"
+ville = "Nantes"
+code_allocine = "P0196"
+cinepass = true
+
+[[cinemas]]
+cle = "pathe_atlantis"
+nom = "Pathé Atlantis"
+ville = "Saint-Herblain"
+code_allocine = "P0667"
+cinepass = true
+
+[[cinemas]]
+cle = "katorza"
+nom = "Katorza"
+ville = "Nantes"
+code_allocine = "P0052"
+cinepass = false
+
+[[cinemas]]
+cle = "cineville_saint_sebastien"
+nom = "Cinéville Saint-Sébastien"
+ville = "Saint-Sébastien-sur-Loire"
+code_allocine = "P4024"
+cinepass = false
+
+[[cinemas]]
+cle = "cine_pole_sud"
+nom = "Ciné Pôle Sud"
+ville = "Basse-Goulaine"
+code_allocine = "P5385"
+cinepass = false
+
+# Le cinéma « Grand Écran » (à ne pas confondre avec la liste Rappels du même nom)
+[[cinemas]]
+cle = "grand_ecran_chapelle"
+nom = "Grand Écran"
+ville = "La Chapelle-sur-Erdre"
+code_allocine = "W4424"
+cinepass = false
+
+[[cinemas]]
+cle = "cinematographe"
+nom = "Le Cinématographe"
+ville = "Nantes"
+code_allocine = "P1199"
+cinepass = false
