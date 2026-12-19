@@ -1,129 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-19T14:08:15+01:00",
+ "mis_a_jour": "2026-12-19T17:52:20+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb961-cinematographe",
-   "tmdb_id": 961,
-   "titre": "Le Mécano de la Générale",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/961/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f6f97b946f9c",
-    "debut": "2026-12-19T14:15:00+01:00",
-    "fin_estimee": "2026-12-19T15:37:00+01:00",
-    "debut_texte": "sam. 19/12 14:15",
-    "fin_texte": "15:37",
-    "version": "Muet"
-   },
-   "autres_seances": [
-    "ven. 25/12 18:30 (Muet)",
-    "mer. 30/12 20:45 (Muet)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 15:37\nSéance : sam. 19/12 14:15 (Muet)\nAutres séances : ven. 25/12 18:30 (Muet), mer. 30/12 20:45 (Muet)\nClé : tmdb961-cinematographe"
-  },
-  {
-   "cle": "tmdb46326-cinematographe",
-   "tmdb_id": 46326,
-   "titre": "Le Quai des brumes",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/46326/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "56fc4a6c72d6",
-    "debut": "2026-12-19T14:45:00+01:00",
-    "fin_estimee": "2026-12-19T16:33:00+01:00",
-    "debut_texte": "sam. 19/12 14:45",
-    "fin_texte": "16:33",
-    "version": "VO française"
-   },
-   "autres_seances": [
-    "lun. 21/12 16:00 (VO française)",
-    "jeu. 24/12 20:15 (VO française)",
-    "ven. 25/12 18:00 (VO française)",
-    "mar. 29/12 15:45 (VO française)",
-    "jeu. 31/12 13:15 (VO française)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 16:33\nSéance : sam. 19/12 14:45 (VO française)\nAutres séances : lun. 21/12 16:00 (VO française), jeu. 24/12 20:15 (VO française), ven. 25/12 18:00 (VO française), mar. 29/12 15:45 (VO française), jeu. 31/12 13:15 (VO française)\nClé : tmdb46326-cinematographe"
-  },
-  {
-   "cle": "tmdb11293-cinematographe",
-   "tmdb_id": 11293,
-   "titre": "La Barbe à papa",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/11293/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "2294cb9c4fbb",
-    "debut": "2026-12-19T16:15:00+01:00",
-    "fin_estimee": "2026-12-19T18:12:00+01:00",
-    "debut_texte": "sam. 19/12 16:15",
-    "fin_texte": "18:12",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "jeu. 24/12 18:15 (VO)",
-    "dim. 27/12 20:15 (VO)",
-    "mer. 30/12 18:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 18:12\nSéance : sam. 19/12 16:15 (VO)\nAutres séances : jeu. 24/12 18:15 (VO), dim. 27/12 20:15 (VO), mer. 30/12 18:00 (VO)\nClé : tmdb11293-cinematographe"
-  },
-  {
-   "cle": "tmdb47117-cinematographe",
-   "tmdb_id": 47117,
-   "titre": "La Faille",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "357880398e78",
-    "debut": "2026-12-19T17:45:00+01:00",
-    "fin_estimee": "2026-12-19T19:50:00+01:00",
-    "debut_texte": "sam. 19/12 17:45",
-    "fin_texte": "19:50",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "lun. 21/12 13:30 (VO)",
-    "mar. 22/12 20:45 (VO)",
-    "mer. 23/12 18:00 (VO)",
-    "ven. 25/12 16:15 (VO)",
-    "sam. 26/12 20:00 (VO)",
-    "mar. 29/12 13:30 (VO)",
-    "mer. 30/12 20:15 (VO)",
-    "ven. 01/01 18:15 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:50\nSéance : sam. 19/12 17:45 (VO)\nAutres séances : lun. 21/12 13:30 (VO), mar. 22/12 20:45 (VO), mer. 23/12 18:00 (VO), ven. 25/12 16:15 (VO), sam. 26/12 20:00 (VO), mar. 29/12 13:30 (VO), mer. 30/12 20:15 (VO), ven. 01/01 18:15 (VO)\nClé : tmdb47117-cinematographe"
-  },
   {
    "cle": "tmdb31527-cinematographe",
    "tmdb_id": 31527,
@@ -845,6 +723,39 @@
    "notes": "Le Cinématographe — Fin estimée : 10:42\nSéance : lun. 21/12 10:00 (VO)\nAutres séances : mer. 23/12 10:15 (VO), sam. 26/12 17:00 (VO), mar. 29/12 10:00 (VO)\nClé : tmdb570701-cinematographe"
   },
   {
+   "cle": "tmdb47117-cinematographe",
+   "tmdb_id": 47117,
+   "titre": "La Faille",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47117/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "d9b3ecc9d3b7",
+    "debut": "2026-12-21T13:30:00+01:00",
+    "fin_estimee": "2026-12-21T15:35:00+01:00",
+    "debut_texte": "lun. 21/12 13:30",
+    "fin_texte": "15:35",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "mar. 22/12 20:45 (VO)",
+    "mer. 23/12 18:00 (VO)",
+    "ven. 25/12 16:15 (VO)",
+    "sam. 26/12 20:00 (VO)",
+    "mar. 29/12 13:30 (VO)",
+    "mer. 30/12 20:15 (VO)",
+    "ven. 01/01 18:15 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:35\nSéance : lun. 21/12 13:30 (VO)\nAutres séances : mar. 22/12 20:45 (VO), mer. 23/12 18:00 (VO), ven. 25/12 16:15 (VO), sam. 26/12 20:00 (VO), mar. 29/12 13:30 (VO), mer. 30/12 20:15 (VO), ven. 01/01 18:15 (VO)\nClé : tmdb47117-cinematographe"
+  },
+  {
    "cle": "tmdb4978-cinematographe",
    "tmdb_id": 4978,
    "titre": "Fievel et le nouveau monde",
@@ -901,6 +812,36 @@
     "jeu. 31/12 17:30 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 18:08\nSéance : lun. 21/12 15:30 (VO)\nAutres séances : sam. 26/12 14:00 (VO), dim. 27/12 20:00 (VO), lun. 28/12 15:30 (VO), jeu. 31/12 17:30 (VO)\nClé : tmdb12493-cinematographe"
+  },
+  {
+   "cle": "tmdb46326-cinematographe",
+   "tmdb_id": 46326,
+   "titre": "Le Quai des brumes",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/46326/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "40d668459041",
+    "debut": "2026-12-21T16:00:00+01:00",
+    "fin_estimee": "2026-12-21T17:48:00+01:00",
+    "debut_texte": "lun. 21/12 16:00",
+    "fin_texte": "17:48",
+    "version": "VO française"
+   },
+   "autres_seances": [
+    "jeu. 24/12 20:15 (VO française)",
+    "ven. 25/12 18:00 (VO française)",
+    "mar. 29/12 15:45 (VO française)",
+    "jeu. 31/12 13:15 (VO française)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : lun. 21/12 16:00 (VO française)\nAutres séances : jeu. 24/12 20:15 (VO française), ven. 25/12 18:00 (VO française), mar. 29/12 15:45 (VO française), jeu. 31/12 13:15 (VO française)\nClé : tmdb46326-cinematographe"
   },
   {
    "cle": "tmdb64758-cinematographe",
@@ -1163,6 +1104,61 @@
     "ven. 01/01 13:45 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 19:50\nSéance : jeu. 24/12 17:30 (VO)\nAutres séances : lun. 28/12 20:30 (VO), ven. 01/01 13:45 (VO)\nClé : tmdb284-cinematographe"
+  },
+  {
+   "cle": "tmdb11293-cinematographe",
+   "tmdb_id": 11293,
+   "titre": "La Barbe à papa",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/11293/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "433e4f5d7be8",
+    "debut": "2026-12-24T18:15:00+01:00",
+    "fin_estimee": "2026-12-24T20:12:00+01:00",
+    "debut_texte": "jeu. 24/12 18:15",
+    "fin_texte": "20:12",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "dim. 27/12 20:15 (VO)",
+    "mer. 30/12 18:00 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 20:12\nSéance : jeu. 24/12 18:15 (VO)\nAutres séances : dim. 27/12 20:15 (VO), mer. 30/12 18:00 (VO)\nClé : tmdb11293-cinematographe"
+  },
+  {
+   "cle": "tmdb961-cinematographe",
+   "tmdb_id": 961,
+   "titre": "Le Mécano de la Générale",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/961/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "85660cd4a614",
+    "debut": "2026-12-25T18:30:00+01:00",
+    "fin_estimee": "2026-12-25T19:52:00+01:00",
+    "debut_texte": "ven. 25/12 18:30",
+    "fin_texte": "19:52",
+    "version": "Muet"
+   },
+   "autres_seances": [
+    "mer. 30/12 20:45 (Muet)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 19:52\nSéance : ven. 25/12 18:30 (Muet)\nAutres séances : mer. 30/12 20:45 (Muet)\nClé : tmdb961-cinematographe"
   },
   {
    "cle": "tmdb31203-grand_ecran_chapelle",
