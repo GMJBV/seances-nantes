@@ -11,6 +11,13 @@
    "titre": "Il faut sauver Noël",
    "tmdb_id": null
   },
+  "1000002678": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "I Play Rocky",
+   "tmdb_id": 1286656
+  },
   "1000004507": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -45,6 +52,13 @@
    "score": 1.0,
    "titre": "Mon beau-père, ma belle-fille et moi",
    "tmdb_id": 1400336
+  },
+  "1000017168": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Braves (Coward)",
+   "tmdb_id": 1437981
   },
   "1000018371": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -126,6 +140,13 @@
    "titre": "Fatherland",
    "tmdb_id": 1437696
   },
+  "1000031926": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Avis de tempête",
+   "tmdb_id": 1552265
+  },
   "1000033622": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "titre_seul",
@@ -154,6 +175,13 @@
    "titre": "King",
    "tmdb_id": 1145110
   },
+  "1000039482": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "The Education Of Jane Cumming",
+   "tmdb_id": 1609274
+  },
   "1000039483": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -174,6 +202,13 @@
    "score": 1.0,
    "titre": "Merci d'être venu",
    "tmdb_id": 1670563
+  },
+  "1000045286": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Un amour d’épouvantail",
+   "tmdb_id": 1488459
   },
   "1000046705": {
    "candidats": [
@@ -310,6 +345,13 @@
    "titre": "Santa & Cie",
    "tmdb_id": 451500
   },
+  "257584": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Ernest et Célestine en hiver",
+   "tmdb_id": 681985
+  },
   "2594": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -366,6 +408,13 @@
    "titre": "Avengers: Doomsday",
    "tmdb_id": 1003596
   },
+  "270135": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Petit Nicolas - Qu’est-ce qu’on attend pour être heureux ?",
+   "tmdb_id": 893366
+  },
   "274111": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -386,6 +435,13 @@
    "score": 1.0,
    "titre": "En attendant la neige",
    "tmdb_id": 755881
+  },
+  "294374": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Une famille de Singapour",
+   "tmdb_id": 884692
   },
   "29599": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -414,6 +470,13 @@
    "score": 1.0,
    "titre": "Wild Horse Nine",
    "tmdb_id": 891621
+  },
+  "298873": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Gabin",
+   "tmdb_id": 1312310
   },
   "299135": {
    "le": "2026-12-19T00:59:04+01:00",
@@ -464,6 +527,13 @@
    "titre": "Carmen, l’oiseau rebelle",
    "tmdb_id": 1061821
   },
+  "321790": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Corset",
+   "tmdb_id": 947493
+  },
   "324508": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -477,6 +547,13 @@
    "score": 0.88,
    "titre": "Des femmes comme les autres",
    "tmdb_id": 1001139
+  },
+  "328310": {
+   "le": "2026-12-21T17:48:59+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Maya, donne-moi un titre",
+   "tmdb_id": 1259477
   },
   "33488": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -746,6 +823,15 @@
    "titre": "Entre le ciel et l'enfer",
    "titre_original": "天国と地獄"
   },
+  "1259477": {
+   "affiche": "https://image.tmdb.org/t/p/w342/2kOXQ6KjT5DtqlFHBMyJOlQs2hq.jpg",
+   "date_sortie_fr": "2024-10-02",
+   "duree_min": 61,
+   "id": 1259477,
+   "synopsis": "Maya et son papa vivent dans deux pays différents. Pour maintenir le lien avec sa fille et continuer à lui raconter des histoires, son papa lui demande chaque soir « Maya, donne-moi un titre ». À partir de ce titre, il lui fabrique alors un dessin animé dont elle est l’héroïne. À travers ces aventures racontées par Pierre Niney, Michel Gondry donne vie à un voyage poétique et amusant qui fera rêver les petits…et sourire les grands.",
+   "titre": "Maya, donne-moi un titre",
+   "titre_original": "Maya, donne-moi un titre"
+  },
   "1260649": {
    "affiche": "https://image.tmdb.org/t/p/w342/xGWD6Fk3oREh7Wqhkc48oaKHSrn.jpg",
    "date_sortie_fr": "2026-12-23",
@@ -754,6 +840,15 @@
    "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
    "titre": "Jumanji : Bienvenue dans notre Monde",
    "titre_original": "Jumanji: Open World"
+  },
+  "1286656": {
+   "affiche": "https://image.tmdb.org/t/p/w342/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
+   "date_sortie_fr": "2026-12-23",
+   "duree_min": 128,
+   "id": 1286656,
+   "synopsis": "L'incroyable histoire vraie d'un acteur inconnu, animé par une conviction inébranlable : il n'était pas seulement destiné à écrire Rocky, il était destiné à être Rocky Balboa.Après avoir écrit le scénario de Rocky, Sylvester Stallone fait le pari le plus risqué de sa vie en misant tout sur lui-même. Il tient bon face à des obstacles insurmontables et refuse de transiger sur un point essentiel : il incarnera le rôle principal. Son audace, sa détermination et sa persévérance seront à l'origine de l'un des films les plus inspirants de tous les temps.",
+   "titre": "I Play Rocky",
+   "titre_original": "I Play Rocky"
   },
   "1300926": {
    "affiche": "https://image.tmdb.org/t/p/w342/fzbkRRQYPfDn5iWHGo4rKFpyDXg.jpg",
@@ -772,6 +867,15 @@
    "synopsis": "Vingt-quatre ans avant les Jeux qui verront triompher Katniss Everdeen, Haymitch Abernathy, 16 ans, est tiré au sort pour participer aux 50ème Hunger Games, les plus cruels jamais organisés. Dans une arène où deux fois plus de tributs s’affrontent, il s’allie à Maysilee Donner et découvre qu’un autre combat se joue en coulisses : celui contre le Capitole et le président Snow. Haymitch devra briser les règles du jeu pour faire naître une rébellion qui changera Panem à jamais.",
    "titre": "Hunger Games : Lever de soleil sur la moisson",
    "titre_original": "The Hunger Games: Sunrise on the Reaping"
+  },
+  "1312310": {
+   "affiche": "https://image.tmdb.org/t/p/w342/cVEnzhnfFvfwAeqF7hHAj6hPG7t.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 105,
+   "id": 1312310,
+   "synopsis": "Dans le nord de la France, Gabin, le petit dernier de la famille Jourdel, est destiné à reprendre la boucherie de son père. Tiraillé entre loyauté familiale et envies d’échappées, il a d’autres rêves : dresser une vache de concours, devenir éleveur canin, sauver la ferme de sa mère de la faillite. GABIN nous plonge dans la vie de ce jeune garçon, de ses 8 à ses 18 ans.",
+   "titre": "Gabin",
+   "titre_original": "Gabin"
   },
   "13320": {
    "affiche": "https://image.tmdb.org/t/p/w342/yrEN1CZbU3rsRoF0Fclpvp4WTiJ.jpg",
@@ -872,6 +976,15 @@
    "titre": "Fatherland",
    "titre_original": "Fatherland"
   },
+  "1437981": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qy5ytiCeyR9uW5HsLDOFaOQ8yEr.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 125,
+   "id": 1437981,
+   "synopsis": "Le jeune soldat Pierre veut faire ses preuves sur le front pendant la Première Guerre mondiale. Derrière les lignes, il rencontre Francis, chargé de remonter le moral des troupes.",
+   "titre": "Les Braves (Coward)",
+   "titre_original": "Les Braves"
+  },
   "1455247": {
    "affiche": "https://image.tmdb.org/t/p/w342/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
    "date_sortie_fr": "2026-12-16",
@@ -889,6 +1002,15 @@
    "synopsis": "Sur le point de se séparer de sa compagne avec qui il vit à Nancy, Léo, 49 ans, apprend la mort de son père biologique qu’il n’a jamais connu. Dans l’attente d’un rendez-vous avec un notaire en Italie, il passe quelques jours à Paris où il a vécu plus jeune. De discussions avec sa fille activiste en retrouvailles avec des fantômes de son passé, il interroge son rapport au monde et surtout sa relation aux femmes. A-t-il été droit, respectueux, aimant ?",
    "titre": "Un peu avant minuit",
    "titre_original": "Un peu avant minuit"
+  },
+  "1488459": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qoLvoJy0tnlxJ7jYVwXdPFf7oCe.jpg",
+   "date_sortie_fr": "2026-09-23",
+   "duree_min": 26,
+   "id": 1488459,
+   "synopsis": "Betty Delorge et Harry Fortepaille, deux épouvantails très amoureux, rêvent d’un mariage inoubliable. Tout semble prêt pour le grand jour… jusqu’à ce que Harry parte chercher une dernière chose indispensable à la célébration : des fleurs roses. Pendant son absence, Réginald Dufoin, un épouvantail malin et un peu trop sûr de lui, arrive avec des idées qui pourraient bien gâcher la fête.",
+   "titre": "Un amour d'épouvantail",
+   "titre_original": "The Scarecrows' Wedding"
   },
   "1502759": {
    "affiche": "https://image.tmdb.org/t/p/w342/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
@@ -916,6 +1038,15 @@
    "synopsis": "Une adolescente maladroite et sa mère supra-organisée découvrent que ce qui la rend unique pourrait bien provenir de pouvoirs magiques capables non seulement de chambouler leur vie mais aussi le monde secret des sortilèges…",
    "titre": "Billie, à la croisée des mondes",
    "titre_original": "Hexed"
+  },
+  "1552265": {
+   "affiche": "https://image.tmdb.org/t/p/w342/bKNSX1bHJv9mlTa77CwqWQ9pDsC.jpg",
+   "date_sortie_fr": "2026-12-30",
+   "duree_min": 90,
+   "id": 1552265,
+   "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor ​ national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la ​ Culture missionné par De Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s'annonce mouvementée.",
+   "titre": "Avis de tempête",
+   "titre_original": "Avis de tempête"
   },
   "1563891": {
    "affiche": "https://image.tmdb.org/t/p/w342/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
@@ -961,6 +1092,15 @@
    "synopsis": "Slimane, un vieux routier fatigué et malade, et Smaïn, son rippeur, ont pour mission de convoyer une cargaison au fin fond du Sahara algérien. En route, ils se font violemment agresser et dérober leur camion. Anna, une jeune chercheuse universitaire, et Sofiane, son compagnon de voyage, découvrent bientôt les deux hommes agonisants et leur portent secours...",
    "titre": "Route Algéricaine",
    "titre_original": "Route Algéricaine"
+  },
+  "1609274": {
+   "affiche": "https://image.tmdb.org/t/p/w342/WXvo64J78OGrqZko0t0DWWgavY.jpg",
+   "date_sortie_fr": "2026-12-23",
+   "duree_min": 114,
+   "id": 1609274,
+   "synopsis": "Édimbourg, 1810. Deux enseignantes voient leur vie basculer lorsqu'une de leurs élèves les accuse d'entretenir une liaison amoureuse.",
+   "titre": "The Education of Jane Cumming",
+   "titre_original": "The Education of Jane Cumming"
   },
   "1613021": {
    "affiche": "https://image.tmdb.org/t/p/w342/6SXZREznWh5vAQCcndzRuu2Q3Se.jpg",
@@ -1241,6 +1381,15 @@
    "titre": "Léo, le chant des océans",
    "titre_original": "The Last Whale Singer"
   },
+  "681985": {
+   "affiche": "https://image.tmdb.org/t/p/w342/kfAFq9Iy2uqetGbpsE8GBzgvbqg.jpg",
+   "date_sortie_fr": "2017-11-22",
+   "duree_min": 48,
+   "id": 681985,
+   "synopsis": "Ernest est un gros ours de Charabie. Il aime jouer de la musique et manger de la confiture. Il vit avec Célestine, une petite souris orpheline, et ils partagent sa maison. Nos deux amis ne s'ennuient jamais ! Lorsque les premiers flocons de neige commencent à tomber, ils doivent préparer l'hibernation d'Ernest : ils doivent s'occuper de Bibi, leur oie sauvage, qui s'envolera avant le grand hiver, préparer des gâteaux pour Ernest et se rendre au bal des souris pour fêter le premier jour de l'hiver.",
+   "titre": "Ernest et Célestine en hiver",
+   "titre_original": "Ernest et Célestine en hiver"
+  },
   "755881": {
    "affiche": "https://image.tmdb.org/t/p/w342/y04lmdzKNie3SSTLMAJUxLq7wyA.jpg",
    "date_sortie_fr": "2020-11-18",
@@ -1277,6 +1426,15 @@
    "titre": "Antonia et ses filles",
    "titre_original": "Antonia"
   },
+  "884692": {
+   "affiche": "https://image.tmdb.org/t/p/w342/sDFIn7LhQiCASImiXvtA2XehL7c.jpg",
+   "date_sortie_fr": "2026-12-23",
+   "duree_min": 157,
+   "id": 884692,
+   "synopsis": "Singapour, aujourd’hui. Junyang, 21 ans, est amoureux d’une jeune fille timide et rêve sa vie sans accomplir grand-chose. Son père, un veuf qui travaille dur pour les faire vivre, courtise une femme exubérante. Ensemble, les deux générations devront cohabiter et réinventer une famille.",
+   "titre": "Une famille de Singapour",
+   "titre_original": "我们不是陌生人"
+  },
   "891621": {
    "affiche": "https://image.tmdb.org/t/p/w342/hnBtud9vLr9arsUW8nxrzIz2uA4.jpg",
    "date_sortie_fr": "2026-11-04",
@@ -1285,6 +1443,15 @@
    "synopsis": "Peu avant le coup d'État chilien de 1973, deux agents de la CIA, Chris et Lee, sont envoyés de Santiago vers l'île de Pâques par leur supérieur, MJ. Au milieu des statues emblématiques de l'île, tandis que ces partenaires de longue date sont confrontés à leur sombre passé et aux complots en cours, Chris noue une relation avec deux étudiantes rebelles qui menace de faire basculer dans le chaos leur séjour dans ce paradis isolé…",
    "titre": "Wild Horse Nine",
    "titre_original": "Wild Horse Nine"
+  },
+  "893366": {
+   "affiche": "https://image.tmdb.org/t/p/w342/96IgO4KJrry9k5ZVrwJxsLFgubF.jpg",
+   "date_sortie_fr": "2022-10-12",
+   "duree_min": 82,
+   "id": 893366,
+   "synopsis": "Penchés sur une large feuille blanche quelque part entre Montmartre et Saint-Germain-des-Prés, Jean-Jacques Sempé et René Goscinny donnent vie à un petit garçon rieur et malicieux, le Petit Nicolas. Entre camaraderie, disputes, bagarres, jeux, bêtises, et punitions à la pelle, Nicolas vit une enfance faite de joies et d’apprentissages. Au fil du récit, le garçon se glisse dans l’atelier de ses créateurs, et les interpelle avec drôlerie. Sempé et Goscinny lui raconteront leur rencontre, leur amitié, mais aussi leurs parcours, leurs secrets et leur enfance.",
+   "titre": "Le Petit Nicolas - Qu'est-ce qu'on attend pour être heureux ?",
+   "titre_original": "Le Petit Nicolas - Qu'est-ce qu'on attend pour être heureux ?"
   },
   "943042": {
    "affiche": "https://image.tmdb.org/t/p/w342/9ANnTrU9PUtd88C2RlfbpClmH1Q.jpg",
@@ -1303,6 +1470,15 @@
    "synopsis": "Un célèbre pianiste vieillissant reçoit un jour une lettre d'une jeune femme inconnue de lui, Lisa Berndle. Celle-ci lui retrace l'amour qu'elle a éprouvé secrètement pour lui depuis son enfance. Elle évoque les rares étreintes que ce volage amant voulut bien lui accorder d'où d'ailleurs naquit un enfant, mort depuis du typhus. Elle a épousé un diplomate sans lui cacher que son cœur était ailleurs. C'est sur son lit de mort qu'elle rédige cette terrible missive. Le pianiste comprend alors pourquoi un diplomate viennois l'a provoqué en duel la veille.",
    "titre": "Lettre d'une inconnue",
    "titre_original": "Letter from an Unknown Woman"
+  },
+  "947493": {
+   "affiche": "https://image.tmdb.org/t/p/w342/h4YDklaLjbgdu9yUr6vNybnrnzX.jpg",
+   "date_sortie_fr": "2026-10-14",
+   "duree_min": 91,
+   "id": 947493,
+   "synopsis": "Dans une ferme au cœur de la Beauce, Christophe, 11 ans, règle ses pas sur ceux de son père. Mais à l’école, à la maison, sur le tracteur, Christophe penche… et tombe. Il est obligé de porter un corset pour filer droit. Tandis que la ferme traverse des moments difficiles, Christophe grandit comme il peut. Il découvre la musique et fait la rencontre de Clara, avec qui tout semble devenir possible.",
+   "titre": "Le Corset",
+   "titre_original": "Le Corset"
   },
   "949": {
    "affiche": "https://image.tmdb.org/t/p/w342/e0xv5Y7UVrhKEVy1g3URMLLVDYB.jpg",
