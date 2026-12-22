@@ -112,6 +112,13 @@
    "titre": "La Bola Negra",
    "tmdb_id": 1422041
   },
+  "1000026311": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Les Horizons disparus",
+   "tmdb_id": 1449737
+  },
   "1000027155": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "titre_seul",
@@ -247,6 +254,15 @@
    "titre": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
    "tmdb_id": null
   },
+  "1000054547": {
+   "candidats": [
+    1504729
+   ],
+   "le": "2026-12-22T15:56:12+01:00",
+   "raison": "score insuffisant (titre_seul) : meilleur 0.30",
+   "titre": "Athimanoharam",
+   "tmdb_id": null
+  },
   "108016": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -289,12 +305,40 @@
    "titre": "Heat",
    "tmdb_id": 949
   },
+  "14679": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "L'Univers de Jacques Demy",
+   "tmdb_id": 200011
+  },
+  "1483": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Documenteur",
+   "tmdb_id": 157160
+  },
+  "1513": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "titre_seul+duree",
+   "score": 0.7,
+   "titre": "La Pointe Courte",
+   "tmdb_id": 54436
+  },
   "15131": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
    "score": 1.0,
    "titre": "Balto chien-loup, héros des neiges",
    "tmdb_id": 21032
+  },
+  "1517": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Salut les Cubains",
+   "tmdb_id": 144599
   },
   "193": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -492,6 +536,13 @@
    "titre": "Du fioul dans les artères",
    "tmdb_id": 1084814
   },
+  "309927": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Qui sera tué demain ?",
+   "tmdb_id": 99543
+  },
   "312529": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -562,6 +613,13 @@
    "titre": "L'Eclipse",
    "tmdb_id": 21135
   },
+  "4260": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Dérive",
+   "tmdb_id": 272060
+  },
   "427": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -575,6 +633,20 @@
    "score": 1.0,
    "titre": "La Famille indienne",
    "tmdb_id": 10757
+  },
+  "472": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "fr+annee",
+   "score": 1.0,
+   "titre": "Model Shop",
+   "tmdb_id": 85942
+  },
+  "5028": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Le Bel Indifférent",
+   "tmdb_id": 152797
   },
   "50409": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -618,12 +690,33 @@
    "titre": "Marie Antoinette",
    "tmdb_id": 1887
   },
+  "59125": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "titre_seul+duree",
+   "score": 0.88,
+   "titre": "Mysterious Skin",
+   "tmdb_id": 11171
+  },
   "617": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
    "score": 1.0,
    "titre": "L'Impératrice rouge",
    "tmdb_id": 31527
+  },
+  "64968": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Lola",
+   "tmdb_id": 40641
+  },
+  "6728": {
+   "le": "2026-12-22T15:56:12+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Jacquot de Nantes",
+   "tmdb_id": 41789
   },
   "7122": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -676,6 +769,7 @@
   }
  },
  "durees": {
+  "11171": 105,
   "1145110": 197,
   "1157724": 63,
   "1157902": 63,
@@ -684,6 +778,7 @@
   "1437696": 82,
   "1587905": 41,
   "1587907": 41,
+  "1613196": 1,
   "1660580": null,
   "1669639": 17,
   "1732066": 3,
@@ -693,6 +788,7 @@
   "299579": 81,
   "339543": 84,
   "364520": 90,
+  "54436": 86,
   "775312": 10,
   "943042": 48
  },
@@ -759,6 +855,15 @@
    "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu'il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d'exister.",
    "titre": "Du fioul dans les artères",
    "titre_original": "Du fioul dans les artères"
+  },
+  "11171": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qqiXCXZd893oiP9Tk5Y5FcwCnw3.jpg",
+   "date_sortie_fr": "2005-03-30",
+   "duree_min": 105,
+   "id": 11171,
+   "synopsis": "À huit ans, Brian Lackey se réveille dans la cave de sa maison, le nez en sang, sans aucune idée de ce qui a pu lui arriver. Sa vie change complètement après cet incident : peur du noir, cauchemars, évanouissements… Dix ans plus tard, il est certain d'avoir été enlevé par des extraterrestres et pense que seul Neil Mc Cormick pourrait avoir la clé de l'énigme. Ce dernier est un outsider à la beauté du diable, une petite frappe dont tout le monde tombe amoureux mais qui ne s'attache à personne. Il regrette encore la relation qu'il avait établie avec son coach de baseball quand il avait huit ans. Brian tente de retrouver Neil pour dénouer le mystère qui les empêche de vivre…",
+   "titre": "Mysterious Skin",
+   "titre_original": "Mysterious Skin"
   },
   "1117898": {
    "affiche": "https://image.tmdb.org/t/p/w342/jBcFgdERUGw0au9fYZc5X9M8Dfs.jpg",
@@ -985,6 +1090,24 @@
    "titre": "Les Braves (Coward)",
    "titre_original": "Les Braves"
   },
+  "144599": {
+   "affiche": "https://image.tmdb.org/t/p/w342/lsFFLB1dPQVyGRAiaFTPPkynDoE.jpg",
+   "date_sortie_fr": "1963-11-26",
+   "duree_min": 30,
+   "id": 144599,
+   "synopsis": "Quatre ans après l'arrivée de Fidel Castro, Agnès Varda a ramené de Cuba 1800 photos et en fait un documentaire didactique et divertissant.",
+   "titre": "Salut les Cubains",
+   "titre_original": "Salut les Cubains"
+  },
+  "1449737": {
+   "affiche": "https://image.tmdb.org/t/p/w342/4N30kfGXM95H2xmhiuYcQI1qS8t.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 100,
+   "id": 1449737,
+   "synopsis": "Boca Chica, Texas. Niché entre le golfe du Mexique et le Rio Grande, ce village est rythmé par le clapotis des vagues. Mais cette région sauvage est en proie à des transformations irréversibles. Les marais ont été asséchés, les plages fermées et les maisons rachetées : l’ombre qui plane sur la plage est celle d’une fusée de cinquante étages, prête à être lancée dans l’espace.",
+   "titre": "Les Horizons disparus",
+   "titre_original": "Shifting Baselines"
+  },
   "1455247": {
    "affiche": "https://image.tmdb.org/t/p/w342/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
    "date_sortie_fr": "2026-12-16",
@@ -1030,6 +1153,15 @@
    "titre": "Hair, Paper, Water...",
    "titre_original": "Tóc, giấy và nước..."
   },
+  "152797": {
+   "affiche": "https://image.tmdb.org/t/p/w342/y5L8XgNYk6JvG4b83JMLaaWOMdT.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 28,
+   "id": 152797,
+   "synopsis": "Dans une petite chambre d’hôtel, une femme attend. Elle guette les bruits sur le palier, téléphone dans un bar pour y demander des nouvelles de son amant. Quand celui-ci rentre, elle lui exprime sa lassitude, sa jalousie, sa colère.",
+   "titre": "Le Bel Indifférent",
+   "titre_original": "Le Bel Indifférent"
+  },
   "1538497": {
    "affiche": "https://image.tmdb.org/t/p/w342/r2JzhxYaRlPgIndM6wGLJJftTmG.jpg",
    "date_sortie_fr": "2026-11-25",
@@ -1074,6 +1206,15 @@
    "synopsis": "Claude, 76 ans, aussi charmant qu’irresponsable, est mis à la porte par sa (quatrième) femme. Il se retrouve alors en garde alternée chez ses enfants, qu'il a pourtant évité toute sa vie. Cette cohabitation explosive et improbable pourrait bien, contre toute attente, recoller les morceaux d’une famille qu’il avait laissé filer.",
    "titre": "Claude",
    "titre_original": "Claude"
+  },
+  "157160": {
+   "affiche": "https://image.tmdb.org/t/p/w342/urvqlrrzYKaMcFEfDZmSlk8UKTa.jpg",
+   "date_sortie_fr": "1982-01-20",
+   "duree_min": 64,
+   "id": 157160,
+   "synopsis": "À Los Angeles, une Française, Émilie, séparée de l'homme qu'elle aime, cherche un logement pour elle et son fils de 8 ans, Martin. Elle en trouve un, y installe des meubles récupérés dans les déchets jetés à la rue. Son désarroi est plus exprimé par les autres qu'elle observe que par elle-même, vivant silencieusement un exil démultiplié. Elle tape à la machine face à l'océan. Quelques flashes de sa passion passée la troublent et elle consacre à son fils toute son affection.",
+   "titre": "Documenteur",
+   "titre_original": "Documenteur"
   },
   "1585": {
    "affiche": "https://image.tmdb.org/t/p/w342/niniH26VfSTF7fefLWwipvNFGbL.jpg",
@@ -1165,6 +1306,15 @@
    "titre": "Twin Peaks : Les 7 derniers jours de Laura Palmer",
    "titre_original": "Twin Peaks: Fire Walk with Me"
   },
+  "200011": {
+   "affiche": "https://image.tmdb.org/t/p/w342/fppXMHaBWA0JC6O2pKWcGZlqpuy.jpg",
+   "date_sortie_fr": "1995-09-22",
+   "duree_min": 92,
+   "id": 200011,
+   "synopsis": "« Après avoir fait un film de fiction sur l'enfance de Jacques, mon intention a été de faire un documentaire – relativement objectif – sur Jacques Demy, adulte et cinéaste. J'ai recueilli des témoignages et suscité des réactions. J'ai moi-même apporté des souvenirs et des documents sur lui mais j'ai souvent passé le relais à ses amis, à ses proches, aux acteurs et actrices qui ont travaillé avec lui, à des \"fans\" et à trois demoiselles qui ne l'ont pas connu mais qui circulent naturellement dans son univers. » (Agnès Varda)",
+   "titre": "L'Univers de Jacques Demy",
+   "titre_original": "L'Univers de Jacques Demy"
+  },
   "21032": {
    "affiche": "https://image.tmdb.org/t/p/w342/hvW8zxRumDjqWDR1MoCoPzxflS9.jpg",
    "date_sortie_fr": "1996-07-10",
@@ -1191,6 +1341,15 @@
    "synopsis": "Kay et Buckley Dunstan attendent un bébé... Les deux parents se disputent sans cesse et n'ont qu'un mot à la bouche : \"divorce\". La grand-mère, fière de sa future descendance multiplie les mondanités pour en informer tout leur entourage. Quant à Stanley, le père de Kay, il s'imagine mal dans son futur rôle de grand-père attentionné, au point d'en faire des cauchemars. Quand enfin l'enfant arrive, la vie s'organise bon an mal an autour du nourrisson. Et comme en plus, il s'appelle Stanley junior, le grand-père n'a d'autres choix que d'assumer ses responsabilités.",
    "titre": "Allons donc, papa !",
    "titre_original": "Father's Little Dividend"
+  },
+  "272060": {
+   "affiche": "https://image.tmdb.org/t/p/w342/m7x7DFItoDCkufOucq0g5aTnXiW.jpg",
+   "date_sortie_fr": "1964-08-19",
+   "duree_min": 81,
+   "id": 272060,
+   "synopsis": "Adepte de la débrouille, Jacquie, 20 ans, mène une existence sans attaches entre Paris et le sud de la France. Ce matin-là, elle quitte la capitale en compagnie de Pierre, un ami guitariste, pour la côte méditerranéenne.",
+   "titre": "La dérive",
+   "titre_original": "La Dérive"
   },
   "284": {
    "affiche": "https://image.tmdb.org/t/p/w342/jLnfigRYCOtWctAKEbAjPFnUiBg.jpg",
@@ -1263,6 +1422,24 @@
    "synopsis": "Helen, une ancienne danseuse de cabaret venue d'Allemagne est mariée à un chimiste américain, Edward Faraday, malheureusement gravement irradié par du radium. Pour gagner de l'argent et ainsi faire soigner son mari en Europe, Helen retourne sur scène, dans le rôle de « Vénus blonde », et obtient chaque nuit un vif succès. Elle se sent aussi très attirée par un fringant homme politique : Nick Townsend captivé par la Vénus blonde, qui va lui offrir un soutien financier…",
    "titre": "Blonde Vénus",
    "titre_original": "Blonde Venus"
+  },
+  "40641": {
+   "affiche": "https://image.tmdb.org/t/p/w342/cdHH3cn00f9pAxR9pFS4B0zsFLA.jpg",
+   "date_sortie_fr": "1961-03-03",
+   "duree_min": 90,
+   "id": 40641,
+   "synopsis": "Lola est le nom de scène de Cécile, danseuse et chanteuse travaillant comme entraîneuse dans un cabaret de Nantes. Se prostituant à l’occasion, elle est bien connue des marins de passage. Elle partage ses nuits avec Frankie, un marin américain, en escale à Nantes. Frankie lui rappelle son grand amour, Michel avec qui elle a eu un petit garçon, aujourd'hui âgé de 7 ans. Ce dernier l'a quittée pour faire fortune dans le Pacifique ignorant qu'elle était enceinte. Le jour même où Michel revient dans l’anonymat d’abord — malgré sa belle voiture américaine — Lola tombe nez à nez avec Roland Cassard, un ami d'enfance qui ne l’avait d'ailleurs pas reconnu. Errant sans but dans l’existence, entre petits boulots et périodes de bohème existentielle, Roland est un habitué d’une petit café du port où par ailleurs la mère du fameux Michel exerce ses talents d’aquarelliste : elle aussi est sans nouvelles de son fils…",
+   "titre": "Lola",
+   "titre_original": "Lola"
+  },
+  "41789": {
+   "affiche": "https://image.tmdb.org/t/p/w342/pBZ7IzqUZBBqWpnppJWzWpgUBTD.jpg",
+   "date_sortie_fr": "1991-05-15",
+   "duree_min": 118,
+   "id": 41789,
+   "synopsis": "Il était une fois un garçon, élevé dans un garage où tout le monde aimait chanter. C'était en 1939, il avait 8 ans, il aimait les marionnettes et les opérettes. Puis il a voulu faire du cinéma mais son père lui a fait étudier la mécanique. C'est de Jacques Demy qu'il s'agit et de ses souvenirs. C'est une enfance heureuse qui nous est contée, malgré les évènements de la guerre et de l'après-guerre.",
+   "titre": "Jacquot de Nantes",
+   "titre_original": "Jacquot de Nantes"
   },
   "429": {
    "affiche": "https://image.tmdb.org/t/p/w342/qEr65B4yGlsmLQjcM0xjSUMfZS2.jpg",
@@ -1345,6 +1522,15 @@
    "titre": "La Flèche Bleue",
    "titre_original": "La freccia azzurra"
   },
+  "54436": {
+   "affiche": "https://image.tmdb.org/t/p/w342/1u1Iw5R813xXFFhmoM1xZPDVruB.jpg",
+   "date_sortie_fr": "1956-01-04",
+   "duree_min": 86,
+   "id": 54436,
+   "synopsis": "Un couple séjourne à la Pointe Courte, le quartier des pêcheurs de Sète : lui est un enfant du pays, elle une parisienne qui découvre les lieux où son mari a grandi. Ils font le point sur leur amour, tandis que les familles de pêcheurs font face aux difficultés de la vie quotidienne.",
+   "titre": "La Pointe courte",
+   "titre_original": "La Pointe courte"
+  },
   "559525": {
    "affiche": "https://image.tmdb.org/t/p/w342/8t5JLCVX9KzPN578XclvRKFOYvB.jpg",
    "date_sortie_fr": "2018-11-21",
@@ -1407,6 +1593,15 @@
    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
    "titre": "Wildwood : La prophétie de la forêt",
    "titre_original": "Wildwood"
+  },
+  "85942": {
+   "affiche": "https://image.tmdb.org/t/p/w342/yzwcXSS9vdmEiEr4vMsoc66PBzR.jpg",
+   "date_sortie_fr": "1969-05-14",
+   "duree_min": 97,
+   "id": 85942,
+   "synopsis": "George est sur le point de partir au service militaire. Auparavant, il veut sauvegarder son seul bien, une voiture de sport. Pour cela il doit trouver cent dollars. En poursuivant l'argent, il rencontre Lola, jeune Francaise qui survit en faisant des photos sexy.",
+   "titre": "Model Shop",
+   "titre_original": "Model Shop"
   },
   "875": {
    "affiche": "https://image.tmdb.org/t/p/w342/cQnLAKvJTnX4gS4yiMy70q7qRZJ.jpg",
@@ -1497,6 +1692,15 @@
    "synopsis": "En 1861, en Géorgie à Marietta, Johnnie Gray à deux amours : sa locomotive, la « Générale », qu'il conduit pour la compagnie ferroviaire « Western et Atlantique » et sa fiancée, Annabelle Lee. Mais la guerre de Sécession éclate. Le père et le frère d'Annabelle s'enrôlent dans l'armée des Sudistes. Sur les demande et pression de sa fiancée, Johnnie, se présente au bureau de recrutement. Mais il jugé plus utile pour le Sud à son poste de conducteur. Ce refus militaire entache la réputation de Johnnie et dépose un soupçon de couardise de la part de sa fiancée et de sa belle-famille. Un an plus tard, pour répondre à un plan militaire établi, des soldats yankees volent sa « Générale » et enlèvent dans la foulée sa fiancée, Annabelle, qui était également dans le train. Johnnie part à la poursuite de ses deux amours et devra relever bien des défis...",
    "titre": "Le Mécano de la Générale",
    "titre_original": "The General"
+  },
+  "99543": {
+   "affiche": "https://image.tmdb.org/t/p/w342/eGYg30sT36sHrqaNaKdNzAfgeq8.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 94,
+   "id": 99543,
+   "synopsis": "Valerio, un quarantenaire à la vie ratée, reçoit une lettre anonyme lui annonçant qu’un présentateur célèbre de programmes pour enfant est sur le point d’être assassiné, il y a même le jour et l’heure. Valerio se rend à la police pour lui confier le pli suspect mais cette dernière ne lui prête aucune attention. Il se rend à la télévision pour rencontrer et avertir le présentateur mais Valerio retrouve ce dernier mort, la tête fracassée à coups de marteau. Une seconde missive lui parvient. Elle annonce cette fois la mort imminente d’un footballeur célèbre. Valerio se rend à l’entrainement, mitraille le footballeur de photos et se décide quand même à aller lui parler. Mais il le retrouve mort dans son vestiaire, la tête également fracassée à coups de marteau…",
+   "titre": "Qui sera tué demain ?",
+   "titre_original": "Il mostro"
   }
  }
 }
