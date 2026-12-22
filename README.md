@@ -97,11 +97,14 @@ Le serveur local sert la page avec la même arborescence que GitHub Pages :
 
 ## La page web
 
-- **Navigation :** Aujourd'hui, Demain, puis jour par jour sur l'horizon, et une vue « Semaine » (7 prochains jours). Les jours sans séance pour les filtres en cours sont grisés.
-- **Filtres combinables :** cinémas (plusieurs au choix), version (**VO par défaut** / VF / Toutes), tranche horaire, séances spéciales uniquement, « ⭐ Mes films à l'affiche », CinéPass, plus une recherche par titre. Les filtres sont mémorisés.
-- **Fiche film :** affiche (chargement différé), durée, synopsis dépliable, lien Letterboxd, horaires par cinéma avec heure de fin estimée et badges (version, avant-première, reprise, événement, CinéPass, format). Un clic sur un horaire ouvre la réservation.
-- **Masquer ce film :** le film est mémorisé dans le navigateur. Le bouton « Films masqués (X) » permet de le réafficher.
-- **Watchlist :** `?watchlist=…` est fusionné avec la liste locale, active le filtre « Mes films », puis disparaît de l'URL. On peut aussi ajouter ou retirer un film avec ☆/★.
+- **Navigation :** jour par jour sur l'horizon, plus une vue « Semaine » (7 prochains jours). La page s'ouvre sur le premier jour qui a encore des séances. Les jours sans séance pour les filtres en cours sont grisés.
+- **Version :** **VO par défaut**, VF ou Toutes, toujours visible en haut de page.
+- **Filtres combinables :** cinémas (plusieurs au choix), tranche horaire, « Mes films », séances spéciales, CinéPass, plus une recherche par titre. Les filtres sont mémorisés.
+- **Fiche film :** repliée, elle montre l'affiche, la durée, les étiquettes (Pathé Nantes, Cinématographe, avant-première, reprise, événement) et le nombre de séances. Un clic la déplie : horaires par cinéma avec heure de fin estimée, version et format, puis synopsis, lien Letterboxd et « Masquer ce film ». Un clic sur un horaire ouvre la réservation.
+- **Masquer ce film :** le film est mémorisé dans le navigateur, avec un bouton « Annuler » pendant quelques secondes. « Films masqués (X) », dans les filtres, permet de le réafficher.
+- **Watchlist :** `?watchlist=…` est fusionné avec la liste locale, active le filtre « Mes films », puis disparaît de l'URL. L'étoile ajoute ou retire un film.
+- **Onglet resté ouvert :** au retour sur la page, les séances passées disparaissent et les données de plus de 30 minutes sont rechargées.
+- **Polices :** Barlow, chargée depuis Google Fonts. Si elle est indisponible, la page utilise la police du système.
 - **Données privées :** masquages, watchlist et filtres restent dans le `localStorage` du navigateur. Rien n'est envoyé ailleurs.
 
 ## Fonctionnement

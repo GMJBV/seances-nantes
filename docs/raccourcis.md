@@ -214,7 +214,7 @@ Les rappels sans URL Letterboxd au format `/tmdb/ID` sont simplement ignorés.
 | 11 | **URL** | `https://gmjbv.github.io/seances-nantes/?watchlist=ListeIDs` |
 | 12 | **Ouvrir les URL** ❓ | |
 
-> **Test 6** : la page s'ouvre avec le filtre **⭐ Mes films à l'affiche** actif et seulement tes films. Le paramètre `?watchlist=…` disparaît aussitôt de la barre d'adresse : la page l'a enregistré localement et nettoyé l'URL.
+> **Test 6** : la page s'ouvre avec le filtre **Mes films** actif et seulement tes films. Le paramètre `?watchlist=…` disparaît aussitôt de la barre d'adresse : la page l'a enregistré localement et nettoyé l'URL.
 >
 > Si un film de ta liste n'est pas à l'affiche, il n'apparaît pas. Si aucun ne l'est, la page affiche « Aucun film de ta liste n'a de séance pour cette sélection. »
 

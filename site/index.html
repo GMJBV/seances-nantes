@@ -4,39 +4,38 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
   <meta name="color-scheme" content="dark">
-  <meta name="theme-color" content="#0c0a0d">
+  <meta name="theme-color" content="#2b0a15">
   <meta name="robots" content="noindex">
+  <meta name="description" content="Les séances de sept cinémas de Nantes et des environs, en VO d’abord.">
+  <meta http-equiv="Content-Security-Policy" content="default-src 'self'; img-src 'self' data: https:; style-src 'self' https://fonts.googleapis.com; font-src https://fonts.gstatic.com; connect-src 'self'; base-uri 'none'; form-action 'none'">
   <title>Séances à Nantes</title>
+  <link rel="icon" href="favicon.svg" type="image/svg+xml">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link rel="stylesheet" href="https://fonts.googleapis.com/css2?family=Barlow+Condensed:wght@600;700&family=Barlow:wght@400;500;600&display=swap">
   <link rel="stylesheet" href="style.css">
-  <link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 100 100'%3E%3Ctext y='.9em' font-size='90'%3E%F0%9F%8E%AC%3C/text%3E%3C/svg%3E">
   <script src="app.js" defer></script>
 </head>
 <body>
   <header class="entete">
-    <div class="entete__ligne">
-      <h1 class="titre-site">Séances <span>à Nantes</span></h1>
-      <p class="maj" id="maj" aria-live="polite">Chargement…</p>
+    <h1>Séances à Nantes</h1>
+    <p id="maj">Chargement…</p>
+  </header>
+
+  <section class="outils" aria-label="Recherche et filtres">
+    <div class="segments" id="filtre-version" role="group" aria-label="Version">
+      <button type="button" data-valeur="VO">VO</button>
+      <button type="button" data-valeur="VF">VF</button>
+      <button type="button" data-valeur="toutes">Toutes</button>
     </div>
-    <nav class="jours" id="jours" aria-label="Choix du jour"></nav>
-    <div class="barre-filtres">
-      <button type="button" class="bouton-filtres" id="bouton-filtres" aria-expanded="false" aria-controls="filtres">
-        Filtres <span class="compteur" id="nb-filtres" hidden></span>
-      </button>
-      <input type="search" id="recherche" class="recherche" placeholder="Rechercher un film…" aria-label="Rechercher un film" autocomplete="off">
-      <button type="button" class="lien-masques" id="ouvrir-masques" hidden>Films masqués (<span id="nb-masques">0</span>)</button>
-    </div>
-    <section class="filtres" id="filtres" hidden aria-label="Filtres">
+    <button type="button" class="bouton" id="bouton-filtres" aria-expanded="false" aria-controls="filtres">
+      Filtres<span class="compteur" id="nb-filtres" hidden></span>
+    </button>
+    <input type="search" id="recherche" placeholder="Rechercher un film" aria-label="Rechercher un film" autocomplete="off">
+
+    <div class="filtres" id="filtres" hidden>
       <fieldset>
         <legend>Cinémas</legend>
         <div class="puces" id="filtre-cinemas"></div>
-      </fieldset>
-      <fieldset>
-        <legend>Version</legend>
-        <div class="segments" id="filtre-version" role="radiogroup">
-          <button type="button" data-valeur="VO">VO</button>
-          <button type="button" data-valeur="VF">VF</button>
-          <button type="button" data-valeur="toutes">Toutes</button>
-        </div>
       </fieldset>
       <fieldset>
         <legend>Horaire</legend>
@@ -48,40 +47,47 @@
         </div>
       </fieldset>
       <fieldset>
-        <legend>Séances</legend>
-        <div class="segments" id="filtre-type" role="radiogroup">
-          <button type="button" data-valeur="toutes">Toutes</button>
-          <button type="button" data-valeur="speciales">Spéciales uniquement</button>
-        </div>
-      </fieldset>
-      <fieldset>
-        <legend>Raccourcis</legend>
+        <legend>Afficher seulement</legend>
         <div class="puces">
-          <button type="button" id="filtre-watchlist">⭐ Mes films à l’affiche</button>
+          <button type="button" id="filtre-watchlist">Mes films</button>
+          <button type="button" id="filtre-speciales">Séances spéciales</button>
           <button type="button" id="filtre-cinepass">CinéPass</button>
         </div>
       </fieldset>
-      <button type="button" class="reinitialiser" id="reinitialiser">Réinitialiser les filtres</button>
-    </section>
-  </header>
+      <div class="filtres__pied">
+        <button type="button" class="lien" id="reinitialiser">Réinitialiser</button>
+        <button type="button" class="lien" id="ouvrir-masques" hidden></button>
+      </div>
+    </div>
+  </section>
 
-  <div class="alertes" id="alertes"></div>
-  <main id="contenu" class="contenu" aria-live="polite">
-    <p class="etat">Chargement des séances…</p>
+  <nav class="jours" id="jours" aria-label="Choix du jour"></nav>
+
+  <main>
+    <div id="alertes"></div>
+    <div class="intitule">
+      <h2 id="intitule"></h2>
+      <p id="bilan" role="status"></p>
+      <button type="button" class="bouton" id="quitter-film" hidden>Voir tous les films</button>
+    </div>
+    <div class="films" id="films"></div>
   </main>
+
+  <footer>
+    <p>Horaires AlloCiné, fiches <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a>. Ce site utilise l’API de TMDB mais n’est ni approuvé ni certifié par TMDB.</p>
+    <p>Les heures de fin sont estimées. La mention CinéPass est indicative.</p>
+  </footer>
 
   <dialog class="tiroir" id="tiroir-masques" aria-labelledby="titre-masques">
     <div class="tiroir__entete">
       <h2 id="titre-masques">Films masqués</h2>
-      <button type="button" class="fermer" id="fermer-masques" aria-label="Fermer">✕</button>
+      <button type="button" class="bouton" id="fermer-masques">Fermer</button>
     </div>
-    <ul class="liste-masques" id="liste-masques"></ul>
-    <button type="button" class="reinitialiser" id="tout-reafficher">Tout réafficher</button>
+    <ul id="liste-masques"></ul>
+    <button type="button" class="lien" id="tout-reafficher">Tout réafficher</button>
   </dialog>
 
-  <footer class="pied">
-    Séances : AlloCiné · Fiches : <a href="https://www.themoviedb.org/" rel="noopener">TMDB</a> (ce site n’est ni approuvé ni certifié par TMDB) ·
-    Badge CinéPass indicatif · Heure de fin estimée (durée + marge)
-  </footer>
+  <div class="annonce" id="annonce" role="status" hidden></div>
+  <noscript>Cette page a besoin de JavaScript pour afficher les séances.</noscript>
 </body>
 </html>

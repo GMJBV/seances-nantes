@@ -11,6 +11,7 @@ const FUSEAU = "Europe/Paris";
 const CLES = { masques: "seances.masques", watchlist: "seances.watchlist", filtres: "seances.filtres" };
 const FILTRES_DEFAUT = { cinemas: [], version: "VO", tranches: [], type: "toutes", watchlist: false, cinepass: false };
 const LIBELLES_TAGS = { preview: "Avant-première", rediff: "Reprise", evenement: "Événement" };
+const PEREMPTION_MS = 30 * 60 * 1000; // au retour sur l'onglet, recharge les données plus vieilles que ça
 const JOURS_COURTS = ["dim.", "lun.", "mar.", "mer.", "jeu.", "ven.", "sam."];
 const MOIS_COURTS = ["janv.", "févr.", "mars", "avr.", "mai", "juin", "juil.", "août", "sept.", "oct.", "nov.", "déc."];
 const SEMAINE = "semaine";
@@ -48,7 +49,9 @@ const etat = {
   watchlist: new Set(),
   filmCible: null,          // ID TMDB (chaîne) si ?film=
   ordreCinemas: [],
-  ouverts: new Set(),       // fiches dont les horaires sont dépliés (le temps de la visite)
+  ouverts: new Set(),       // fiches dépliées (le temps de la visite)
+  source: "",               // fichier de données
+  chargeA: 0,               // horodatage du dernier chargement réussi
 };
 
 // ------------------------------------------------------------------ utilitaires
@@ -86,6 +89,17 @@ function jourSemaine(iso) {
   const [a, m, j] = iso.split("-").map(Number);
   return new Date(Date.UTC(a, m - 1, j)).getUTCDay();
 }
+
+const pluriel = (n, mot) => `${n} ${mot}${n > 1 ? "s" : ""}`;
+
+/** « samedi 19 décembre » */
+function texteJourLong(iso) {
+  return new Intl.DateTimeFormat("fr-FR", { timeZone: "UTC", weekday: "long", day: "numeric", month: "long" })
+    .format(new Date(`${iso}T00:00:00Z`)).replace(/\b1 /, "1er ");
+}
+
+/** N'accepte que les liens https fournis par les sources. */
+const lienSur = (url) => (typeof url === "string" && url.startsWith("https://") ? url : null);
 
 /** « sam. 19 déc. » */
 function texteJour(iso) {
@@ -219,206 +233,239 @@ function joursDisponibles() {
   return jours;
 }
 
+/** Premier jour ayant une séance avec les filtres actuels (aujourd'hui à défaut). */
+function premierJourUtile() {
+  const compte = compterParJour();
+  return joursDisponibles().find((j) => compte[j]) || aujourdhuiParis();
+}
+
+function boutonJour(valeur, nom, numero, { vide = false, titre = null } = {}) {
+  return h("button", {
+    type: "button", id: `jour-${valeur}`, class: `jour${vide ? " jour--vide" : ""}`, title: titre,
+    "aria-pressed": String(!etat.filmCible && etat.jour === valeur),
+    onclick: () => { oublierFilmCible(); etat.jour = valeur; rendre(); },
+  }, nom, h("b", {}, numero));
+}
+
 function rendreJours() {
   const nav = document.getElementById("jours");
+  const defilement = nav.scrollLeft;
   const compte = compterParJour();
-  nav.replaceChildren(
-    ...joursDisponibles().map((j, i) => {
-      const nom = i === 0 ? "Aujourd’hui" : i === 1 ? "Demain" : JOURS_COURTS[jourSemaine(j)];
-      const n = compte[j] || 0;
-      return h("button", {
-        type: "button", class: `jour${n ? "" : " vide"}`, "aria-pressed": String(etat.jour === j),
-        title: `${n} séance${n > 1 ? "s" : ""}`,
-        onclick: () => { etat.jour = j; etat.filmCible = null; rendre(); },
-      }, h("small", {}, nom), h("b", {}, texteJour(j).split(" ").slice(1).join(" ")));
-    }),
-    h("button", {
-      type: "button", class: "jour", "aria-pressed": String(etat.jour === SEMAINE),
-      onclick: () => { etat.jour = SEMAINE; rendre(); },
-    }, h("small", {}, "Vue"), h("b", {}, "Semaine")),
-  );
+  const jours = joursDisponibles().map((j, i) => {
+    const nom = i === 0 ? "Auj." : i === 1 ? "Demain" : JOURS_COURTS[jourSemaine(j)];
+    return boutonJour(j, nom, String(Number(j.slice(8))),
+      { vide: !compte[j], titre: `${texteJourLong(j)} : ${pluriel(compte[j] || 0, "séance")}` });
+  });
+  nav.replaceChildren(boutonJour(SEMAINE, "Semaine", "7 j", { titre: "Les 7 prochains jours" }), ...jours);
+  nav.scrollLeft = defilement;
 }
 
 // ------------------------------------------------------------------ rendu : fiches film
 
-function badgesSeance(s) {
-  const b = [];
-  b.push(h("span", { class: `badge${s.version === "VO" ? " badge--vo" : ""}` }, s.version_detail || s.version));
-  for (const t of s.tags || []) {
-    const texte = t === "evenement" && s.evenement ? s.evenement : LIBELLES_TAGS[t] || t;
-    b.push(h("span", { class: `badge badge--${t}` }, texte));
-  }
-  if (s.cinepass) b.push(h("span", { class: "badge badge--cinepass", title: "Indicatif : exclusions et suppléments non signalés par la source" }, "CinéPass"));
-  for (const f of s.formats || []) b.push(h("span", { class: "badge badge--format" }, f));
-  return b;
-}
+const libelleTag = (tag, seance) => (tag === "evenement" && seance.evenement) || LIBELLES_TAGS[tag] || tag;
 
 function elementSeance(s) {
+  const speciales = (s.tags || []).map((t) => libelleTag(t, s)).join(", ");
   const contenu = [
-    h("span", { class: "seance__heure" }, heure(s.debut),
-      s.fin_estimee ? h("span", { class: "seance__fin" }, ` → ${heure(s.fin_estimee)}`) : null),
-    h("span", { class: "seance__infos" }, badgesSeance(s)),
+    h("b", {}, heure(s.debut)),
+    s.fin_estimee ? h("span", {}, `fin ${heure(s.fin_estimee)}`) : null,
+    h("span", {}, [s.version_detail || s.version, ...(s.formats || [])].join(", ")),
+    speciales ? h("span", { class: "seance__speciale" }, speciales) : null,
   ];
-  const cls = `seance${s.tags && s.tags.length ? " seance--speciale" : ""}`;
-  const titre = s.fin_estimee ? `Fin estimée vers ${heure(s.fin_estimee)}` : "Durée inconnue";
-  return h("li", {}, s.reservation
-    ? h("a", { class: cls, href: s.reservation, target: "_blank", rel: "noopener noreferrer", title: `${titre} — réserver` }, contenu)
-    : h("span", { class: cls, title: titre }, contenu));
+  const lien = lienSur(s.reservation);
+  return h("li", {}, lien
+    ? h("a", { class: "seance", href: lien, target: "_blank", rel: "noopener noreferrer", title: "Réserver" }, contenu)
+    : h("div", { class: "seance" }, contenu));
 }
 
 function elementSalle(cinema, seances) {
   const c = etat.donnees.cinemas[cinema] || { nom: cinema };
-  const entete = h("h3", {}, c.nom, c.ville ? h("span", { class: "ville" }, ` · ${c.ville}`) : null);
-  if (etat.jour !== SEMAINE && !etat.filmCible) {
-    return h("div", { class: "salle" }, entete, h("ul", { class: "seances" }, seances.map(elementSeance)));
-  }
-  // Vue semaine : regroupement par jour
-  const parJour = new Map();
+  const precisions = [c.ville, seances.some((s) => s.cinepass) ? "CinéPass" : null].filter(Boolean).join(", ");
+  const entete = h("h4", {}, c.nom, precisions ? h("span", {}, `  ${precisions}`) : null);
+  const liste = (l) => h("ul", { class: "seances" }, l.map(elementSeance));
+  if (etat.jour !== SEMAINE) return h("section", { class: "salle" }, entete, liste(seances));
+
+  const parJour = new Map(); // vue semaine : un bloc par jour
   for (const s of seances) {
     const j = jourDe(s.debut);
     if (!parJour.has(j)) parJour.set(j, []);
     parJour.get(j).push(s);
   }
-  return h("div", { class: "salle" }, entete,
-    [...parJour].map(([j, l]) => h("div", { class: "jour-semaine" },
-      h("span", {}, texteJour(j)), h("ul", { class: "seances" }, l.map(elementSeance)))));
+  return h("section", { class: "salle" }, entete,
+    [...parJour].flatMap(([j, l]) => [h("p", { class: "salle__jour" }, texteJour(j)), liste(l)]));
+}
+
+function etoile() {
+  const ns = "http://www.w3.org/2000/svg";
+  const svg = document.createElementNS(ns, "svg");
+  const trace = document.createElementNS(ns, "path");
+  svg.setAttribute("viewBox", "0 0 24 24");
+  svg.setAttribute("aria-hidden", "true");
+  trace.setAttribute("d", "M12 3l2.7 5.8 6.3.8-4.6 4.3 1.2 6.3L12 17.1l-5.6 3.1 1.2-6.3L3 9.6l6.3-.8z");
+  svg.append(trace);
+  return svg;
+}
+
+function elementAffiche(film) {
+  const vide = () => h("div", { class: "affiche affiche--vide", "aria-hidden": "true" }, film.titre);
+  const source = lienSur(film.affiche);
+  return source
+    ? h("img", { class: "affiche", src: source, alt: "", loading: "lazy", decoding: "async", width: "342", height: "513",
+                 referrerpolicy: "no-referrer", onerror: (e) => e.currentTarget.replaceWith(vide()) })
+    : vide();
 }
 
 function elementFilm({ film, salles }) {
   const tmdb = film.tmdb_id ? String(film.tmdb_id) : null;
-  const dansListe = tmdb && etat.watchlist.has(tmdb);
-  const tags = new Map();
-  for (const [, l] of salles) for (const s of l) for (const t of s.tags || []) {
-    if (!tags.has(t)) tags.set(t, t === "evenement" && s.evenement ? s.evenement : LIBELLES_TAGS[t]);
-  }
-  const meta = [texteDuree(film.duree_min), film.annee,
-    film.titre_original && normaliser(film.titre_original) !== normaliser(film.titre) ? film.titre_original : null]
-    .filter(Boolean).join(" · ");
-
-  const affiche = film.affiche
-    ? h("img", { class: "affiche", src: film.affiche, alt: `Affiche : ${film.titre}`, loading: "lazy", decoding: "async",
-                 width: "112", height: "168", referrerpolicy: "no-referrer" })
-    : h("div", { class: "affiche affiche--vide", "aria-hidden": "true" }, "🎬");
-
-  // Horaires repliés par défaut : un clic sur le titre les déplie (toujours dépliés avec ?film=)
+  const dansListe = !!tmdb && etat.watchlist.has(tmdb);
   const ouvert = !!etat.filmCible || etat.ouverts.has(film.cle);
-  const idHoraires = `horaires-${film.cle}`;
-  const nbSeances = salles.reduce((n, [, l]) => n + l.length, 0);
-  const resume = `${nbSeances} séance${nbSeances > 1 ? "s" : ""} · ${salles.length} cinéma${salles.length > 1 ? "s" : ""}`;
-  const cinemasTagues = salles.map(([c]) => c).filter((c) => CINEMAS_TAGUES[c]);
+  const idDetail = `detail-${film.cle}`;
+  const seances = salles.flatMap(([, l]) => l);
 
-  return h("article", { class: `film${dansListe ? " film--liste" : ""}${ouvert ? " film--ouvert" : ""}`, id: `film-${film.cle}` },
-    affiche,
-    h("div", { class: "film__corps" },
-      h("h2", { class: "film__titre" },
-        h("button", {
-          type: "button", class: "film__bascule", "aria-expanded": String(ouvert), "aria-controls": idHoraires,
-          onclick: (e) => basculerHoraires(film.cle, e.currentTarget),
-        }, film.titre, h("span", { class: "film__resume" }, resume))),
-      meta ? h("p", { class: "film__meta" }, meta) : null,
-      h("div", { class: "film__badges" },
-        dansListe ? h("span", { class: "badge badge--liste" }, "⭐ Dans ma liste") : null,
-        cinemasTagues.map((c) => h("span", { class: `badge badge--salle badge--${c}` }, CINEMAS_TAGUES[c])),
-        [...tags].map(([t, texte]) => h("span", { class: `badge badge--${t}` }, texte))),
-      film.synopsis ? h("details", { class: "synopsis" }, h("summary", {}, "Synopsis"), h("p", {}, film.synopsis)) : null,
+  const speciales = new Set(seances.flatMap((s) => (s.tags || []).map((t) => libelleTag(t, s))));
+  const meta = [texteDuree(film.duree_min), film.annee].filter(Boolean).join(", ");
+  const titreOriginal = film.titre_original && normaliser(film.titre_original) !== normaliser(film.titre)
+    ? film.titre_original : null;
+  const letterboxd = lienSur(film.letterboxd);
+
+  return h("article", { class: `film${ouvert ? " film--ouvert" : ""}` },
+    h("div", { class: "film__tete" },
+      elementAffiche(film),
+      h("div", {},
+        h("h3", {}, h("button", {
+          type: "button", id: `titre-${film.cle}`, "aria-expanded": String(ouvert), "aria-controls": idDetail,
+          onclick: (e) => basculerFiche(film.cle, e.currentTarget),
+        }, film.titre)),
+        meta ? h("p", { class: "film__meta" }, meta) : null,
+        h("div", { class: "etiquettes" },
+          salles.filter(([c]) => CINEMAS_TAGUES[c])
+            .map(([c]) => h("span", { class: `etiquette etiquette--${c}` }, CINEMAS_TAGUES[c])),
+          [...speciales].map((texte) => h("span", { class: "etiquette" }, texte))),
+        h("p", { class: "film__resume" }, `${pluriel(seances.length, "séance")}, ${pluriel(salles.length, "cinéma")}`)),
+      tmdb ? h("button", {
+        type: "button", class: "etoile", id: `etoile-${film.cle}`, "aria-pressed": String(dansListe),
+        "aria-label": `${film.titre} dans mes films`, title: dansListe ? "Retirer de mes films" : "Ajouter à mes films",
+        onclick: () => basculerWatchlist(tmdb),
+      }, etoile()) : null),
+    h("div", { class: "film__detail", id: idDetail, hidden: !ouvert },
+      h("div", { class: "salles" }, salles.map(([c, l]) => elementSalle(c, l))),
+      titreOriginal ? h("p", { class: "film__meta" }, `Titre original : ${titreOriginal}`) : null,
+      film.synopsis ? h("p", { class: "synopsis" }, film.synopsis) : null,
       h("div", { class: "film__actions" },
-        film.letterboxd ? h("a", { class: "action action--lb", href: film.letterboxd, target: "_blank", rel: "noopener" }, "Letterboxd ↗") : null,
-        tmdb ? h("button", {
-          type: "button", class: "action action--liste", "aria-pressed": String(!!dansListe),
-          onclick: () => basculerWatchlist(tmdb),
-        }, dansListe ? "★ Retirer de ma liste" : "☆ Ajouter à ma liste") : null,
-        etat.filmCible ? null : h("button", { type: "button", class: "action", onclick: () => masquer(film.cle) }, "Masquer ce film")),
-    ),
-    h("div", { class: "horaires", id: idHoraires, hidden: !ouvert }, salles.map(([c, l]) => elementSalle(c, l))),
+        letterboxd ? h("a", { class: "lien", href: letterboxd, target: "_blank", rel: "noopener" }, "Voir sur Letterboxd") : null,
+        etat.filmCible ? null : h("button", { type: "button", class: "lien", onclick: () => masquer(film) }, "Masquer ce film"))),
   );
 }
 
-/** Déplie / replie les horaires d'une fiche sans tout redessiner. */
-function basculerHoraires(cle, bouton) {
-  const ouvert = !etat.ouverts.has(cle);
+/** Déplie / replie une fiche sans tout redessiner. */
+function basculerFiche(cle, bouton) {
+  const ouvert = bouton.getAttribute("aria-expanded") !== "true";
   if (ouvert) etat.ouverts.add(cle); else etat.ouverts.delete(cle);
   bouton.setAttribute("aria-expanded", String(ouvert));
-  document.getElementById(`horaires-${cle}`).hidden = !ouvert;
-  bouton.closest(".film").classList.toggle("film--ouvert", ouvert);
+  document.getElementById(`detail-${cle}`).hidden = !ouvert;
+  const fiche = bouton.closest(".film");
+  fiche.classList.toggle("film--ouvert", ouvert);
+  // Dans le mur d'affiches, la fiche change de ligne : on la garde sous les yeux
+  const { top } = fiche.getBoundingClientRect();
+  if (top < 90 || top > window.innerHeight * 0.6) fiche.scrollIntoView({ block: "start" });
 }
 
-// ------------------------------------------------------------------ rendu : alertes, compteurs, contenu
+// ------------------------------------------------------------------ rendu : alertes, filtres, contenu
 
 function rendreAlertes() {
   const d = etat.donnees;
-  const zone = document.getElementById("alertes");
-  const alertes = [];
-  if (d.exemple) alertes.push(h("p", { class: "alerte alerte--info" }, "Données d’exemple : les liens Letterboxd et les ID TMDB sont fictifs."));
-  const enEchec = Object.entries(d.statut_sources || {}).filter(([, v]) => v.statut && v.statut !== "ok");
-  for (const [cle, v] of enEchec) {
+  const messages = [];
+  if (d.exemple) messages.push("Données d’exemple : les liens Letterboxd et les ID TMDB sont fictifs.");
+  for (const [cle, v] of Object.entries(d.statut_sources || {})) {
+    if (!v.statut || v.statut === "ok") continue;
     const nom = (d.cinemas[cle] || {}).nom || cle;
-    const quand = v.derniere_reussite ? ` (données du ${texteMaj(v.derniere_reussite)})` : "";
-    alertes.push(h("p", { class: "alerte" }, v.statut === "echec_donnees_conservees"
+    const quand = v.derniere_reussite ? ` (relevés ${texteMaj(v.derniere_reussite)})` : "";
+    messages.push(v.statut === "echec_donnees_conservees"
       ? `${nom} : mise à jour impossible, horaires conservés${quand}.`
-      : `${nom} : mise à jour impossible, aucun horaire disponible.`));
+      : `${nom} : mise à jour impossible, aucun horaire disponible.`);
   }
-  const age = Date.now() - new Date(d.mis_a_jour).getTime();
-  if (age > 36 * 3600 * 1000) alertes.push(h("p", { class: "alerte" }, "Les données ont plus de 36 h : la mise à jour automatique a peut-être échoué."));
-  zone.replaceChildren(...alertes);
+  if (Date.now() - new Date(d.mis_a_jour).getTime() > 36 * 3600 * 1000) {
+    messages.push("Les données ont plus de 36 h : la mise à jour automatique a peut-être échoué.");
+  }
+  document.getElementById("alertes").replaceChildren(...messages.map((m) => h("p", { class: "alerte" }, m)));
 }
 
-function rendreCompteurs() {
+/** Filtres du panneau en service (la version, toujours visible, n'est pas comptée). */
+function nbFiltresActifs() {
   const f = etat.filtres;
-  const n = (f.cinemas.length ? 1 : 0) + (f.version !== FILTRES_DEFAUT.version ? 1 : 0) + (f.tranches.length ? 1 : 0)
-    + (f.type !== "toutes" ? 1 : 0) + (f.watchlist ? 1 : 0) + (f.cinepass ? 1 : 0);
-  const badge = document.getElementById("nb-filtres");
-  badge.textContent = String(n);
-  badge.hidden = n === 0;
-
-  const presents = new Set(etat.donnees.films.map((x) => x.cle));
-  const nbMasques = [...etat.masques].filter((c) => presents.has(c)).length;
-  document.getElementById("nb-masques").textContent = String(nbMasques);
-  document.getElementById("ouvrir-masques").hidden = nbMasques === 0;
+  return [f.cinemas.length, f.tranches.length, f.type !== "toutes", f.watchlist, f.cinepass].filter(Boolean).length;
 }
 
 function rendreFiltres() {
   const f = etat.filtres;
-  document.querySelectorAll("#filtre-cinemas button").forEach((b) => b.setAttribute("aria-pressed", String(f.cinemas.includes(b.dataset.valeur))));
-  document.querySelectorAll("#filtre-tranches button").forEach((b) => b.setAttribute("aria-pressed", String(f.tranches.includes(b.dataset.valeur))));
-  document.querySelectorAll("#filtre-version button").forEach((b) => b.setAttribute("aria-checked", String(f.version === b.dataset.valeur)));
-  document.querySelectorAll("#filtre-type button").forEach((b) => b.setAttribute("aria-checked", String(f.type === b.dataset.valeur)));
-  document.getElementById("filtre-watchlist").setAttribute("aria-pressed", String(f.watchlist));
-  document.getElementById("filtre-cinepass").setAttribute("aria-pressed", String(f.cinepass));
+  const presser = (b, actif) => b.setAttribute("aria-pressed", String(actif));
+  document.querySelectorAll("#filtre-cinemas button").forEach((b) => presser(b, f.cinemas.includes(b.dataset.valeur)));
+  document.querySelectorAll("#filtre-tranches button").forEach((b) => presser(b, f.tranches.includes(b.dataset.valeur)));
+  document.querySelectorAll("#filtre-version button").forEach((b) => presser(b, f.version === b.dataset.valeur));
+  presser(document.getElementById("filtre-speciales"), f.type === "speciales");
+  presser(document.getElementById("filtre-watchlist"), f.watchlist);
+  presser(document.getElementById("filtre-cinepass"), f.cinepass);
+
+  const badge = document.getElementById("nb-filtres");
+  badge.textContent = String(nbFiltresActifs());
+  badge.hidden = nbFiltresActifs() === 0;
+
+  const nbMasques = etat.donnees.films.filter((x) => etat.masques.has(x.cle)).length;
+  const masques = document.getElementById("ouvrir-masques");
+  masques.textContent = `Films masqués (${nbMasques})`;
+  masques.hidden = nbMasques === 0;
+}
+
+function messageVide() {
+  if (etat.filmCible) return "Ce film n’a plus de séance à venir dans les cinémas suivis.";
+  if (etat.filtres.watchlist && !etat.watchlist.size) {
+    return "Ta liste est vide. Ajoute des films avec l’étoile, ou lance le raccourci « Mes films à l’affiche ».";
+  }
+  if (etat.filtres.watchlist) return "Aucun film de ta liste ne passe à ce moment-là.";
+  return "Aucune séance pour cette sélection.";
 }
 
 function rendreContenu() {
-  const main = document.getElementById("contenu");
   const visibles = filmsVisibles();
-  const blocs = [];
+  const nbSeances = visibles.reduce((n, { salles }) => n + salles.reduce((m, [, l]) => m + l.length, 0), 0);
+  const cible = etat.filmCible && etat.donnees.films.find((x) => String(x.tmdb_id) === etat.filmCible);
 
-  if (etat.filmCible) {
-    const film = etat.donnees.films.find((x) => String(x.tmdb_id) === etat.filmCible);
-    blocs.push(h("div", { class: "bandeau-film" },
-      h("span", {}, film ? `Toutes les séances à venir de « ${film.titre} »` : "Ce film n’est pas (ou plus) à l’affiche."),
-      h("button", { type: "button", class: "reinitialiser", onclick: quitterFilmCible }, "Voir tous les films")));
-  }
+  document.getElementById("intitule").textContent = etat.filmCible
+    ? (cible ? cible.titre : "Film introuvable")
+    : etat.jour === SEMAINE ? "Les 7 prochains jours" : texteJourLong(etat.jour);
+  document.getElementById("bilan").textContent = !visibles.length ? ""
+    : etat.filmCible ? `${pluriel(nbSeances, "séance")} à venir`
+      : `${pluriel(visibles.length, "film")}, ${pluriel(nbSeances, "séance")}`;
+  document.getElementById("quitter-film").hidden = !etat.filmCible;
 
-  if (!visibles.length && !etat.filmCible) {
-    const filtresActifs = document.getElementById("nb-filtres").hidden === false || etat.recherche;
-    let message = "Aucune séance pour cette sélection.";
-    if (etat.filtres.watchlist && !etat.watchlist.size) {
-      message = "Ta liste est vide : lance le raccourci « Mes films à l’affiche » ou ajoute des films avec ☆.";
-    } else if (etat.filtres.watchlist) {
-      message = "Aucun film de ta liste n’a de séance pour cette sélection.";
-    }
-    blocs.push(h("div", { class: "etat" }, h("p", {}, message),
-      filtresActifs ? h("button", { type: "button", class: "reinitialiser", onclick: reinitialiser }, "Réinitialiser les filtres") : null));
-  }
-  blocs.push(...visibles.map(elementFilm));
-  main.replaceChildren(...blocs);
+  const filtre = !etat.filmCible && (nbFiltresActifs() || etat.recherche || etat.filtres.version !== FILTRES_DEFAUT.version);
+  document.getElementById("films").replaceChildren(...(visibles.length
+    ? visibles.map(elementFilm)
+    : [h("div", { class: "vide" }, h("p", {}, messageVide()),
+        filtre ? h("button", { type: "button", class: "bouton", onclick: reinitialiser }, "Réinitialiser les filtres") : null)]));
 }
 
 function rendre() {
+  const focus = document.activeElement && document.activeElement.id;
   rendreFiltres();
-  rendreCompteurs();
   rendreJours();
   rendreContenu();
   stockage.ecrire(CLES.filtres, etat.filtres);
+  // Le contenu est recréé : on rend le focus au même bouton (clavier, lecteur d'écran)
+  const cible = focus && document.getElementById(focus);
+  if (cible && cible !== document.activeElement) cible.focus({ preventScroll: true });
+}
+
+/** Message bref en bas d'écran, avec une action facultative. */
+let minuterieAnnonce = null;
+function annoncer(message, libelle, action) {
+  const zone = document.getElementById("annonce");
+  const fermer = () => { zone.hidden = true; };
+  zone.replaceChildren(h("span", {}, message),
+    h("button", { type: "button", class: "lien", onclick: () => { fermer(); action(); } }, libelle));
+  zone.hidden = false;
+  clearTimeout(minuterieAnnonce);
+  minuterieAnnonce = setTimeout(fermer, 6000);
 }
 
 // ------------------------------------------------------------------ actions
@@ -430,10 +477,12 @@ function basculerWatchlist(tmdb) {
   rendre();
 }
 
-function masquer(cle) {
-  etat.masques.add(cle);
+function masquer(film) {
+  etat.masques.add(film.cle);
+  etat.ouverts.delete(film.cle);
   stockage.ecrire(CLES.masques, [...etat.masques]);
   rendre();
+  annoncer(`« ${film.titre} » est masqué.`, "Annuler", () => reafficher(film.cle));
 }
 
 function reafficher(cle) {
@@ -450,12 +499,18 @@ function reinitialiser() {
   rendre();
 }
 
-function quitterFilmCible() {
+/** Sort de la vue « un film » et retire ?film= de l'URL. */
+function oublierFilmCible() {
+  if (!etat.filmCible) return;
   etat.filmCible = null;
   const url = new URL(window.location.href);
   url.searchParams.delete("film");
-  try { window.history.replaceState(null, "", url.pathname + (url.search || "") + url.hash); } catch (e) { /* ignoré */ }
-  etat.jour = aujourdhuiParis();
+  try { window.history.replaceState(null, "", url.pathname + url.search + url.hash); } catch (e) { /* ignoré */ }
+}
+
+function quitterFilmCible() {
+  oublierFilmCible();
+  etat.jour = premierJourUtile();
   rendre();
 }
 
@@ -465,8 +520,13 @@ function rendreTiroir() {
     .sort((a, b) => a.titre.localeCompare(b.titre, "fr"));
   liste.replaceChildren(...(films.length
     ? films.map((x) => h("li", {}, h("span", {}, x.titre),
-        h("button", { type: "button", class: "action", onclick: () => reafficher(x.cle) }, "Réafficher")))
+        h("button", { type: "button", class: "lien", onclick: () => reafficher(x.cle) }, "Réafficher")))
     : [h("li", {}, "Aucun film masqué.")]));
+}
+
+/** Un filtre a changé : il s'applique à tous les films, donc on quitte la vue « un film ». */
+function filtrer() {
+  if (etat.filmCible) quitterFilmCible(); else rendre();
 }
 
 function basculer(tableau, valeur) {
@@ -480,30 +540,26 @@ function brancherEvenements() {
     panneau.hidden = !panneau.hidden;
     e.currentTarget.setAttribute("aria-expanded", String(!panneau.hidden));
   });
-  document.getElementById("filtre-cinemas").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    basculer(etat.filtres.cinemas, b.dataset.valeur); rendre();
+  /** Relie un groupe de boutons à une action recevant data-valeur. */
+  const groupe = (id, action) => document.getElementById(id).addEventListener("click", (e) => {
+    const b = e.target.closest("button");
+    if (b) { action(b.dataset.valeur); filtrer(); }
   });
-  document.getElementById("filtre-tranches").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    basculer(etat.filtres.tranches, b.dataset.valeur); rendre();
-  });
-  document.getElementById("filtre-version").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    etat.filtres.version = b.dataset.valeur; rendre();
-  });
-  document.getElementById("filtre-type").addEventListener("click", (e) => {
-    const b = e.target.closest("button"); if (!b) return;
-    etat.filtres.type = b.dataset.valeur; rendre();
-  });
-  document.getElementById("filtre-watchlist").addEventListener("click", () => { etat.filtres.watchlist = !etat.filtres.watchlist; rendre(); });
-  document.getElementById("filtre-cinepass").addEventListener("click", () => { etat.filtres.cinepass = !etat.filtres.cinepass; rendre(); });
-  document.getElementById("reinitialiser").addEventListener("click", reinitialiser);
+  const surClic = (id, action) => document.getElementById(id).addEventListener("click", action);
+  const f = () => etat.filtres;
+  groupe("filtre-cinemas", (v) => basculer(f().cinemas, v));
+  groupe("filtre-tranches", (v) => basculer(f().tranches, v));
+  groupe("filtre-version", (v) => { f().version = v; });
+  surClic("filtre-speciales", () => { f().type = f().type === "speciales" ? "toutes" : "speciales"; filtrer(); });
+  surClic("filtre-watchlist", () => { f().watchlist = !f().watchlist; filtrer(); });
+  surClic("filtre-cinepass", () => { f().cinepass = !f().cinepass; filtrer(); });
+  surClic("reinitialiser", reinitialiser);
+  surClic("quitter-film", quitterFilmCible);
 
   let minuterie = null;
   document.getElementById("recherche").addEventListener("input", (e) => {
     clearTimeout(minuterie);
-    minuterie = setTimeout(() => { etat.recherche = e.target.value.trim(); rendre(); }, 150);
+    minuterie = setTimeout(() => { etat.recherche = e.target.value.trim(); filtrer(); }, 150);
   });
 
   const tiroir = document.getElementById("tiroir-masques");
@@ -515,6 +571,16 @@ function brancherEvenements() {
   tiroir.addEventListener("click", (e) => { if (e.target === tiroir) tiroir.close(); }); // clic sur le fond
   document.getElementById("tout-reafficher").addEventListener("click", () => {
     etat.masques.clear(); stockage.ecrire(CLES.masques, []); rendre(); rendreTiroir();
+  });
+
+  // Onglet rouvert plus tard : séances passées retirées, données rechargées si besoin
+  document.addEventListener("visibilitychange", async () => {
+    if (document.visibilityState !== "visible" || !etat.donnees) return;
+    if (Date.now() - etat.chargeA > PEREMPTION_MS) {
+      try { installer(await charger()); } catch (e) { /* hors ligne : on garde les données affichées */ }
+    }
+    if (etat.jour !== SEMAINE && etat.jour < aujourdhuiParis()) etat.jour = premierJourUtile();
+    rendre();
   });
 }
 
@@ -528,9 +594,37 @@ function construireFiltreCinemas() {
 
 function erreur(message) {
   document.getElementById("maj").textContent = "";
-  document.getElementById("contenu").replaceChildren(h("div", { class: "etat" },
+  document.getElementById("films").replaceChildren(h("div", { class: "vide" },
     h("p", {}, message),
-    h("button", { type: "button", class: "reinitialiser", onclick: () => window.location.reload() }, "Réessayer")));
+    h("button", { type: "button", class: "bouton", onclick: () => window.location.reload() }, "Réessayer")));
+}
+
+/** Lit et contrôle le fichier des séances. Lève une erreur au message affichable. */
+async function charger() {
+  let rep;
+  try {
+    rep = await fetch(etat.source, { cache: "no-cache" });
+  } catch (e) {
+    throw new Error("Impossible de joindre le site : vérifie ta connexion puis réessaie.");
+  }
+  try {
+    if (!rep.ok) throw new Error(`HTTP ${rep.status}`);
+    const donnees = await rep.json();
+    if (!donnees || !Array.isArray(donnees.films) || !donnees.cinemas) throw new Error("format inattendu");
+    return donnees;
+  } catch (e) {
+    throw new Error(`Le fichier des séances est indisponible ou invalide (${e.message}). Réessaie plus tard.`);
+  }
+}
+
+function installer(donnees) {
+  etat.donnees = donnees;
+  etat.chargeA = Date.now();
+  etat.ordreCinemas = Object.keys(donnees.cinemas);
+  etat.filtres.cinemas = etat.filtres.cinemas.filter((c) => donnees.cinemas[c]);
+  document.getElementById("maj").textContent = `Mis à jour ${texteMaj(donnees.mis_a_jour)}`;
+  construireFiltreCinemas();
+  rendreAlertes();
 }
 
 async function demarrer() {
@@ -545,32 +639,17 @@ async function demarrer() {
       cinemas: Array.isArray(filtres.cinemas) ? filtres.cinemas : [],
       tranches: Array.isArray(filtres.tranches) ? filtres.tranches : [] };
   }
-  const source = lireParametresUrl();
+  if (!["VO", "VF", "toutes"].includes(etat.filtres.version)) etat.filtres.version = FILTRES_DEFAUT.version;
+  etat.source = lireParametresUrl();
+
+  try {
+    installer(await charger());
+  } catch (e) {
+    erreur(e.message);
+    return;
+  }
   brancherEvenements();
-
-  let rep, donnees;
-  try {
-    rep = await fetch(source, { cache: "no-cache" });
-  } catch (e) {
-    erreur("Impossible de joindre le site : vérifie ta connexion puis réessaie.");
-    return;
-  }
-  try {
-    if (!rep.ok) throw new Error(`HTTP ${rep.status}`);
-    donnees = await rep.json();
-    if (!donnees || !Array.isArray(donnees.films) || !donnees.cinemas) throw new Error("format inattendu");
-  } catch (e) {
-    erreur(`Le fichier des séances est indisponible ou invalide (${e.message}). Réessaie plus tard.`);
-    return;
-  }
-
-  etat.donnees = donnees;
-  etat.ordreCinemas = Object.keys(donnees.cinemas);
-  etat.filtres.cinemas = etat.filtres.cinemas.filter((c) => donnees.cinemas[c]);
-  etat.jour = etat.filmCible ? SEMAINE : aujourdhuiParis();
-  document.getElementById("maj").textContent = `Mis à jour ${texteMaj(donnees.mis_a_jour)}`;
-  construireFiltreCinemas();
-  rendreAlertes();
+  etat.jour = etat.filmCible ? SEMAINE : premierJourUtile();
   rendre();
 }
 
