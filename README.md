@@ -5,7 +5,7 @@ Système perso, gratuit et automatisé, qui :
 1. récupère les séances de 7 cinémas de l'agglomération nantaise sur 14 jours (AlloCiné) ;
 2. les enrichit avec TMDB (affiche, synopsis, durée, lien Letterboxd) ;
 3. publie `data/nantes_seances.json` et une page web sur GitHub Pages ;
-4. alimente des Raccourcis iOS qui croisent tout ça avec la liste Rappels « Grand Écran » (voir `docs/raccourcis.md`).
+4. alimente des Raccourcis iOS qui croisent tout ça avec la liste Rappels « Grand Écran » (voir `docs/raccourcis.md`, écrit pour un iPhone en anglais).
 
 Le dépôt ne contient **aucune donnée personnelle** : la watchlist reste sur le téléphone.
 

@@ -1,256 +1,258 @@
-# Raccourcis iOS — liste Rappels « Grand Écran »
+# Raccourcis pour un iPhone en anglais
 
-Deux raccourcis relient la page de séances à la liste Rappels **« Grand Écran »** (la liste, pas le cinéma `grand_ecran_chapelle`) :
+Deux raccourcis relient la page de séances à ta liste Rappels **« Grand Écran »** :
 
-1. **Import des séances spéciales** : automatisation quotidienne qui crée ou met à jour un rappel par film et par cinéma pour les avant-premières, reprises et événements.
-2. **Mes films à l'affiche** : ouvre la page filtrée sur les films de ta liste, ou directement les séances d'un film.
+1. **Import séances** : chaque jour, il crée ou met à jour un rappel par film et par cinéma pour les avant-premières, reprises et événements.
+2. **Mes films** : il ouvre la page filtrée sur les films de ta liste, ou les séances d'un seul film.
 
-Adresse de la page : `https://gmjbv.github.io/seances-nantes/` (dépôt `GMJBV/seances-nantes`). Si tu renommes le dépôt, remplace cette adresse partout dans ce guide.
+Les explications sont en français, et tout ce que tu dois toucher sur l'écran est écrit **en anglais**, comme sur ton iPhone. Adresse de la page : `https://gmjbv.github.io/seances-nantes/`.
 
----
-
-## 0. Ce que les actions natives permettent (vérifié avant d'écrire ce guide)
-
-Raccourcis n'a pas de documentation exhaustive en français. Voici ce qui a pu être vérifié, et avec quelle source.
-
-| Besoin | Possible ? | Source |
-|---|---|---|
-| Ajouter des **tags** à un rappel | ✅ Oui, dans « Ajouter un nouveau rappel », « Rechercher des rappels » et « Modifier le rappel » | Apple, *Nouveautés de Raccourcis 15.4* : « Les tags de l'app Rappels sont désormais pris en charge dans les actions « Ajouter un nouveau rappel », « Rechercher des rappels » et « Modifier le rappel ». » |
-| Modifier l'**échéance** et les **notes** d'un rappel existant | ✅ Oui, avec « Modifier le rappel » : un champ par action (Titre, Notes, Échéance, URL, Liste, Terminé…) | Référence tierce (matthewcassinelli.com, *Edit Reminder*) ; existence de l'action confirmée par Apple |
-| **Rechercher un rappel par texte des notes** | 🟡 Probable (filtre « Notes » de « Rechercher des rappels »), **non confirmé par une source** | — : **alternative sans ce filtre décrite au §1.4** |
-| Exécuter une automatisation **sans confirmation** | ✅ Oui (option qui remplace l'ancien réglage « Demander avant d'exécuter ») | Apple, *Nouveautés 15.4* et *Créer une automatisation personnelle* |
-
-**Légende des noms d'actions** utilisés plus bas :
-- ✅ libellé lu dans la documentation Apple en français ;
-- ❓ libellé traduit de l'anglais, à confirmer sur ton iPhone. Si le nom diffère un peu, tape le début du nom dans la recherche d'actions.
-
-> Je n'ai pas d'iPhone sous iOS 26 pour tester : chaque étape a un **test** qui dit ce que tu dois voir. Signale-moi tout écart, je corrigerai le guide.
+**Ce qui n'a pas été testé.** Ce guide a été écrit sans iPhone. Les noms d'actions viennent de la documentation Apple en anglais et du catalogue de Matthew Cassinelli (sources à la fin). Les points incertains sont signalés par ⚠️, avec une solution de repli. Fais les tests au fur et à mesure.
 
 ---
 
-## Préparation (une fois)
+## Avant de commencer
 
-1. Vérifie que la liste **« Grand Écran »** existe dans Rappels.
-2. Ouvre dans Safari `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json`. Tu dois voir un texte JSON qui commence par `{"version_schema": 1, "mis_a_jour": …`.
-3. **Pour les premiers tests**, crée une liste **« Grand Écran TEST »** et utilise-la à la place de « Grand Écran » dans le raccourci 1. Tu remettras la vraie liste quand tout fonctionnera.
+### Quatre gestes à connaître
 
-### Le fichier lu par les raccourcis
+- **Ajouter une action :** dans le raccourci, touche la barre de recherche des actions en bas, tape le nom anglais, touche le résultat.
+- **Donner un nom à un résultat :** ajoute l'action **Set Variable** juste après, et tape le nom. Dans ce guide, « → `Cle` » veut dire : ajoute **Set Variable**, nom `Cle`.
+- **Utiliser une variable :** touche le champ à remplir, puis choisis la variable dans la barre au-dessus du clavier (ou **Select Variable**).
+- **Placer une action dans une boucle ou une condition :** fais-la glisser entre **Repeat with Each** et **End Repeat**, ou entre **If** et **End If**.
 
-`data/nantes_seances_ios.json` pèse environ 45 Ko, contre environ 830 Ko pour le fichier de la page web.
+### Préparation
 
-```jsonc
-{
-  "mis_a_jour": "2026-12-19T08:07:12+01:00",
-  "seances_speciales": [
-    {
-      "cle": "tmdb47620-cinematographe",            // identifiant du rappel, écrit dans ses notes
-      "titre": "Poison",
-      "cinema_nom": "Le Cinématographe",
-      "letterboxd": "https://letterboxd.com/tmdb/47620/",
-      "tags_noms": ["rediff"],                       // preview | rediff | evenement (sans #)
-      "evenement": null,
-      "prochaine": { "debut": "2026-12-19T14:00:00+01:00", "fin_texte": "15:40", … },
-      "autres_seances": ["dim. 20/12 20:45 (VO)", …],
-      "notes": "Le Cinématographe — Fin estimée : 15:40\nSéance : sam. 19/12 14:00 (VO)\nAutres séances : …\nClé : tmdb47620-cinematographe"
-    }
-  ],
-  "a_l_affiche": [{ "tmdb_id": 289, "titre": "Casablanca" }, …],
-  "ids_a_l_affiche": ",22968,1300926,289,…,"
-}
-```
-
-Le champ `notes` est **déjà mis en forme** par le serveur. Le raccourci n'a ni date à formater ni texte à assembler, ce qui le rend nettement plus fiable. La ligne `Séance : …` change dès que la prochaine séance change : c'est elle qui déclenche une mise à jour.
+1. Dans **Reminders**, vérifie que la liste **Grand Écran** existe. Garde son nom français : il n'est pas traduit par l'iPhone.
+2. Crée une liste **Grand Écran TEST**. Utilise-la à la place de **Grand Écran** dans le raccourci 1 tant que tout n'est pas validé.
+3. Ouvre dans Safari `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json`. Tu dois voir un texte qui commence par `{` et contient `"version_schema"`.
 
 ---
 
-## 1. Raccourci « Import séances spéciales »
+## 1. Raccourci « Import séances »
 
-Crée un nouveau raccourci nommé **Import séances spéciales**.
+Dans **Shortcuts**, touche **+** et nomme le raccourci **Import séances**.
 
 ### 1.1 Lire le fichier
 
-| # | Action | Réglages | Résultat / variable |
-|---|---|---|---|
-| 1 | **URL** ❓ | `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json` | |
-| 2 | **Obtenir le contenu de l'URL** ✅ | Méthode GET (par défaut) | Dictionnaire |
-| 3 | **Obtenir la valeur du dictionnaire** ✅ | Obtenir **Valeur** pour la clé `seances_speciales` dans *Contenu de l'URL* | |
-| 4 | **Définir la variable** ❓ | Nom : `Speciales` | `Speciales` = liste des entrées |
-| 5 | **Définir la variable** ❓ | Entrée : nombre `0` ; nom : `NbCrees` | |
-| 6 | **Définir la variable** ❓ | Entrée : nombre `0` ; nom : `NbMaj` | |
+| # | Action | Réglages |
+|---|---|---|
+| 1 | **URL** | `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json` |
+| 2 | **Get Contents of URL** | l'URL ci-dessus, **Method** : GET |
+| 3 | **Get Dictionary Value** | Get **Value** for `seances_speciales` in *Contents of URL* → `Speciales` |
+| 4 | **Number** | `0` → `NbCrees` |
+| 5 | **Number** | `0` → `NbMaj` |
 
-> **Test 1** : ajoute temporairement **Coup d'œil** ❓ après l'action 4, puis lance le raccourci. Tu dois voir une liste d'éléments, environ 40 un jour normal. Au premier lancement, iOS demande l'autorisation de se connecter à `github.io` : touche **Toujours autoriser**. Supprime ensuite le Coup d'œil.
+> **Test 1.** Ajoute **Quick Look** à la fin, avec `Speciales` en entrée, puis lance le raccourci avec ▶. Si l'iPhone demande l'accès à `gmjbv.github.io`, accepte de façon permanente (**Always Allow**). Tu dois voir plusieurs éléments, souvent une quarantaine. Supprime ensuite **Quick Look**.
 
-### 1.2 Boucle sur chaque séance spéciale
-
-| # | Action | Réglages | Variable |
-|---|---|---|---|
-| 7 | **Répéter avec chaque élément** ❓ | dans `Speciales` | *Élément répété* (un dictionnaire) |
-| 8 | **Obtenir la valeur du dictionnaire** ✅ | clé `cle` dans *Élément répété* | → **Définir la variable** `Cle` |
-| 9 | **Obtenir la valeur du dictionnaire** ✅ | clé `notes` dans *Élément répété* | → **Définir la variable** `NotesJSON` |
-| 10 | **Obtenir la valeur du dictionnaire** ✅ | clé `prochaine.debut` dans *Élément répété* (la notation pointée lit une clé imbriquée) | → **Définir la variable** `Debut` |
-
-Si `prochaine.debut` ne fonctionne pas, fais deux actions à la suite : clé `prochaine`, puis clé `debut`.
-
-### 1.3 Chercher le rappel existant (méthode principale)
+### 1.2 Parcourir les séances spéciales
 
 | # | Action | Réglages |
 |---|---|---|
-| 11 | **Rechercher des rappels** ✅ | **Ajouter un filtre** : *Liste* **est** `Grand Écran` ; *Notes* **contient** `Cle` (variable) ; *Est terminé* **est faux**. Limite : 1 |
-| 12 | **Définir la variable** | `Existant` |
-| 13 | **Si** ❓ | `Existant` **n'a aucune valeur** |
+| 6 | **Repeat with Each** | item in `Speciales` |
 
-**Seuls les rappels dont les notes contiennent la clé** (`tmdb…-cinéma`) sont trouvés. Tes rappels « classiques », sans clé, ne peuvent donc jamais être touchés.
-
-> **Test 2** : si le filtre **Notes** n'existe pas dans « Rechercher des rappels », utilise l'alternative du §1.4.
-
-### 1.4 Alternative si le filtre « Notes » n'existe pas
-
-Remplace les actions 11 et 12 par une recherche unique **avant** la boucle (juste après l'action 6), puis par une boucle interne.
-
-**Avant la boucle :**
+Place les actions suivantes, jusqu'au §1.5 inclus, **dans cette boucle**. *Repeat Item* désigne la séance en cours.
 
 | # | Action | Réglages |
 |---|---|---|
-| 6 b | **Rechercher des rappels** ✅ | *Liste* **est** `Grand Écran` ; *Est terminé* **est faux** |
-| 6 c | **Définir la variable** | `Ma liste` |
+| 7 | **Get Dictionary Value** | Get **Value** for `cle` in *Repeat Item* → `Cle` |
+| 8 | **Get Dictionary Value** | Get **Value** for `notes` in *Repeat Item* → `NotesJSON` |
+| 9 | **Get Dictionary Value** | Get **Value** for `prochaine` in *Repeat Item* |
+| 10 | **Get Dictionary Value** | Get **Value** for `debut` in *Dictionary Value* (le résultat de l'action 9) |
+| 11 | **Get Dates from Input** | le résultat de l'action 10 → `Debut` |
 
-**Dans la boucle, à la place des actions 11 et 12 :**
+L'action 11 transforme le texte `2026-12-19T14:00:00+01:00` en vraie date.
 
-| # | Action | Réglages |
-|---|---|---|
-| 11′ | **Définir la variable** | `Existant` = *(rien : laisse l'entrée vide)* |
-| 11″ | **Répéter avec chaque élément** | dans `Ma liste` (Raccourcis l'appelle *Élément répété 2*) |
-| | ↳ **Si** | *Élément répété 2* › **Notes** **contient** `Cle` → **Définir la variable** `Existant` = *Élément répété 2* |
-| | ↳ **Fin si / Fin de la répétition** | |
-
-Cette version est plus lente : elle compare chaque séance à chaque rappel. Elle reste correcte, et ne touche toujours que les rappels qui contiennent la clé.
-
-### 1.5 Créer le rappel s'il n'existe pas
-
-Dans la branche **Si** (`Existant` n'a aucune valeur) :
+### 1.3 Chercher le rappel existant
 
 | # | Action | Réglages |
 |---|---|---|
-| 14 | **Obtenir la valeur du dictionnaire** | clé `titre` dans *Élément répété* → `Titre` |
-| 15 | **Obtenir la valeur du dictionnaire** | clé `letterboxd` dans *Élément répété* → `Lien` |
-| 16 | **Obtenir la valeur du dictionnaire** | clé `tags_noms` dans *Élément répété* → `Tags` |
-| 17 | **Ajouter un nouveau rappel** ✅ | Titre : `Titre` · Liste : **Grand Écran** · **Alerte / Me rappeler : à une date** = `Debut` · URL : `Lien` · Notes : `NotesJSON` · **Tags** : `Tags` |
-| 18 | **Calculer** ❓ | `NbCrees` + 1 → **Définir la variable** `NbCrees` |
+| 12 | **Find Reminders** | trois fois **Add Filter** : **List** *is* `Grand Écran` ; **Is Completed** *is* No (ou **Is Not Completed**) ; **Notes** *contains* `Cle`. Règle sur **All** are true, active **Limit** et mets 1. → `Existant` |
 
-> **Test 3** : après un lancement, ouvre la liste. Pour chaque séance spéciale, tu dois voir un rappel au titre du film, avec :
-> - une date et une heure égales à la prochaine séance ;
-> - le lien Letterboxd ;
-> - les tags `#rediff`, `#preview` ou `#evenement` ;
-> - des notes qui commencent par « Le Cinématographe — Fin estimée : 15:40 » et finissent par « Clé : tmdb47620-cinematographe ».
->
-> **Point à vérifier** : la date `2026-12-19T14:00:00+01:00` (texte ISO 8601) doit être reconnue comme une date. Si l'échéance reste vide, ajoute **Obtenir les dates de l'entrée** ❓ sur `Debut`, juste après l'action 10.
->
-> **Si le paramètre Tags refuse une liste**, essaie le texte `Tags` tel quel. En dernier recours, utilise l'action **Ajouter ou supprimer des tags** 🟡 (« Add or Remove Tags », présente dans les actions de Rappels) après la création.
+Seuls les rappels dont les notes contiennent la clé (`tmdb…-cinema`) sont trouvés. **Tes rappels habituels, sans clé, ne sont jamais modifiés.**
 
-### 1.6 Mettre à jour si la prochaine séance a changé
+⚠️ **Si « Notes » n'est pas proposé dans les filtres**, remplace l'action 12 par ceci :
 
-Dans la branche **Sinon** :
+1. **Avant la boucle**, juste après l'action 5 : **Find Reminders**, avec seulement les filtres **List** *is* `Grand Écran` et **Is Completed** *is* No, sans limite → `MaListe`.
+2. **À la place de l'action 12**, dans la boucle :
 
-| # | Action | Réglages |
-|---|---|---|
-| 19 | **Obtenir les détails des rappels** ❓ | **Notes** de `Existant` → `NotesActuelles` |
-| 20 | **Si** | `NotesActuelles` **n'est pas** `NotesJSON` |
-| 21 | ↳ **Modifier le rappel** 🟡 | **Définir** *Échéance* de `Existant` sur `Debut` |
-| 22 | ↳ **Modifier le rappel** 🟡 | **Définir** *Notes* de `Existant` sur `NotesJSON` |
-| 23 | ↳ **Calculer** | `NbMaj` + 1 → **Définir la variable** `NbMaj` |
-| 24 | **Fin si** (action 20) · **Fin si** (action 13) · **Fin de la répétition** (action 7) | |
-
-« Modifier le rappel » ne change **qu'un champ par action** : d'où les deux actions 21 et 22. Les rappels terminés sont exclus par le filtre « Est terminé est faux ». Si tu coches un rappel, il n'est plus jamais modifié. En revanche, si une nouvelle séance spéciale apparaît plus tard, un nouveau rappel sera créé.
-
-> **Test 4** : dans un rappel créé par le raccourci, modifie à la main une lettre de la ligne « Séance : … », puis relance le raccourci. Les notes doivent revenir au texte d'origine, et l'échéance doit être celle de la prochaine séance. Un rappel sans « Clé : » ne doit jamais changer.
-
-### 1.7 Fin
-
-| # | Action | Réglages |
-|---|---|---|
-| 25 | **Afficher la notification** ✅ | `Séances spéciales : NbCrees créé(s), NbMaj mis à jour` |
-
-C'est facultatif : supprime cette action si tu ne veux aucune notification.
-
-### 1.8 Automatisation quotidienne sans confirmation
-
-1. App **Raccourcis** → onglet **Automatisation** → **Créer une automatisation personnelle** ✅ (ou **+**).
-2. Déclencheur : **Heure de la journée** ✅ → **9:00**, **Tous les jours**.
-3. Choisis **Exécuter immédiatement** ❓. Sur les anciennes versions, le réglage s'appelait « Demander avant d'exécuter », à désactiver. Désactive aussi **M'avertir lors de l'exécution** ❓ si tu ne veux pas de bannière.
-4. Action : **Exécuter le raccourci** → *Import séances spéciales*.
-5. Facultatif : une seconde automatisation à **14:00**, après la collecte de 13 h.
-
-9 h et 14 h laissent une marge après les collectes de 8 h et 13 h, que GitHub lance parfois avec du retard.
-
-> **Test 5** : le lendemain, vers 9 h, la notification du §1.7 apparaît, sans demande de confirmation. Dans *Raccourcis → Automatisation*, l'automatisation est marquée comme exécutée.
-
----
-
-## 2. Raccourci « Mes films à l'affiche »
-
-Crée un raccourci nommé **Mes films à l'affiche**.
-
-### 2.1 Collecter les ID TMDB de la liste
-
-| # | Action | Réglages | Variable |
-|---|---|---|---|
-| 1 | **Rechercher des rappels** ✅ | *Liste* **est** `Grand Écran` ; *Est terminé* **est faux** | |
-| 2 | **Répéter avec chaque élément** | dans *Rappels* | |
-| 3 | ↳ **Obtenir les détails des rappels** ❓ | **URL** de *Élément répété* | |
-| 4 | ↳ **Faire correspondre le texte** ❓ | Motif : `/tmdb/(\d+)` dans *URL* | |
-| 5 | ↳ **Obtenir le groupe à l'index** ❓ | groupe **1** dans *Correspondances* | |
-| 6 | ↳ **Si** | *Groupe* **a une valeur** | |
-| 7 | ↳↳ **Ajouter à la variable** ❓ | `IDs` ← *Groupe* | `IDs` |
-| 8 | ↳↳ **Ajouter à la variable** | `Films` ← texte `Élément répété (titre) · Groupe` (ex. « Casablanca · 289 ») | `Films` |
-| 9 | ↳ **Fin si** · **Fin de la répétition** | | |
-
-Les rappels sans URL Letterboxd au format `/tmdb/ID` sont simplement ignorés.
-
-### 2.2 Ouvrir la page filtrée
-
-| # | Action | Réglages |
-|---|---|---|
-| 10 | **Combiner le texte** ❓ | `IDs` avec **séparateur personnalisé** `,` → `ListeIDs` |
-| 11 | **URL** | `https://gmjbv.github.io/seances-nantes/?watchlist=ListeIDs` |
-| 12 | **Ouvrir les URL** ❓ | |
-
-> **Test 6** : la page s'ouvre avec le filtre **Mes films** actif et seulement tes films. Le paramètre `?watchlist=…` disparaît aussitôt de la barre d'adresse : la page l'a enregistré localement et nettoyé l'URL.
->
-> Si un film de ta liste n'est pas à l'affiche, il n'apparaît pas. Si aucun ne l'est, la page affiche « Aucun film de ta liste n'a de séance pour cette sélection. »
-
-### 2.3 Option : choisir un film et ouvrir directement ses séances
-
-À insérer **à la place** des actions 10 à 12 si tu préfères un menu. Tu peux aussi en faire un 3ᵉ raccourci.
-
-| # | Action | Réglages |
-|---|---|---|
-| A | **Obtenir le contenu de l'URL** ✅ | `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json` |
-| B | **Obtenir la valeur du dictionnaire** ✅ | clé `ids_a_l_affiche` → `AlAffiche` (texte du type `,289,1170608,`) |
-| C | **Répéter avec chaque élément** | dans `Films` |
-| D | ↳ **Faire correspondre le texte** | Motif `(\d+)$` dans *Élément répété* → **Obtenir le groupe à l'index** 1 → `Id` |
-| E | ↳ **Si** | `AlAffiche` **contient** `,Id,` (virgules comprises, pour ne pas confondre 28 et 289) |
-| F | ↳↳ **Ajouter à la variable** | `Choix` ← *Élément répété* |
-| G | ↳ **Fin si** · **Fin de la répétition** | |
-| H | **Choisir dans la liste** ❓ | dans `Choix`, invite « Quel film ? » |
-| I | **Faire correspondre le texte** | `(\d+)$` dans *Élément choisi* → **Obtenir le groupe à l'index** 1 → `IdChoisi` |
-| J | **Ouvrir les URL** | `https://gmjbv.github.io/seances-nantes/?film=IdChoisi` |
-
-> **Test 7** : le menu ne propose que les films de ta liste qui ont au moins une séance à venir (« Casablanca · 289 »…). Choisis-en un : la page affiche « Toutes les séances à venir de « Casablanca » », groupées par cinéma et par jour.
-
----
-
-## 3. Dépannage
-
-| Symptôme | Piste |
+| Action | Réglages |
 |---|---|
-| « Obtenir le contenu de l'URL » échoue | Vérifie l'URL dans Safari ; Pages met parfois une minute à publier après la collecte. |
-| Rien n'est créé, aucune erreur | Ajoute **Coup d'œil** sur `Speciales` : si la liste est vide, il n'y a simplement aucune séance spéciale à venir. |
-| Doublons de rappels | Le filtre ou la comparaison sur `Cle` ne marche pas : vérifie que les notes contiennent bien « Clé : tmdb…-… », puis passe à l'alternative du §1.4. |
-| Échéance vide | Voir le point à vérifier du test 3 (« Obtenir les dates de l'entrée »). |
-| L'automatisation demande une confirmation | Rouvre l'automatisation et choisis **Exécuter immédiatement**. |
-| La page affiche encore des films retirés de ma liste | La watchlist de l'URL est **fusionnée** avec celle du navigateur : retire le film avec ★ sur la page. |
+| **Nothing** | puis → `Existant` (vide la variable avant chaque recherche) |
+| **Repeat with Each** | item in `MaListe` |
+| ↳ **Get Details of Reminders** | Get **Notes** from *Repeat Item 2* |
+| ↳ **If** | *Notes* **contains** `Cle` |
+| ↳↳ **Set Variable** | `Existant` = *Repeat Item 2* |
+| ↳ **End If**, puis **End Repeat** | supprime **Otherwise** si l'iPhone l'a ajouté |
 
-## 4. Confidentialité
+C'est plus lent, mais le résultat est le même.
 
-- La watchlist ne quitte jamais le téléphone. Seuls des ID TMDB passent dans l'URL, et ils sont aussitôt retirés de la barre d'adresse et gardés dans le navigateur.
-- Les raccourcis ne font qu'**un seul type d'appel réseau** : la lecture d'un fichier public de ton propre site GitHub Pages.
+### 1.4 Créer le rappel s'il n'existe pas
+
+| # | Action | Réglages |
+|---|---|---|
+| 13 | **If** | `Existant` **does not have any value** |
+| 14 | ↳ **Get Dictionary Value** | Get **Value** for `titre` in *Repeat Item* → `Titre` |
+| 15 | ↳ **Get Dictionary Value** | Get **Value** for `letterboxd` in *Repeat Item* → `Lien` |
+| 16 | ↳ **Get Dictionary Value** | Get **Value** for `tags_noms` in *Repeat Item* → `MesTags` |
+| 17 | ↳ **Add New Reminder** | Add `Titre` to **Grand Écran** with **Alert**, à l'heure `Debut`. Déplie l'action (flèche ou **Show More**) : **URL** = `Lien`, **Notes** = `NotesJSON`, **Tags** = `MesTags` |
+| 18 | ↳ **Calculate** | `NbCrees` **+** `1` → `NbCrees` |
+
+⚠️ **Si Tags refuse la variable**, laisse ce champ vide : tout le reste fonctionne sans tags.
+
+> **Test 2.** Lance le raccourci, puis ouvre la liste dans **Reminders**. Chaque séance spéciale doit avoir un rappel avec :
+> - la date et l'heure de la prochaine séance ;
+> - le lien Letterboxd ;
+> - le tag `#rediff`, `#preview` ou `#evenement` ;
+> - des notes qui finissent par « Clé : tmdb11299-cinematographe » (le numéro et le cinéma varient).
+>
+> Relance-le aussitôt : **aucun doublon** ne doit apparaître. S'il y en a, passe à la méthode de repli du §1.3.
+
+### 1.5 Mettre à jour si la séance a changé
+
+Dans la partie **Otherwise** du **If** de l'action 13 :
+
+| # | Action | Réglages |
+|---|---|---|
+| 19 | **Get Details of Reminders** | Get **Notes** from `Existant` → `NotesActuelles` |
+| 20 | **If** | `NotesActuelles` **is not** `NotesJSON` |
+| 21 | ↳ **Edit Reminder** | **Set** **Due Date** of `Existant` to `Debut` |
+| 22 | ↳ **Edit Reminder** | **Set** **Notes** of `Existant` to `NotesJSON` |
+| 23 | ↳ **Calculate** | `NbMaj` **+** `1` → `NbMaj` |
+
+**Edit Reminder** ne change qu'un champ à la fois, d'où les deux actions. Il reste ensuite, dans l'ordre : **End If** (action 20), **End If** (action 13), **End Repeat** (action 6).
+
+> **Test 3.** Dans un rappel créé par le raccourci, change une lettre de la ligne « Séance : … », puis relance. Les notes doivent redevenir correctes. Un rappel sans « Clé : » ne doit pas bouger.
+
+Si tu coches un rappel, il n'est plus modifié. Mais si le film a encore des séances spéciales, le prochain lancement crée un nouveau rappel. Pour ne plus le voir, attends la fin des séances avant de cocher.
+
+### 1.6 Notification (facultatif)
+
+Après **End Repeat** :
+
+| # | Action | Réglages |
+|---|---|---|
+| 24 | **Show Notification** | `Séances : ` `NbCrees` ` créées, ` `NbMaj` ` mises à jour` |
+
+Quand les tests 1 à 3 sont bons, remplace **Grand Écran TEST** par **Grand Écran** dans les actions **Find Reminders** et **Add New Reminder**.
+
+### 1.7 Lancer le raccourci chaque jour
+
+La marche à suivre dépend de ta version : **Settings › General › About › iOS Version**.
+
+**iOS 27**
+
+1. Dans **Shortcuts**, ouvre **Import séances** et touche **Edit**, puis **Automation**.
+2. Choisis **Time of Day** : **9:00 AM**, tous les jours (**Daily**).
+3. Pour qu'il tourne sans rien demander : **Edit**, ouvre les réglages du raccourci, touche **Privacy**, puis active **Allow Running When Locked**.
+
+**iOS 26 ou plus ancien**
+
+1. Dans **Shortcuts**, touche l'onglet **Automation**, puis **+** (ou **Create Personal Automation**).
+2. Choisis **Time of Day** : **9:00 AM**, **Daily**.
+3. Choisis **Run Immediately** ⚠️. Si tu vois plutôt **Ask Before Running**, désactive-le et confirme avec **Don't Ask**.
+4. Touche **Next**, puis choisis le raccourci **Import séances**.
+
+Facultatif : ajoute un second horaire à **2:00 PM**, après la collecte de 13 h. Ces horaires laissent une marge, car GitHub lance parfois les collectes en retard.
+
+> **Test 4.** Règle d'abord l'heure à deux minutes plus tard et verrouille l'iPhone. La notification doit arriver sans question. Remets ensuite **9:00 AM**. Si rien ne se passe téléphone verrouillé, réessaie déverrouillé : l'accès aux rappels peut demander un premier accord.
+
+---
+
+## 2. Raccourci « Mes films »
+
+Crée un second raccourci nommé **Mes films**.
+
+### 2.1 Relever les films de la liste
+
+| # | Action | Réglages |
+|---|---|---|
+| 1 | **Find Reminders** | **Add Filter** : **List** *is* `Grand Écran` ; **Is Completed** *is* No |
+| 2 | **Repeat with Each** | item in *Reminders* |
+| 3 | ↳ **Get Details of Reminders** | Get **URL** from *Repeat Item* |
+| 4 | ↳ **Match Text** | Match `/tmdb/(\d+)` in *URL* |
+| 5 | ↳ **If** | *Matches* **has any value** |
+| 6 | ↳↳ **Get Group from Matched Text** | Get **Group At Index** `1` in *Matches* → `Id` |
+| 7 | ↳↳ **Add to Variable** | Add `Id` to `IDs` |
+| 8 | ↳↳ **Text** | *Repeat Item* ` · ` `Id` (par exemple « Casablanca · 289 ») |
+| 9 | ↳↳ **Add to Variable** | Add *Text* to `Films` |
+
+Termine par **End If** et **End Repeat**. Les rappels sans lien de la forme `letterboxd.com/tmdb/289` sont ignorés : c'est le cas des liens Letterboxd classiques, comme `letterboxd.com/film/casablanca`.
+
+### 2.2 Ouvrir la page avec tes films
+
+| # | Action | Réglages |
+|---|---|---|
+| 10 | **Combine Text** | Combine `IDs` with **Custom** `,` |
+| 11 | **URL** | `https://gmjbv.github.io/seances-nantes/?watchlist=` suivi de *Combined Text* |
+| 12 | **Open URLs** | *URL* |
+
+> **Test 5.** La page s'ouvre avec le filtre **Mes films** actif et uniquement tes films. `?watchlist=…` disparaît aussitôt de l'adresse, c'est normal. Si aucun de tes films ne passe, la page affiche « Aucun film de ta liste ne passe à ce moment-là. »
+
+### 2.3 Variante : choisir un film dans un menu
+
+Remplace les actions 10 à 12 par celles-ci, ou fais-en un troisième raccourci :
+
+| # | Action | Réglages |
+|---|---|---|
+| A | **Get Contents of URL** | `https://gmjbv.github.io/seances-nantes/data/nantes_seances_ios.json` |
+| B | **Get Dictionary Value** | Get **Value** for `ids_a_l_affiche` in *Contents of URL* → `AlAffiche` |
+| C | **Repeat with Each** | item in `Films` |
+| D | ↳ **Match Text** | Match `\d+$` in *Repeat Item* |
+| E | ↳ **Text** | `,` *Matches* `,` (avec les deux virgules, sans espace) |
+| F | ↳ **If** | `AlAffiche` **contains** *Text* |
+| G | ↳↳ **Add to Variable** | Add *Repeat Item* to `Choix` |
+| | **End If**, puis **End Repeat** | |
+| H | **Choose from List** | Choose from `Choix`, **Prompt** : `Quel film ?` |
+| I | **Match Text** | Match `\d+$` in *Chosen Item* |
+| J | **URL** | `https://gmjbv.github.io/seances-nantes/?film=` suivi de *Matches* |
+| K | **Open URLs** | *URL* |
+
+Les virgules de l'action E évitent de confondre le film 28 avec le film 289.
+
+> **Test 6.** Le menu ne propose que tes films à l'affiche. Choisis Casablanca, par exemple : la page affiche son titre, le nombre de séances à venir et les horaires par cinéma et par jour.
+
+---
+
+## 3. En cas de problème
+
+| Ce que tu vois | Quoi faire |
+|---|---|
+| Une action est introuvable | Cherche un seul mot, par exemple `Reminder`, `Dictionary` ou `Match`. |
+| **Get Contents of URL** échoue | Ouvre l'adresse dans Safari pour vérifier la connexion et l'orthographe. |
+| Rien n'est créé, sans erreur | Mets **Quick Look** sur `Speciales`. Liste vide : il n'y a pas de séance spéciale à venir. |
+| Des rappels en double | Utilise la méthode de repli du §1.3. |
+| Pas de date sur le rappel | Mets **Quick Look** sur `Debut` : tu dois voir une date. Sinon, revérifie les actions 9 à 11. |
+| L'automatisation demande une confirmation | Reprends l'étape 3 du §1.7 pour ta version d'iOS. |
+| Un film retiré de la liste reste sur la page | La page ajoute les films sans jamais en retirer. Touche son étoile pour l'enlever. |
+
+Si un nom diffère sur ton iPhone, envoie-moi une capture : je corrigerai le guide.
+
+## 4. Vie privée
+
+Ta liste reste sur ton téléphone. Les raccourcis lisent seulement un fichier public de ton site. L'adresse `?watchlist=` contient des numéros de films TMDB, sans nom ni donnée personnelle ; ils sont transmis à GitHub, qui héberge la page, au moment de l'ouverture.
+
+## 5. Le fichier lu par les raccourcis
+
+```jsonc
+{
+  "seances_speciales": [
+    {
+      "cle": "tmdb11299-cinematographe",
+      "titre": "Cowboy Bebop",
+      "letterboxd": "https://letterboxd.com/tmdb/11299/",
+      "tags_noms": ["rediff"],                     // preview, rediff ou evenement
+      "prochaine": { "debut": "2026-12-22T16:15:00+01:00" },
+      "notes": "Le Cinématographe — Fin estimée : 18:26\nSéance : mar. 22/12 16:15 (VO)\n…\nClé : tmdb11299-cinematographe"
+    }
+  ],
+  "ids_a_l_affiche": ",22968,1300926,880,"
+}
+```
+
+Extrait simplifié. Le texte des notes est préparé par le serveur ; quand la prochaine séance change, il change aussi, et c'est ce qui déclenche la mise à jour du rappel.
+
+## Sources
+
+- Apple : [automatisations, iOS 27](https://support.apple.com/guide/shortcuts/add-automations-apdfbdbd7123/ios), [création](https://support.apple.com/guide/shortcuts/create-a-new-personal-automation-apdfbdbd7123/9.0/ios/26) et [exécution sans confirmation, iOS 26](https://support.apple.com/guide/shortcuts/enable-or-disable-a-personal-automation-apd602971e63/9.0/ios/26), [action If](https://support.apple.com/guide/shortcuts/use-if-actions-apd83dcd1b51/ios), [tags dans les actions Reminders](https://support.apple.com/guide/shortcuts/whats-new-in-shortcuts-154-apd50c7a01d3/5.0/ios).
+- Matthew Cassinelli, catalogue des actions : [Find Reminders](https://matthewcassinelli.com/actions/find-reminders/), [Add New Reminder](https://matthewcassinelli.com/actions/add-new-reminder/), [Edit Reminder](https://matthewcassinelli.com/actions/edit-reminder/), [Get Details of Reminders](https://matthewcassinelli.com/actions/get-details-of-reminders/), [Match Text](https://matthewcassinelli.com/actions/match-text/), [Get Group from Matched Text](https://matthewcassinelli.com/actions/get-group-from-matched-text/).
+- Aucune source trouvée pour le filtre **Notes** de **Find Reminders** ni pour le libellé **Run Immediately**.
