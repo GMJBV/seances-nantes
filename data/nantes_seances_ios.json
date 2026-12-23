@@ -1,68 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-23T15:48:55+01:00",
+ "mis_a_jour": "2026-12-23T17:30:20+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb875-cinematographe",
-   "tmdb_id": 875,
-   "titre": "Shanghai Express",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/875/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "fc45f7ddff9c",
-    "debut": "2026-12-23T16:00:00+01:00",
-    "fin_estimee": "2026-12-23T17:33:00+01:00",
-    "debut_texte": "mer. 23/12 16:00",
-    "fin_texte": "17:33",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 25/12 14:00 (VO)",
-    "lun. 28/12 18:45 (VO)",
-    "mer. 30/12 16:15 (VO)",
-    "ven. 01/01 20:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:33\nSéance : mer. 23/12 16:00 (VO)\nAutres séances : ven. 25/12 14:00 (VO), lun. 28/12 18:45 (VO), mer. 30/12 16:15 (VO), ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
-  },
-  {
-   "cle": "tmdb42943-cinematographe",
-   "tmdb_id": 42943,
-   "titre": "La Femme et le pantin",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/42943/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f2436e99d3ee",
-    "debut": "2026-12-23T16:15:00+01:00",
-    "fin_estimee": "2026-12-23T17:50:00+01:00",
-    "debut_texte": "mer. 23/12 16:15",
-    "fin_texte": "17:50",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "sam. 26/12 14:15 (VO)",
-    "lun. 28/12 20:45 (VO)",
-    "mar. 29/12 16:15 (VO)",
-    "jeu. 31/12 13:45 (VO)",
-    "dim. 03/01 13:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:50\nSéance : mer. 23/12 16:15 (VO)\nAutres séances : sam. 26/12 14:15 (VO), lun. 28/12 20:45 (VO), mar. 29/12 16:15 (VO), jeu. 31/12 13:45 (VO), dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
-  },
   {
    "cle": "tmdb289-cinematographe",
    "tmdb_id": 289,
@@ -608,6 +547,35 @@
    "notes": "Le Cinématographe — Fin estimée : 22:26\nSéance : jeu. 24/12 20:30 (VO)\nAutres séances : lun. 28/12 18:15 (VO), mer. 30/12 14:00 (VO), ven. 01/01 16:00 (VO), sam. 02/01 17:45 (VO)\nClé : tmdb137-cinematographe"
   },
   {
+   "cle": "tmdb875-cinematographe",
+   "tmdb_id": 875,
+   "titre": "Shanghai Express",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/875/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "8b5f1922de0d",
+    "debut": "2026-12-25T14:00:00+01:00",
+    "fin_estimee": "2026-12-25T15:33:00+01:00",
+    "debut_texte": "ven. 25/12 14:00",
+    "fin_texte": "15:33",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "lun. 28/12 18:45 (VO)",
+    "mer. 30/12 16:15 (VO)",
+    "ven. 01/01 20:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:33\nSéance : ven. 25/12 14:00 (VO)\nAutres séances : lun. 28/12 18:45 (VO), mer. 30/12 16:15 (VO), ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
+  },
+  {
    "cle": "tmdb28978-cinematographe",
    "tmdb_id": 28978,
    "titre": "Le Cirque",
@@ -780,6 +748,36 @@
     "sam. 02/01 20:30 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 16:38\nSéance : sam. 26/12 14:00 (VO)\nAutres séances : dim. 27/12 20:00 (VO), lun. 28/12 15:30 (VO), jeu. 31/12 17:30 (VO), sam. 02/01 20:30 (VO)\nClé : tmdb12493-cinematographe"
+  },
+  {
+   "cle": "tmdb42943-cinematographe",
+   "tmdb_id": 42943,
+   "titre": "La Femme et le pantin",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/42943/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "2d4f1540f5ac",
+    "debut": "2026-12-26T14:15:00+01:00",
+    "fin_estimee": "2026-12-26T15:50:00+01:00",
+    "debut_texte": "sam. 26/12 14:15",
+    "fin_texte": "15:50",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "lun. 28/12 20:45 (VO)",
+    "mar. 29/12 16:15 (VO)",
+    "jeu. 31/12 13:45 (VO)",
+    "dim. 03/01 13:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:50\nSéance : sam. 26/12 14:15 (VO)\nAutres séances : lun. 28/12 20:45 (VO), mar. 29/12 16:15 (VO), jeu. 31/12 13:45 (VO), dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
   },
   {
    "cle": "tmdb4978-cinematographe",
