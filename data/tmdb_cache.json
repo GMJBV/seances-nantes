@@ -641,6 +641,13 @@
    "titre": "Model Shop",
    "tmdb_id": 85942
   },
+  "4989": {
+   "le": "2026-12-23T15:48:55+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Cinema Paradiso",
+   "tmdb_id": 11216
+  },
   "5028": {
    "le": "2026-12-22T15:56:12+01:00",
    "methode": "titre_seul",
@@ -873,6 +880,15 @@
    "synopsis": "Le Chat se voit confier sa mission la plus difficile jusqu'à présent... aider deux frères et sœurs qui ont du mal à s'installer dans une nouvelle ville.",
    "titre": "Le Chat Chapeauté",
    "titre_original": "The Cat in the Hat"
+  },
+  "11216": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ywJsnH7BmM6GmugCvN6ZjIfgSHv.jpg",
+   "date_sortie_fr": "1989-09-20",
+   "duree_min": 167,
+   "id": 11216,
+   "synopsis": "Alfredo vient de mourir. Pour Salvatore, cinéaste en vogue, c’est tout un pan de son passé qui s’écroule. On l’appelait Toto a l’époque. Il partageait son temps libre entre l’office où il était enfant de chœur et la salle de cinéma paroissiale, en particulier la cabine de projection où régnait Alfredo.",
+   "titre": "Cinema Paradiso",
+   "titre_original": "Nuovo Cinema Paradiso"
   },
   "11293": {
    "affiche": "https://image.tmdb.org/t/p/w342/jcqfJzjob8PJPimEhshhlpkFWiC.jpg",
