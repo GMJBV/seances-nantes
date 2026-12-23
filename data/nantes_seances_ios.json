@@ -1,96 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-23T17:30:20+01:00",
+ "mis_a_jour": "2026-12-23T19:54:23+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb289-cinematographe",
-   "tmdb_id": 289,
-   "titre": "Casablanca",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/289/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "d5f20c44437c",
-    "debut": "2026-12-23T17:45:00+01:00",
-    "fin_estimee": "2026-12-23T19:42:00+01:00",
-    "debut_texte": "mer. 23/12 17:45",
-    "fin_texte": "19:42",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 25/12 13:45 (VO)",
-    "jeu. 31/12 17:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:42\nSéance : mer. 23/12 17:45 (VO)\nAutres séances : ven. 25/12 13:45 (VO), jeu. 31/12 17:45 (VO)\nClé : tmdb289-cinematographe"
-  },
-  {
-   "cle": "tmdb47117-cinematographe",
-   "tmdb_id": 47117,
-   "titre": "La Faille",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "0483e9b40207",
-    "debut": "2026-12-23T18:00:00+01:00",
-    "fin_estimee": "2026-12-23T20:05:00+01:00",
-    "debut_texte": "mer. 23/12 18:00",
-    "fin_texte": "20:05",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 25/12 16:15 (VO)",
-    "sam. 26/12 20:00 (VO)",
-    "mar. 29/12 13:30 (VO)",
-    "mer. 30/12 20:15 (VO)",
-    "ven. 01/01 18:15 (VO)",
-    "sam. 02/01 14:30 (VO)",
-    "dim. 03/01 15:15 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:05\nSéance : mer. 23/12 18:00 (VO)\nAutres séances : ven. 25/12 16:15 (VO), sam. 26/12 20:00 (VO), mar. 29/12 13:30 (VO), mer. 30/12 20:15 (VO), ven. 01/01 18:15 (VO), sam. 02/01 14:30 (VO), dim. 03/01 15:15 (VO)\nClé : tmdb47117-cinematographe"
-  },
-  {
-   "cle": "tmdb13320-cinematographe",
-   "tmdb_id": 13320,
-   "titre": "Drôle de frimousse",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/13320/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "45ddabf4cb75",
-    "debut": "2026-12-23T18:15:00+01:00",
-    "fin_estimee": "2026-12-23T20:09:00+01:00",
-    "debut_texte": "mer. 23/12 18:15",
-    "fin_texte": "20:09",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 25/12 20:15 (VO)",
-    "dim. 03/01 18:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:09\nSéance : mer. 23/12 18:15 (VO)\nAutres séances : ven. 25/12 20:15 (VO), dim. 03/01 18:30 (VO)\nClé : tmdb13320-cinematographe"
-  },
   {
    "cle": "tmdb880-cinematographe",
    "tmdb_id": 880,
@@ -547,6 +458,33 @@
    "notes": "Le Cinématographe — Fin estimée : 22:26\nSéance : jeu. 24/12 20:30 (VO)\nAutres séances : lun. 28/12 18:15 (VO), mer. 30/12 14:00 (VO), ven. 01/01 16:00 (VO), sam. 02/01 17:45 (VO)\nClé : tmdb137-cinematographe"
   },
   {
+   "cle": "tmdb289-cinematographe",
+   "tmdb_id": 289,
+   "titre": "Casablanca",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/289/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "1bf904c0f207",
+    "debut": "2026-12-25T13:45:00+01:00",
+    "fin_estimee": "2026-12-25T15:42:00+01:00",
+    "debut_texte": "ven. 25/12 13:45",
+    "fin_texte": "15:42",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "jeu. 31/12 17:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:42\nSéance : ven. 25/12 13:45 (VO)\nAutres séances : jeu. 31/12 17:45 (VO)\nClé : tmdb289-cinematographe"
+  },
+  {
    "cle": "tmdb875-cinematographe",
    "tmdb_id": 875,
    "titre": "Shanghai Express",
@@ -636,6 +574,38 @@
    "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : ven. 25/12 16:00 (VO)\nAutres séances : dim. 27/12 18:15 (VO), lun. 28/12 13:30 (VO), ven. 01/01 18:45 (VO), dim. 03/01 20:15 (VO)\nClé : tmdb34474-cinematographe"
   },
   {
+   "cle": "tmdb47117-cinematographe",
+   "tmdb_id": 47117,
+   "titre": "La Faille",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47117/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "67a3c8126c3b",
+    "debut": "2026-12-25T16:15:00+01:00",
+    "fin_estimee": "2026-12-25T18:20:00+01:00",
+    "debut_texte": "ven. 25/12 16:15",
+    "fin_texte": "18:20",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "sam. 26/12 20:00 (VO)",
+    "mar. 29/12 13:30 (VO)",
+    "mer. 30/12 20:15 (VO)",
+    "ven. 01/01 18:15 (VO)",
+    "sam. 02/01 14:30 (VO)",
+    "dim. 03/01 15:15 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 18:20\nSéance : ven. 25/12 16:15 (VO)\nAutres séances : sam. 26/12 20:00 (VO), mar. 29/12 13:30 (VO), mer. 30/12 20:15 (VO), ven. 01/01 18:15 (VO), sam. 02/01 14:30 (VO), dim. 03/01 15:15 (VO)\nClé : tmdb47117-cinematographe"
+  },
+  {
    "cle": "tmdb961-cinematographe",
    "tmdb_id": 961,
    "titre": "Le Mécano de la Générale",
@@ -691,6 +661,33 @@
     "sam. 02/01 13:00 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 22:56\nSéance : ven. 25/12 20:00 (VO)\nAutres séances : dim. 27/12 16:30 (VO), mar. 29/12 20:00 (VO), jeu. 31/12 20:00 (VO), sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
+  },
+  {
+   "cle": "tmdb13320-cinematographe",
+   "tmdb_id": 13320,
+   "titre": "Drôle de frimousse",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/13320/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "7eb520edb9b8",
+    "debut": "2026-12-25T20:15:00+01:00",
+    "fin_estimee": "2026-12-25T22:09:00+01:00",
+    "debut_texte": "ven. 25/12 20:15",
+    "fin_texte": "22:09",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "dim. 03/01 18:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:09\nSéance : ven. 25/12 20:15 (VO)\nAutres séances : dim. 03/01 18:30 (VO)\nClé : tmdb13320-cinematographe"
   },
   {
    "cle": "tmdb893366-grand_ecran_chapelle",
