@@ -1,5 +1,12 @@
 {
  "correspondances": {
+  "1000001483": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Jacques Demy, le rose et le noir",
+   "tmdb_id": 1280486
+  },
   "1000001705": {
    "candidats": [
     299579,
@@ -31,6 +38,13 @@
    "score": 1.0,
    "titre": "Hunger Games : Lever de soleil sur la moisson",
    "tmdb_id": 1300968
+  },
+  "1000010370": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "fr+annee",
+   "score": 1.0,
+   "titre": "Fais-moi un signe",
+   "tmdb_id": 1216443
   },
   "1000014226": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -291,6 +305,13 @@
    "titre": "Safe",
    "tmdb_id": 32646
   },
+  "12713": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un animal, des animaux",
+   "tmdb_id": 262150
+  },
   "129660": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "titre_seul",
@@ -312,12 +333,26 @@
    "titre": "L'Univers de Jacques Demy",
    "tmdb_id": 200011
   },
+  "14684": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "fr+annee",
+   "score": 1.0,
+   "titre": "Le Joueur de flûte",
+   "tmdb_id": 185949
+  },
   "1483": {
    "le": "2026-12-22T15:56:12+01:00",
    "methode": "titre_seul",
    "score": 0.88,
    "titre": "Documenteur",
    "tmdb_id": 157160
+  },
+  "1486": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 0.82,
+   "titre": "Les Créatures",
+   "tmdb_id": 42743
   },
   "1513": {
    "le": "2026-12-22T15:56:12+01:00",
@@ -339,6 +374,13 @@
    "score": 1.0,
    "titre": "Salut les Cubains",
    "tmdb_id": 144599
+  },
+  "181245": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Rêves dansants, sur les pas de Pina Bausch",
+   "tmdb_id": 57399
   },
   "193": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -473,6 +515,20 @@
    "titre": "Léo, le chant des océans",
    "tmdb_id": 677558
   },
+  "279289": {
+   "candidats": [],
+   "le": "2026-12-24T15:47:43+01:00",
+   "raison": "aucun résultat TMDB",
+   "titre": "Connaissance du monde : Corée du Sud, le pays du matin calme",
+   "tmdb_id": null
+  },
+  "280118": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Les Racines du monde",
+   "tmdb_id": 656527
+  },
   "280452": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -535,6 +591,13 @@
    "score": 1.0,
    "titre": "Du fioul dans les artères",
    "tmdb_id": 1084814
+  },
+  "309453": {
+   "candidats": [],
+   "le": "2026-12-24T15:47:43+01:00",
+   "raison": "aucun résultat TMDB",
+   "titre": "La Farandole des couleurs",
+   "tmdb_id": null
   },
   "309927": {
    "le": "2026-12-22T15:56:12+01:00",
@@ -613,6 +676,13 @@
    "titre": "L'Eclipse",
    "tmdb_id": 21135
   },
+  "37047": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Espoir-Sierra de Teruel",
+   "tmdb_id": 219924
+  },
   "4260": {
    "le": "2026-12-22T15:56:12+01:00",
    "methode": "original+annee",
@@ -640,6 +710,13 @@
    "score": 1.0,
    "titre": "Model Shop",
    "tmdb_id": 85942
+  },
+  "491": {
+   "le": "2026-12-24T15:47:43+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Quand la ville dort",
+   "tmdb_id": 16958
   },
   "4989": {
    "le": "2026-12-23T15:48:55+01:00",
@@ -935,6 +1012,15 @@
    "titre": "Il faut brûler maman",
    "titre_original": "Il faut brûler maman"
   },
+  "1216443": {
+   "affiche": "https://image.tmdb.org/t/p/w342/12FXzILAlbkj8AIU4n1rOby97VN.jpg",
+   "date_sortie_fr": "2026-11-18",
+   "duree_min": 105,
+   "id": 1216443,
+   "synopsis": "Enfant, Haru ne voyait pas la différence : avec ses parents sourds, tout était simple, empli d’amour et de complicité. Mais en grandissant, il découvre le poids du regard des autres et la force des mots – ceux qui échappent à son père et sa mère. Entre joies et frustrations, Haru apprend que « parler » peut parfois autant unir qu’éloigner.",
+   "titre": "Fais-moi un signe",
+   "titre_original": "ぼくが生きてる、ふたつの世界"
+  },
   "12493": {
    "affiche": "https://image.tmdb.org/t/p/w342/6uyLsTcEubEEJud3AhnYm4S9XuV.jpg",
    "date_sortie_fr": "1976-06-09",
@@ -961,6 +1047,15 @@
    "synopsis": "À Noël, Dwayne Johnson, Kevin Hart, Jack Black et Karen Gillan reprennent du service dans JUMANJI : BIENVENUE DANS NOTRE MONDE, le chapitre final de la trilogie phénomène. Nos héros pensaient avoir définitivement laissé derrière eux les jungles imprévisibles de Jumanji. Mais le jeu a évolué : il s'affranchit désormais de sa console pour envahir le monde réel, semant le chaos sur son passage.",
    "titre": "Jumanji : Bienvenue dans notre Monde",
    "titre_original": "Jumanji: Open World"
+  },
+  "1280486": {
+   "affiche": "https://image.tmdb.org/t/p/w342/e2f43d3EaVexCXp65jrp2kybFfp.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 88,
+   "id": 1280486,
+   "synopsis": "Jacques Demy, profondément lié à ses rêves d’enfant, est resté un moraliste inébranlable, engagé dans sa vision cinématographique. Bien qu’il n’ait réalisé que 13 longs métrages, il a atteint le statut d’icône avec des succès tels que Les parapluies de Cherbourg, Les demoiselles de Rochefort et Peau D’âne. Sa filmographie, remarquablement cohérente mais relativement brève, est ponctuée de longues périodes de silence. La capacité de Demy à enchanter le public était enracinée dans ses luttes personnelles et ses doutes en tant qu’homme de spectacle, ce qui l’a établi comme l’un des plus grands artistes du cinéma français.",
+   "titre": "Jacques Demy, le rose et le noir",
+   "titre_original": "Jacques Demy, le rose et le noir"
   },
   "1286656": {
    "affiche": "https://image.tmdb.org/t/p/w342/kFR4ItqqxZM39agxutDU8GJjBLe.jpg",
@@ -1277,6 +1372,15 @@
    "titre": "Merci d'être venu",
    "titre_original": "Merci d'être venu"
   },
+  "16958": {
+   "affiche": "https://image.tmdb.org/t/p/w342/oVtieqMcHe18egSMNPtBMqRU2VZ.jpg",
+   "date_sortie_fr": "1950-12-06",
+   "duree_min": 113,
+   "id": 16958,
+   "synopsis": "Doc' Riedenschneider vient d'échaffauder un nouveau plan pour le cambriolage d'une bijouterie dont le butin s'élèverait à un million de dollars. Pour monter son coup, il engage Louis, briseur de coffres, le chauffeur Gus, Dix Handley comme homme de main et Emmerich afin de financer l'opération. Celle-ci se déroule d'abord comme prévue, mais plusieurs petits détails et le comportement de chacun vont venir gripper la machine...",
+   "titre": "Quand la ville dort",
+   "titre_original": "The Asphalt Jungle"
+  },
   "1765072": {
    "affiche": "https://image.tmdb.org/t/p/w342/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
    "date_sortie_fr": "2026-12-01",
@@ -1303,6 +1407,15 @@
    "synopsis": "Il n’est jamais très bon qu’un Gruffalo, père ou fils, se montre dans le grand bois profond. Il pourrait être poursuivi par la Grande Méchante Souris. Mais entre un Gruffalo et une souris, lequel des deux est le plus effrayant ?",
    "titre": "Gruffalo, de père en fils",
    "titre_original": "Gruffalo, de père en fils"
+  },
+  "185949": {
+   "affiche": "https://image.tmdb.org/t/p/w342/bZ5uM76BkMuYpBFqHGHG0O4dD5X.jpg",
+   "date_sortie_fr": "1975-12-31",
+   "duree_min": 90,
+   "id": 185949,
+   "synopsis": "XIVe siècle. Alors que l’Allemagne est ravagée par une épidémie de peste noire, la petite ville de Hamelin est sauvée par un joueur de flûte qui, doté de pouvoirs magiques, réussit à débarrasser la ville de ses rats. Mais devant le refus du baron de le payer pour le service rendu, le musicien décide de se venger.",
+   "titre": "Le Joueur de Flûte",
+   "titre_original": "The Pied Piper"
   },
   "1887": {
    "affiche": "https://image.tmdb.org/t/p/w342/gyZQYEbG4ske29Uh8EO3JFrxq8e.jpg",
@@ -1349,6 +1462,15 @@
    "titre": "L'Éclipse",
    "titre_original": "L'eclisse"
   },
+  "219924": {
+   "affiche": "https://image.tmdb.org/t/p/w342/wedXLgoUdMoni4gwzQcqCgg92Mi.jpg",
+   "date_sortie_fr": "1940-02-12",
+   "duree_min": 71,
+   "id": 219924,
+   "synopsis": null,
+   "titre": "Espoir - Sierra de Teruel",
+   "titre_original": "Espoir - Sierra de Teruel"
+  },
   "22968": {
    "affiche": "https://image.tmdb.org/t/p/w342/nqGO8WJwha5Shc4I640s5xBndOM.jpg",
    "date_sortie_fr": "1951-06-01",
@@ -1357,6 +1479,15 @@
    "synopsis": "Kay et Buckley Dunstan attendent un bébé... Les deux parents se disputent sans cesse et n'ont qu'un mot à la bouche : \"divorce\". La grand-mère, fière de sa future descendance multiplie les mondanités pour en informer tout leur entourage. Quant à Stanley, le père de Kay, il s'imagine mal dans son futur rôle de grand-père attentionné, au point d'en faire des cauchemars. Quand enfin l'enfant arrive, la vie s'organise bon an mal an autour du nourrisson. Et comme en plus, il s'appelle Stanley junior, le grand-père n'a d'autres choix que d'assumer ses responsabilités.",
    "titre": "Allons donc, papa !",
    "titre_original": "Father's Little Dividend"
+  },
+  "262150": {
+   "affiche": "https://image.tmdb.org/t/p/w342/eE8b1v0asSP1g59NDAxIrT2jtwf.jpg",
+   "date_sortie_fr": "1996-06-05",
+   "duree_min": 60,
+   "id": 262150,
+   "synopsis": null,
+   "titre": "Un animal, des animaux",
+   "titre_original": "Un animal, des animaux"
   },
   "272060": {
    "affiche": "https://image.tmdb.org/t/p/w342/m7x7DFItoDCkufOucq0g5aTnXiW.jpg",
@@ -1456,6 +1587,15 @@
    "synopsis": "Il était une fois un garçon, élevé dans un garage où tout le monde aimait chanter. C'était en 1939, il avait 8 ans, il aimait les marionnettes et les opérettes. Puis il a voulu faire du cinéma mais son père lui a fait étudier la mécanique. C'est de Jacques Demy qu'il s'agit et de ses souvenirs. C'est une enfance heureuse qui nous est contée, malgré les évènements de la guerre et de l'après-guerre.",
    "titre": "Jacquot de Nantes",
    "titre_original": "Jacquot de Nantes"
+  },
+  "42743": {
+   "affiche": "https://image.tmdb.org/t/p/w342/iyLZfhEGuZ8xqLmwzK5U6zCBb5k.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 100,
+   "id": 42743,
+   "synopsis": "Kolos, l'homme venu d'ailleurs, a pour mission de coloniser la Terre.",
+   "titre": "Les Creatures de Kolos",
+   "titre_original": "The Human Duplicators"
   },
   "429": {
    "affiche": "https://image.tmdb.org/t/p/w342/qEr65B4yGlsmLQjcM0xjSUMfZS2.jpg",
@@ -1565,6 +1705,15 @@
    "titre": "Zébulon, le dragon",
    "titre_original": "Zog"
   },
+  "57399": {
+   "affiche": "https://image.tmdb.org/t/p/w342/bHiCN8Ea29CoH9ZH7lwtiLtSLod.jpg",
+   "date_sortie_fr": "2010-10-12",
+   "duree_min": 92,
+   "id": 57399,
+   "synopsis": "En 2008, Pina Bausch, quelques mois avant sa mort, décide de reprendre son fameux spectacle Kontakthof, non plus avec sa troupe, mais avec des adolescents de 14 à 18 ans qui ne sont jamais montés sur scène et n'ont jamais dansé. Ce documentaire est leur histoire...",
+   "titre": "Les Rêves dansants, sur les pas de Pina Bausch",
+   "titre_original": "Tanzträume"
+  },
   "64758": {
    "affiche": "https://image.tmdb.org/t/p/w342/n6hQ1asjGJYZdpXgIYP4e2y2RpH.jpg",
    "date_sortie_fr": "2004-10-27",
@@ -1573,6 +1722,15 @@
    "synopsis": "Irène est en tournée avec Sale affaire, un one woman show, dans le nord de la France. Elle rencontre Dries, un porteur de géants... C'est le début d'une histoire d'amour ! Histoire d'amour, qui a d'étranges résonances avec le spectacle qu'Irène joue sur scène...",
    "titre": "Quand la mer monte",
    "titre_original": "Quand la mer monte"
+  },
+  "656527": {
+   "affiche": "https://image.tmdb.org/t/p/w342/wvgBnFTpKwcf4V2hWX0Vua0jKth.jpg",
+   "date_sortie_fr": "2021-06-16",
+   "duree_min": 96,
+   "id": 656527,
+   "synopsis": "En Mongolie, le père d’Amra, chef des derniers nomades, s’oppose aux sociétés minières internationales à la recherche d’or dans les steppes. Après sa mort dans un tragique accident, son fils entreprend de continuer son combat mais avec les moyens d’un garçon de 12 ans.",
+   "titre": "Les Racines du monde",
+   "titre_original": "Die Adern der Welt"
   },
   "677558": {
    "affiche": "https://image.tmdb.org/t/p/w342/84zJwdVV4fl3o9ex7oTV9pFV5Ge.jpg",
