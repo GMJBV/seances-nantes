@@ -1,126 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-24T15:47:43+01:00",
+ "mis_a_jour": "2026-12-24T19:36:23+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb31527-cinematographe",
-   "tmdb_id": 31527,
-   "titre": "L'Impératrice rouge",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/31527/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "734a5f54daf5",
-    "debut": "2026-12-24T16:15:00+01:00",
-    "fin_estimee": "2026-12-24T18:14:00+01:00",
-    "debut_texte": "jeu. 24/12 16:15",
-    "fin_texte": "18:14",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "sam. 26/12 17:45 (VO)",
-    "mar. 29/12 18:30 (VO)",
-    "mer. 30/12 13:30 (VO)",
-    "jeu. 31/12 20:15 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 18:14\nSéance : jeu. 24/12 16:15 (VO)\nAutres séances : sam. 26/12 17:45 (VO), mar. 29/12 18:30 (VO), mer. 30/12 13:30 (VO), jeu. 31/12 20:15 (VO)\nClé : tmdb31527-cinematographe"
-  },
-  {
-   "cle": "tmdb284-cinematographe",
-   "tmdb_id": 284,
-   "titre": "La Garçonnière",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/284/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "e2391a2ac014",
-    "debut": "2026-12-24T17:30:00+01:00",
-    "fin_estimee": "2026-12-24T19:50:00+01:00",
-    "debut_texte": "jeu. 24/12 17:30",
-    "fin_texte": "19:50",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "lun. 28/12 20:30 (VO)",
-    "ven. 01/01 13:45 (VO)",
-    "dim. 03/01 18:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:50\nSéance : jeu. 24/12 17:30 (VO)\nAutres séances : lun. 28/12 20:30 (VO), ven. 01/01 13:45 (VO), dim. 03/01 18:00 (VO)\nClé : tmdb284-cinematographe"
-  },
-  {
-   "cle": "tmdb11293-cinematographe",
-   "tmdb_id": 11293,
-   "titre": "La Barbe à papa",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/11293/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "433e4f5d7be8",
-    "debut": "2026-12-24T18:15:00+01:00",
-    "fin_estimee": "2026-12-24T20:12:00+01:00",
-    "debut_texte": "jeu. 24/12 18:15",
-    "fin_texte": "20:12",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 27/12 20:15 (VO)",
-    "mer. 30/12 18:00 (VO)",
-    "sam. 02/01 15:30 (VO)",
-    "dim. 03/01 13:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:12\nSéance : jeu. 24/12 18:15 (VO)\nAutres séances : dim. 27/12 20:15 (VO), mer. 30/12 18:00 (VO), sam. 02/01 15:30 (VO), dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
-  },
-  {
-   "cle": "tmdb32117-cinematographe",
-   "tmdb_id": 32117,
-   "titre": "Aprile",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/32117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f0dc3def6693",
-    "debut": "2026-12-24T18:30:00+01:00",
-    "fin_estimee": "2026-12-24T20:03:00+01:00",
-    "debut_texte": "jeu. 24/12 18:30",
-    "fin_texte": "20:03",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "sam. 26/12 13:45 (VO)",
-    "dim. 27/12 20:30 (VO)",
-    "ven. 01/01 14:45 (VO)",
-    "sam. 02/01 19:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:03\nSéance : jeu. 24/12 18:30 (VO)\nAutres séances : sam. 26/12 13:45 (VO), dim. 27/12 20:30 (VO), ven. 01/01 14:45 (VO), sam. 02/01 19:00 (VO)\nClé : tmdb32117-cinematographe"
-  },
   {
    "cle": "tmdb1585-cinematographe",
    "tmdb_id": 1585,
@@ -503,12 +384,12 @@
    "notes": "Le Cinématographe — Fin estimée : 22:15\nSéance : ven. 25/12 20:30 (VO française)\nAutres séances : lun. 28/12 15:45 (VO française), mar. 29/12 18:00 (VO française), jeu. 31/12 15:30 (VO française), ven. 01/01 18:00 (VO française), sam. 02/01 20:45 (VO française)\nClé : tmdb64758-cinematographe"
   },
   {
-   "cle": "tmdb893366-grand_ecran_chapelle",
-   "tmdb_id": 893366,
-   "titre": "Le Petit Nicolas - Qu’est-ce qu’on attend pour être heureux ?",
-   "cinema": "grand_ecran_chapelle",
-   "cinema_nom": "Grand Écran",
-   "letterboxd": "https://letterboxd.com/tmdb/893366/",
+   "cle": "tmdb32117-cinematographe",
+   "tmdb_id": 32117,
+   "titre": "Aprile",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/32117/",
    "tags": [
     "#rediff"
    ],
@@ -517,17 +398,19 @@
    ],
    "evenement": null,
    "prochaine": {
-    "id": "d563c02e4d64",
+    "id": "5bf22339f0af",
     "debut": "2026-12-26T13:45:00+01:00",
-    "fin_estimee": "2026-12-26T15:22:00+01:00",
+    "fin_estimee": "2026-12-26T15:18:00+01:00",
     "debut_texte": "sam. 26/12 13:45",
-    "fin_texte": "15:22",
-    "version": "VO française"
+    "fin_texte": "15:18",
+    "version": "VO"
    },
    "autres_seances": [
-    "sam. 02/01 13:45 (VO française)"
+    "dim. 27/12 20:30 (VO)",
+    "ven. 01/01 14:45 (VO)",
+    "sam. 02/01 19:00 (VO)"
    ],
-   "notes": "Grand Écran — Fin estimée : 15:22\nSéance : sam. 26/12 13:45 (VO française)\nAutres séances : sam. 02/01 13:45 (VO française)\nClé : tmdb893366-grand_ecran_chapelle"
+   "notes": "Le Cinématographe — Fin estimée : 15:18\nSéance : sam. 26/12 13:45 (VO)\nAutres séances : dim. 27/12 20:30 (VO), ven. 01/01 14:45 (VO), sam. 02/01 19:00 (VO)\nClé : tmdb32117-cinematographe"
   },
   {
    "cle": "tmdb12493-cinematographe",
@@ -644,6 +527,35 @@
     "dim. 03/01 11:15 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 17:42\nSéance : sam. 26/12 17:00 (VO)\nAutres séances : mar. 29/12 10:00 (VO), dim. 03/01 11:15 (VO)\nClé : tmdb570701-cinematographe"
+  },
+  {
+   "cle": "tmdb31527-cinematographe",
+   "tmdb_id": 31527,
+   "titre": "L'Impératrice rouge",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/31527/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "b2cb751fd4cd",
+    "debut": "2026-12-26T17:45:00+01:00",
+    "fin_estimee": "2026-12-26T19:44:00+01:00",
+    "debut_texte": "sam. 26/12 17:45",
+    "fin_texte": "19:44",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "mar. 29/12 18:30 (VO)",
+    "mer. 30/12 13:30 (VO)",
+    "jeu. 31/12 20:15 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 19:44\nSéance : sam. 26/12 17:45 (VO)\nAutres séances : mar. 29/12 18:30 (VO), mer. 30/12 13:30 (VO), jeu. 31/12 20:15 (VO)\nClé : tmdb31527-cinematographe"
   },
   {
    "cle": "tmdb47620-cinematographe",
@@ -852,6 +764,35 @@
    "notes": "Le Cinématographe — Fin estimée : 20:13\nSéance : dim. 27/12 18:00 (VO)\nAutres séances : jeu. 31/12 14:00 (VO), ven. 01/01 20:00 (VO), dim. 03/01 17:45 (VO)\nClé : tmdb21135-cinematographe"
   },
   {
+   "cle": "tmdb11293-cinematographe",
+   "tmdb_id": 11293,
+   "titre": "La Barbe à papa",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/11293/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "d953aa1d9599",
+    "debut": "2026-12-27T20:15:00+01:00",
+    "fin_estimee": "2026-12-27T22:12:00+01:00",
+    "debut_texte": "dim. 27/12 20:15",
+    "fin_texte": "22:12",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "mer. 30/12 18:00 (VO)",
+    "sam. 02/01 15:30 (VO)",
+    "dim. 03/01 13:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:12\nSéance : dim. 27/12 20:15 (VO)\nAutres séances : mer. 30/12 18:00 (VO), sam. 02/01 15:30 (VO), dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
+  },
+  {
    "cle": "tmdb559525-cinematographe",
    "tmdb_id": 559525,
    "titre": "Mimi & Lisa, les lumières de Noël",
@@ -903,6 +844,34 @@
     "sam. 02/01 16:30 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 22:29\nSéance : lun. 28/12 20:15 (VO)\nAutres séances : mar. 29/12 13:45 (VF), sam. 02/01 16:30 (VO)\nClé : tmdb4935-cinematographe"
+  },
+  {
+   "cle": "tmdb284-cinematographe",
+   "tmdb_id": 284,
+   "titre": "La Garçonnière",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/284/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "78bf6cc2c5ad",
+    "debut": "2026-12-28T20:30:00+01:00",
+    "fin_estimee": "2026-12-28T22:50:00+01:00",
+    "debut_texte": "lun. 28/12 20:30",
+    "fin_texte": "22:50",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "ven. 01/01 13:45 (VO)",
+    "dim. 03/01 18:00 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:50\nSéance : lun. 28/12 20:30 (VO)\nAutres séances : ven. 01/01 13:45 (VO), dim. 03/01 18:00 (VO)\nClé : tmdb284-cinematographe"
   },
   {
    "cle": "tmdb1552265-cine_pole_sud",
@@ -1011,6 +980,31 @@
    },
    "autres_seances": [],
    "notes": "Cinéville Saint-Sébastien — Fin estimée : 00:15\nSéance : ven. 01/01 22:00 (VO)\nClé : tmdb1421903-cineville_saint_sebastien"
+  },
+  {
+   "cle": "tmdb893366-grand_ecran_chapelle",
+   "tmdb_id": 893366,
+   "titre": "Le Petit Nicolas - Qu’est-ce qu’on attend pour être heureux ?",
+   "cinema": "grand_ecran_chapelle",
+   "cinema_nom": "Grand Écran",
+   "letterboxd": "https://letterboxd.com/tmdb/893366/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "b45ab214d898",
+    "debut": "2027-01-02T13:45:00+01:00",
+    "fin_estimee": "2027-01-02T15:22:00+01:00",
+    "debut_texte": "sam. 02/01 13:45",
+    "fin_texte": "15:22",
+    "version": "VO française"
+   },
+   "autres_seances": [],
+   "notes": "Grand Écran — Fin estimée : 15:22\nSéance : sam. 02/01 13:45 (VO française)\nClé : tmdb893366-grand_ecran_chapelle"
   },
   {
    "cle": "tmdb681985-cineville_saint_sebastien",
