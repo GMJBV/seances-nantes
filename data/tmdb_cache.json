@@ -284,6 +284,13 @@
    "titre": "Le Mécano de la Générale",
    "tmdb_id": 961
   },
+  "114851": {
+   "le": "2026-12-25T15:42:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Quantum Of Solace",
+   "tmdb_id": 10764
+  },
   "11861": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -676,6 +683,13 @@
    "titre": "L'Eclipse",
    "tmdb_id": 21135
   },
+  "3534": {
+   "le": "2026-12-25T15:42:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Ecrit sur du vent",
+   "tmdb_id": 69605
+  },
   "37047": {
    "le": "2026-12-24T15:47:43+01:00",
    "methode": "original+annee",
@@ -710,6 +724,13 @@
    "score": 1.0,
    "titre": "Model Shop",
    "tmdb_id": 85942
+  },
+  "479": {
+   "le": "2026-12-25T15:42:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Demoiselles de Rochefort",
+   "tmdb_id": 2433
   },
   "491": {
    "le": "2026-12-24T15:47:43+01:00",
@@ -912,6 +933,15 @@
    "synopsis": "Yash et son épouse ont élevé leurs fils avec amour tout en leur inculquant le respect des traditions familiales. Ce que dit leur père, Rahul et Rohan n'y dérogeraient sous aucun prétexte. Mais Rahul tombe amoureux de Anjali, une jeune fille de Dehli.",
    "titre": "La famille indienne",
    "titre_original": "कभी ख़ुशी कभी ग़म"
+  },
+  "10764": {
+   "affiche": "https://image.tmdb.org/t/p/w342/QvphhhQiHanVakuQTiXsEMe4cE.jpg",
+   "date_sortie_fr": "2008-10-29",
+   "duree_min": 107,
+   "id": 10764,
+   "synopsis": "Même s’il lutte pour ne pas faire de sa dernière mission une affaire personnelle, James Bond est décidé à traquer ceux qui ont forcé Vesper à le trahir. En interrogeant Mr White, 007 et M apprennent que l’organisation à laquelle il appartient est bien plus complexe et dangereuse que tout ce qu’ils avaient imaginé… Bond croise alors la route de la belle et pugnace Camille, qui cherche à se venger elle aussi. Elle le conduit sur la piste de Dominic Greene, un homme d’affaires impitoyable et un des piliers de la mystérieuse organisation. Au cours d’une mission qui l’entraîne en Autriche, en Italie et en Amérique du Sud, Bond découvre que Greene manœuvre pour prendre le contrôle de l’une des ressources naturelles les plus importantes au monde en utilisant la puissance de l’organisation, et en manipulant la CIA et le gouvernement britannique…",
+   "titre": "Quantum of Solace",
+   "titre_original": "Quantum of Solace"
   },
   "1078446": {
    "affiche": "https://image.tmdb.org/t/p/w342/tJ8iq0Vu6jEi7iDwgdHgXg6jyWO.jpg",
@@ -1480,6 +1510,15 @@
    "titre": "Allons donc, papa !",
    "titre_original": "Father's Little Dividend"
   },
+  "2433": {
+   "affiche": "https://image.tmdb.org/t/p/w342/n0P1piQkLhisab1hzKXWNm0ZyMN.jpg",
+   "date_sortie_fr": "1967-03-08",
+   "duree_min": 120,
+   "id": 2433,
+   "synopsis": "Delphine et Solange sont deux jumelles de 25 ans, ravissantes et spirituelles. Delphine, la blonde, donne des leçons de danse et Solange, la rousse, des cours de solfège. Elle vivent dans la musique comme d’autres vivent dans la lune et rêvent de rencontrer le grand amour au coin de la rue. Justement des forains arrivent en ville et fréquentent le bar que tient la mère des jumelles. Une grande foire se prépare et un marin rêveur cherche son idéal féminin…",
+   "titre": "Les Demoiselles de Rochefort",
+   "titre_original": "Les Demoiselles de Rochefort"
+  },
   "262150": {
    "affiche": "https://image.tmdb.org/t/p/w342/eE8b1v0asSP1g59NDAxIrT2jtwf.jpg",
    "date_sortie_fr": "1996-06-05",
@@ -1749,6 +1788,15 @@
    "synopsis": "Ernest est un gros ours de Charabie. Il aime jouer de la musique et manger de la confiture. Il vit avec Célestine, une petite souris orpheline, et ils partagent sa maison. Nos deux amis ne s'ennuient jamais ! Lorsque les premiers flocons de neige commencent à tomber, ils doivent préparer l'hibernation d'Ernest : ils doivent s'occuper de Bibi, leur oie sauvage, qui s'envolera avant le grand hiver, préparer des gâteaux pour Ernest et se rendre au bal des souris pour fêter le premier jour de l'hiver.",
    "titre": "Ernest et Célestine en hiver",
    "titre_original": "Ernest et Célestine en hiver"
+  },
+  "69605": {
+   "affiche": "https://image.tmdb.org/t/p/w342/9W39LuYzpJmSpo2SUcLsVMR94TL.jpg",
+   "date_sortie_fr": "1957-01-09",
+   "duree_min": 100,
+   "id": 69605,
+   "synopsis": "Fils d'un roi du pétrole texan, Kyle Hadley a versé dans l'ivrognerie. Un jour, il tombe amoureux de Lucie Moore, que lui présente le géologue Mitch Wayne, son meilleur ami. Avec l'espoir de le guérir de son vice, Lucie accepte d'épouser Kyle, ce qui navre Mitch, également amoureux d'elle. Entre Kyle et Lucie, tout se passe bien dans un premier temps. Mais Kyle apprend par le médecin de famille qu'il ne pourra jamais avoir d'enfant. Or Lucie est enceinte. Alors qu'il la frappe violemment, un coup part et Kyle est mortellement blessé. Mitch est accusé du meurtre…",
+   "titre": "Écrit sur du vent",
+   "titre_original": "Written on the Wind"
   },
   "755881": {
    "affiche": "https://image.tmdb.org/t/p/w342/y04lmdzKNie3SSTLMAJUxLq7wyA.jpg",
