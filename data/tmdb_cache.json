@@ -13,7 +13,7 @@
     339543,
     141476
    ],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "score insuffisant (titre_seul) : meilleur 0.70",
    "titre": "Il faut sauver Noël",
    "tmdb_id": null
@@ -60,6 +60,13 @@
    "titre": "Paper Tiger",
    "tmdb_id": 1381273
   },
+  "1000014638": {
+   "le": "2026-12-26T15:06:07+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Sham",
+   "tmdb_id": 1423983
+  },
   "1000016814": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -100,7 +107,7 @@
     1587905,
     1587907
    ],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "ambigu (original+annee) : scores 1.00/1.00",
    "titre": "La Petite fanfare de Noël",
    "tmdb_id": null
@@ -235,7 +242,7 @@
    "candidats": [
     1271932
    ],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "score insuffisant (titre_seul) : meilleur 0.70",
    "titre": "À la poursuite de l’Affreunard",
    "tmdb_id": null
@@ -263,7 +270,7 @@
   },
   "1000054151": {
    "candidats": [],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "BTS WORLD TOUR 'ARIRANG' IN JAKARTA: LIVE VIEWING",
    "tmdb_id": null
@@ -298,9 +305,16 @@
    "titre": "Allons donc, papa !",
    "tmdb_id": 22968
   },
+  "1191": {
+   "le": "2026-12-26T15:06:07+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Cléo De 5 À 7",
+   "tmdb_id": 499
+  },
   "122": {
    "candidats": [],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "Avoir 20 ans dans les Aurès",
    "tmdb_id": null
@@ -419,7 +433,7 @@
   },
   "232534": {
    "candidats": [],
-   "le": "2026-12-19T00:59:04+01:00",
+   "le": "2026-12-26T15:06:07+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "Le Petit monde de Leo: 5 contes de Lionni",
    "tmdb_id": null
@@ -640,6 +654,13 @@
    "score": 1.0,
    "titre": "Camembert",
    "tmdb_id": 1613021
+  },
+  "317579": {
+   "le": "2026-12-26T15:06:07+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Arco",
+   "tmdb_id": 804370
   },
   "319971": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -1204,6 +1225,15 @@
    "titre": "La bola negra",
    "titre_original": "La bola negra"
   },
+  "1423983": {
+   "affiche": "https://image.tmdb.org/t/p/w342/8DX3LZbXvkvwKsfD2ooEEuRoepQ.jpg",
+   "date_sortie_fr": "2026-09-16",
+   "duree_min": 129,
+   "id": 1423983,
+   "synopsis": "Seiichi Yabushita, instituteur respecté, est accusé par une mère d’avoir harcelé et humilié son fils. Très vite, la machine s’emballe. Médias, rumeurs, opinion publique : chacun impose son récit. Yabushita est alors pris dans une spirale où la vérité n’est plus qu’une version parmi d’autres.",
+   "titre": "Sham",
+   "titre_original": "でっちあげ 〜殺人教師と呼ばれた男"
+  },
   "1430815": {
    "affiche": "https://image.tmdb.org/t/p/w342/qB2CQasxpBJsooKTG0bDm3EjZ18.jpg",
    "date_sortie_fr": "2026-11-25",
@@ -1708,6 +1738,15 @@
    "titre": "Fievel et le nouveau monde",
    "titre_original": "An American Tail"
   },
+  "499": {
+   "affiche": "https://image.tmdb.org/t/p/w342/fwZuuo5MI9lncncLTbfIWoJ7l6Q.jpg",
+   "date_sortie_fr": "1962-04-11",
+   "duree_min": 90,
+   "id": 499,
+   "synopsis": "Cléo, belle et chanteuse, attend les résultats d'une analyse médicale. De la superstition à la peur, de la rue de Rivoli au Café de Dôme, de la coquetterie à l'angoisse, de chez elle au Parc Montsouris, Cléo vit quatre-vingt-dix minutes particulières. Son amant, son musicien, une amie puis un soldat lui ouvrent les yeux sur le monde.",
+   "titre": "Cléo de 5 à 7",
+   "titre_original": "Cléo de 5 à 7"
+  },
   "52989": {
    "affiche": "https://image.tmdb.org/t/p/w342/ixbnZFDJkOBJgbaWG4mi94auEAM.jpg",
    "date_sortie_fr": "1997-12-03",
@@ -1815,6 +1854,15 @@
    "synopsis": "Prue, une jeune fille courageuse, part à la recherche de son petit frère, enlevé et retenu dans la forêt interdite peuplée de créatures enchantées, d’alliés inattendus et d’adversaires redoutables. Ce qui débute comme une quête intime se transforme rapidement en une aventure spectaculaire aux enjeux colossaux, et c’est le destin de tout un monde caché qui dépend désormais de ses choix.",
    "titre": "Wildwood : La prophétie de la forêt",
    "titre_original": "Wildwood"
+  },
+  "804370": {
+   "affiche": "https://image.tmdb.org/t/p/w342/rWvbMnqLTpyTHmNii4TrnmgzpcS.jpg",
+   "date_sortie_fr": "2025-10-22",
+   "duree_min": 88,
+   "id": 804370,
+   "synopsis": "En 2075, une petite fille de 10 ans, Iris, voit un mystérieux garçon vêtu d'une combinaison arc-en-ciel tomber du ciel. C'est Arco. Il vient d'un futur lointain et idyllique où voyager dans le temps est possible. Iris le recueille et va l'aider par tous les moyens à rentrer chez lui.",
+   "titre": "Arco",
+   "titre_original": "Arco"
   },
   "85942": {
    "affiche": "https://image.tmdb.org/t/p/w342/yzwcXSS9vdmEiEr4vMsoc66PBzR.jpg",
