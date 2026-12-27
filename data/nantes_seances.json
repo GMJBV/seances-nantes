@@ -1,6 +1,6 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-27T15:27:34+01:00",
+ "mis_a_jour": "2026-12-27T18:57:11+01:00",
  "horizon": {
   "debut": "2026-12-27",
   "fin": "2027-01-09"
@@ -9,44 +9,44 @@
  "statut_sources": {
   "pathe_nantes": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 149,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 135,
    "erreur": null
   },
   "pathe_atlantis": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 198,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 183,
    "erreur": null
   },
   "katorza": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 70,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 62,
    "erreur": null
   },
   "cineville_saint_sebastien": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 116,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 103,
    "erreur": null
   },
   "cine_pole_sud": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 129,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 116,
    "erreur": null
   },
   "grand_ecran_chapelle": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 78,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 68,
    "erreur": null
   },
   "cinematographe": {
    "statut": "ok",
-   "derniere_reussite": "2026-12-27T15:27:34+01:00",
-   "nb_seances": 169,
+   "derniere_reussite": "2026-12-27T18:57:11+01:00",
+   "nb_seances": 164,
    "erreur": null
   }
  },
@@ -111,21 +111,6 @@
    "seances": {
     "cinematographe": [
      {
-      "id": "f0bd78832a85",
-      "debut": "2026-12-27T16:15:00+01:00",
-      "fin_estimee": "2026-12-27T17:52:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.11861&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20261227&perft=16:15"
-     },
-     {
       "id": "6bdfc284285e",
       "debut": "2026-12-29T18:15:00+01:00",
       "fin_estimee": "2026-12-29T19:52:00+01:00",
@@ -188,32 +173,6 @@
    "a_seance_vo": false,
    "seances": {
     "pathe_atlantis": [
-     {
-      "id": "cb03c1e354dd",
-      "debut": "2026-12-27T16:00:00+01:00",
-      "fin_estimee": "2026-12-27T17:51:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172504/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "e742f2cc3784",
-      "debut": "2026-12-27T18:00:00+01:00",
-      "fin_estimee": "2026-12-27T19:51:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172513/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "f5d6bd7bfc03",
       "debut": "2026-12-28T10:20:00+01:00",
@@ -321,19 +280,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "467d4db020bd",
-      "debut": "2026-12-27T15:40:00+01:00",
-      "fin_estimee": "2026-12-27T17:31:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000004507&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:40"
-     },
-     {
       "id": "7429736e7d52",
       "debut": "2026-12-28T11:00:00+01:00",
       "fin_estimee": "2026-12-28T12:51:00+01:00",
@@ -413,19 +359,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "47f51915c841",
-      "debut": "2026-12-27T16:45:00+01:00",
-      "fin_estimee": "2026-12-27T18:36:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004507&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:45"
-     },
      {
       "id": "2912765bbe6a",
       "debut": "2026-12-28T10:40:00+01:00",
@@ -684,19 +617,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "826d72ee32d5",
-      "debut": "2026-12-27T17:00:00+01:00",
-      "fin_estimee": "2026-12-27T18:41:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141421/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "e7cbd2c6a791",
       "debut": "2026-12-27T19:05:00+01:00",
       "fin_estimee": "2026-12-27T20:46:00+01:00",
@@ -815,19 +735,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "91d5e77826d0",
-      "debut": "2026-12-27T17:15:00+01:00",
-      "fin_estimee": "2026-12-27T18:56:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172510/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "deac198c96dd",
       "debut": "2026-12-27T19:20:00+01:00",
@@ -974,32 +881,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "1e3d593f6fec",
-      "debut": "2026-12-27T15:50:00+01:00",
-      "fin_estimee": "2026-12-27T17:31:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:50"
-     },
-     {
-      "id": "2eda2c9e8f8a",
-      "debut": "2026-12-27T17:55:00+01:00",
-      "fin_estimee": "2026-12-27T19:36:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:55"
-     },
-     {
       "id": "78c4218528aa",
       "debut": "2026-12-27T21:00:00+01:00",
       "fin_estimee": "2026-12-27T22:41:00+01:00",
@@ -1144,35 +1025,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "4d8627ef65ce",
-      "debut": "2026-12-27T15:35:00+01:00",
-      "fin_estimee": "2026-12-27T17:16:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:35"
-     },
-     {
-      "id": "4b27133c82cb",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T18:01:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Auditorium.Experience.DolbyAtmos,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:20"
-     },
      {
       "id": "9199ef1f139e",
       "debut": "2026-12-27T20:05:00+01:00",
@@ -1334,21 +1186,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "9c56b5f758e1",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T18:01:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:20"
-     },
      {
       "id": "1c0872aa0f60",
       "debut": "2026-12-28T10:50:00+01:00",
@@ -1518,32 +1355,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "6af7daa5bb03",
-      "debut": "2026-12-27T15:40:00+01:00",
-      "fin_estimee": "2026-12-27T18:40:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141463/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "b1492bf9ad9e",
-      "debut": "2026-12-27T17:00:00+01:00",
-      "fin_estimee": "2026-12-27T20:00:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141210/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "3b4f8607f8b9",
       "debut": "2026-12-27T19:20:00+01:00",
@@ -1793,45 +1604,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "093888b290bc",
-      "debut": "2026-12-27T15:35:00+01:00",
-      "fin_estimee": "2026-12-27T18:35:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172503/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "cb7a1e97be75",
-      "debut": "2026-12-27T17:20:00+01:00",
-      "fin_estimee": "2026-12-27T20:20:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S168174/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "2bc6c4737b42",
-      "debut": "2026-12-27T18:00:00+01:00",
-      "fin_estimee": "2026-12-27T21:00:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172512/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "f32e36903da1",
       "debut": "2026-12-27T19:00:00+01:00",
@@ -2281,34 +2053,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "a4de614baa64",
-      "debut": "2026-12-27T16:15:00+01:00",
-      "fin_estimee": "2026-12-27T19:15:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:15"
-     },
-     {
-      "id": "2fcb9d8a2dd3",
-      "debut": "2026-12-27T17:50:00+01:00",
-      "fin_estimee": "2026-12-27T20:50:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Infinity Vision"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.InfinityVision,BoostPos.XpEtLabels.Orium,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:50"
-     },
-     {
       "id": "18da54ad9101",
       "debut": "2026-12-27T19:55:00+01:00",
       "fin_estimee": "2026-12-27T22:55:00+01:00",
@@ -2579,41 +2323,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "459d362462f3",
-      "debut": "2026-12-27T16:45:00+01:00",
-      "fin_estimee": "2026-12-27T19:45:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:45"
-     },
-     {
-      "id": "d7766917fd05",
-      "debut": "2026-12-27T18:30:00+01:00",
-      "fin_estimee": "2026-12-27T21:30:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Infinity Vision",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Auditorium.Experience.InfinityVision,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:30"
-     },
-     {
       "id": "2357c1003133",
       "debut": "2026-12-27T20:30:00+01:00",
       "fin_estimee": "2026-12-27T23:30:00+01:00",
@@ -2806,39 +2515,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "8ffbd9588449",
-      "debut": "2026-12-27T16:40:00+01:00",
-      "fin_estimee": "2026-12-27T19:40:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "4K",
-       "Fauteuils inclinables",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Comfort.ElectricReclinerSeats,BoostPos.Son.SonImmersif,BoostPos.XpEtLabels.Cinemax,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:40"
-     },
-     {
-      "id": "45eae60e5cb3",
-      "debut": "2026-12-27T17:10:00+01:00",
-      "fin_estimee": "2026-12-27T20:10:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:10"
-     },
      {
       "id": "5983e85d9771",
       "debut": "2026-12-27T20:30:00+01:00",
@@ -3106,19 +2782,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "05cf4dd9a6e3",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T18:18:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141588/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "712774cde00b",
       "debut": "2026-12-28T10:40:00+01:00",
       "fin_estimee": "2026-12-28T12:38:00+01:00",
@@ -3198,19 +2861,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "706949e18b3a",
-      "debut": "2026-12-27T17:50:00+01:00",
-      "fin_estimee": "2026-12-27T19:48:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172511/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "2904e99e97e1",
       "debut": "2026-12-28T10:15:00+01:00",
@@ -3317,19 +2967,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "ba0222c99f0d",
-      "debut": "2026-12-27T16:30:00+01:00",
-      "fin_estimee": "2026-12-27T18:28:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:30"
-     },
      {
       "id": "028071b390ec",
       "debut": "2026-12-27T19:20:00+01:00",
@@ -3449,34 +3086,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "fb3793f6951d",
-      "debut": "2026-12-27T15:55:00+01:00",
-      "fin_estimee": "2026-12-27T17:53:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:55"
-     },
-     {
-      "id": "c278c7051963",
-      "debut": "2026-12-27T18:05:00+01:00",
-      "fin_estimee": "2026-12-27T20:03:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:05"
-     },
      {
       "id": "1aef312b2797",
       "debut": "2026-12-27T19:00:00+01:00",
@@ -3639,21 +3248,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "938365cc9220",
-      "debut": "2026-12-27T16:00:00+01:00",
-      "fin_estimee": "2026-12-27T17:58:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:00"
-     },
-     {
       "id": "5f7269642faf",
       "debut": "2026-12-28T10:50:00+01:00",
       "fin_estimee": "2026-12-28T12:48:00+01:00",
@@ -3777,21 +3371,6 @@
    "seances": {
     "cinematographe": [
      {
-      "id": "f5256961e110",
-      "debut": "2026-12-27T18:15:00+01:00",
-      "fin_estimee": "2026-12-27T20:03:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.7122&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20261227&perft=18:15"
-     },
-     {
       "id": "7891de4ba45a",
       "debut": "2026-12-28T13:30:00+01:00",
       "fin_estimee": "2026-12-28T15:18:00+01:00",
@@ -3888,19 +3467,6 @@
    "seances": {
     "cine_pole_sud": [
      {
-      "id": "08a328e8e625",
-      "debut": "2026-12-27T17:55:00+01:00",
-      "fin_estimee": "2026-12-27T19:42:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.316136&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:55"
-     },
-     {
       "id": "5d905cf553ea",
       "debut": "2026-12-28T20:25:00+01:00",
       "fin_estimee": "2026-12-28T22:12:00+01:00",
@@ -3944,19 +3510,6 @@
    "a_seance_vo": true,
    "seances": {
     "katorza": [
-     {
-      "id": "1e00a67208c3",
-      "debut": "2026-12-27T16:15:00+01:00",
-      "fin_estimee": "2026-12-27T18:00:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.319971&tags=Localization.Language.French,Format.Projection.Digital&perfd=20261227&perft=16:15"
-     },
      {
       "id": "99a99626e0c9",
       "debut": "2026-12-28T11:15:00+01:00",
@@ -4092,32 +3645,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "f8b684191002",
-      "debut": "2026-12-27T15:50:00+01:00",
-      "fin_estimee": "2026-12-27T18:23:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141464/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "d886233b8c26",
-      "debut": "2026-12-27T18:10:00+01:00",
-      "fin_estimee": "2026-12-27T20:43:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141425/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "248a05fd9fba",
       "debut": "2026-12-27T21:10:00+01:00",
@@ -4264,19 +3791,6 @@
     ],
     "pathe_atlantis": [
      {
-      "id": "6eec4342166e",
-      "debut": "2026-12-27T16:10:00+01:00",
-      "fin_estimee": "2026-12-27T18:43:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172505/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "67aaaa3e1cc3",
       "debut": "2026-12-27T19:10:00+01:00",
       "fin_estimee": "2026-12-27T21:43:00+01:00",
@@ -4409,19 +3923,6 @@
     ],
     "katorza": [
      {
-      "id": "1b5e0db8d535",
-      "debut": "2026-12-27T16:40:00+01:00",
-      "fin_estimee": "2026-12-27T19:13:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:40"
-     },
-     {
       "id": "76ab6e2c93a7",
       "debut": "2026-12-27T20:15:00+01:00",
       "fin_estimee": "2026-12-27T22:48:00+01:00",
@@ -4527,32 +4028,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "26837b3440d2",
-      "debut": "2026-12-27T16:15:00+01:00",
-      "fin_estimee": "2026-12-27T18:48:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:15"
-     },
-     {
-      "id": "ec5c74b20cc5",
-      "debut": "2026-12-27T18:45:00+01:00",
-      "fin_estimee": "2026-12-27T21:18:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:45"
-     },
      {
       "id": "292fae031abf",
       "debut": "2026-12-27T21:30:00+01:00",
@@ -4699,21 +4174,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "0afa5d7b7d37",
-      "debut": "2026-12-27T16:25:00+01:00",
-      "fin_estimee": "2026-12-27T18:58:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:25"
-     },
-     {
       "id": "7ef4873c7955",
       "debut": "2026-12-27T19:15:00+01:00",
       "fin_estimee": "2026-12-27T21:48:00+01:00",
@@ -4726,7 +4186,7 @@
        "Laser"
       ],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=19:15"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible,Internal.Data.AlmostSoldOut&perfd=20261227&perft=19:15"
      },
      {
       "id": "0843af1a6802",
@@ -4901,36 +4361,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "b9b5dfc6c806",
-      "debut": "2026-12-27T15:40:00+01:00",
-      "fin_estimee": "2026-12-27T18:13:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:40"
-     },
-     {
-      "id": "f19537e270c9",
-      "debut": "2026-12-27T18:10:00+01:00",
-      "fin_estimee": "2026-12-27T20:43:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:10"
-     },
      {
       "id": "70d87893e01c",
       "debut": "2026-12-27T21:00:00+01:00",
@@ -5493,19 +4923,6 @@
    "seances": {
     "katorza": [
      {
-      "id": "ab286474db4b",
-      "debut": "2026-12-27T18:35:00+01:00",
-      "fin_estimee": "2026-12-27T20:21:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.302095&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:35"
-     },
-     {
       "id": "a379b184821e",
       "debut": "2026-12-28T14:00:00+01:00",
       "fin_estimee": "2026-12-28T15:46:00+01:00",
@@ -5575,32 +4992,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "652c0b8f2658",
-      "debut": "2026-12-27T16:30:00+01:00",
-      "fin_estimee": "2026-12-27T19:15:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141440/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "bb9c18f8a5d0",
-      "debut": "2026-12-27T17:40:00+01:00",
-      "fin_estimee": "2026-12-27T20:25:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141424/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "324a99f06596",
       "debut": "2026-12-27T19:45:00+01:00",
@@ -5811,63 +5202,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "e6b97ed2f21e",
-      "debut": "2026-12-27T15:40:00+01:00",
-      "fin_estimee": "2026-12-27T18:25:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "IMAX"
-      ],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S168267/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "f171736c5bb7",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T19:05:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172506/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "e4b9ec302ab4",
-      "debut": "2026-12-27T17:00:00+01:00",
-      "fin_estimee": "2026-12-27T19:45:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "4DX",
-       "Grand format"
-      ],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172509/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "d127b4b1d5f1",
-      "debut": "2026-12-27T18:05:00+01:00",
-      "fin_estimee": "2026-12-27T20:50:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172514/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "3f5eeb79ecbf",
       "debut": "2026-12-27T19:00:00+01:00",
@@ -6752,19 +6086,6 @@
     ],
     "katorza": [
      {
-      "id": "b4212870c0c0",
-      "debut": "2026-12-27T16:45:00+01:00",
-      "fin_estimee": "2026-12-27T19:30:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.324508&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20261227&perft=16:45"
-     },
-     {
       "id": "16c53cc64b55",
       "debut": "2026-12-27T20:00:00+01:00",
       "fin_estimee": "2026-12-27T22:45:00+01:00",
@@ -6870,32 +6191,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "b4448ad2ecfb",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T19:05:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:20"
-     },
-     {
-      "id": "aa660dcedf1a",
-      "debut": "2026-12-27T17:55:00+01:00",
-      "fin_estimee": "2026-12-27T20:40:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:55"
-     },
      {
       "id": "80a4965575c0",
       "debut": "2026-12-27T19:20:00+01:00",
@@ -7067,38 +6362,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "d818e01cd807",
-      "debut": "2026-12-27T16:55:00+01:00",
-      "fin_estimee": "2026-12-27T19:40:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:55"
-     },
-     {
-      "id": "41338805e1d0",
-      "debut": "2026-12-27T18:15:00+01:00",
-      "fin_estimee": "2026-12-27T21:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:15"
-     },
      {
       "id": "9b4e475276da",
       "debut": "2026-12-27T20:15:00+01:00",
@@ -7291,21 +6554,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "d8403533a551",
-      "debut": "2026-12-27T18:00:00+01:00",
-      "fin_estimee": "2026-12-27T20:45:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:00"
-     },
      {
       "id": "3d0c3c41789a",
       "debut": "2026-12-27T20:00:00+01:00",
@@ -8085,19 +7333,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "4a7eac5f2003",
-      "debut": "2026-12-27T17:30:00+01:00",
-      "fin_estimee": "2026-12-27T20:24:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141423/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "80f043608133",
       "debut": "2026-12-27T20:50:00+01:00",
       "fin_estimee": "2026-12-27T23:44:00+01:00",
@@ -8217,19 +7452,6 @@
     ],
     "pathe_atlantis": [
      {
-      "id": "ffa2d1604ec2",
-      "debut": "2026-12-27T18:15:00+01:00",
-      "fin_estimee": "2026-12-27T21:09:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172515/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "17d7c1b2083a",
       "debut": "2026-12-27T21:40:00+01:00",
       "fin_estimee": "2026-12-28T00:34:00+01:00",
@@ -8322,19 +7544,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "6d174a6cf5d3",
-      "debut": "2026-12-27T17:50:00+01:00",
-      "fin_estimee": "2026-12-27T20:44:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=17:50"
-     },
      {
       "id": "ec7256c32755",
       "debut": "2026-12-27T21:30:00+01:00",
@@ -8574,19 +7783,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "99593e610c17",
-      "debut": "2026-12-27T16:10:00+01:00",
-      "fin_estimee": "2026-12-27T18:33:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141465/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "2afc834fb52d",
       "debut": "2026-12-27T19:10:00+01:00",
       "fin_estimee": "2026-12-27T21:33:00+01:00",
@@ -8745,19 +7941,6 @@
     ],
     "pathe_atlantis": [
      {
-      "id": "eda9202abb3a",
-      "debut": "2026-12-27T16:25:00+01:00",
-      "fin_estimee": "2026-12-27T18:48:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172507/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "5d2f305bccee",
       "debut": "2026-12-27T19:15:00+01:00",
       "fin_estimee": "2026-12-27T21:38:00+01:00",
@@ -8915,19 +8098,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "a316915da14f",
-      "debut": "2026-12-27T16:20:00+01:00",
-      "fin_estimee": "2026-12-27T18:43:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000002678&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:20"
-     },
      {
       "id": "bdef096aeb59",
       "debut": "2026-12-27T19:05:00+01:00",
@@ -9274,19 +8444,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "b01f20dc28f3",
-      "debut": "2026-12-27T16:30:00+01:00",
-      "fin_estimee": "2026-12-27T18:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141439/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "c05f207e5c39",
       "debut": "2026-12-27T19:00:00+01:00",
       "fin_estimee": "2026-12-27T21:16:00+01:00",
@@ -9444,19 +8601,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "9a3f7c407f40",
-      "debut": "2026-12-27T16:30:00+01:00",
-      "fin_estimee": "2026-12-27T18:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172508/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "125b78507785",
       "debut": "2026-12-27T19:30:00+01:00",
@@ -9681,32 +8825,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "0afba1f2724d",
-      "debut": "2026-12-27T16:10:00+01:00",
-      "fin_estimee": "2026-12-27T18:26:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:10"
-     },
-     {
-      "id": "eafe948d9903",
-      "debut": "2026-12-27T18:45:00+01:00",
-      "fin_estimee": "2026-12-27T21:01:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:45"
-     },
-     {
       "id": "b3090dff4993",
       "debut": "2026-12-27T21:05:00+01:00",
       "fin_estimee": "2026-12-27T23:21:00+01:00",
@@ -9852,21 +8970,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "1c05b6f27b4b",
-      "debut": "2026-12-27T16:25:00+01:00",
-      "fin_estimee": "2026-12-27T18:41:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:25"
-     },
-     {
       "id": "29d4e0ec06ea",
       "debut": "2026-12-27T19:20:00+01:00",
       "fin_estimee": "2026-12-27T21:36:00+01:00",
@@ -9879,7 +8982,7 @@
        "Laser"
       ],
       "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=19:20"
+      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible,Internal.Data.AlmostSoldOut&perfd=20261227&perft=19:20"
      },
      {
       "id": "360369ae1a29",
@@ -10052,36 +9155,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "5770b73c7f5b",
-      "debut": "2026-12-27T15:30:00+01:00",
-      "fin_estimee": "2026-12-27T17:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=15:30"
-     },
-     {
-      "id": "a79c52b43e74",
-      "debut": "2026-12-27T18:30:00+01:00",
-      "fin_estimee": "2026-12-27T20:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:30"
-     },
      {
       "id": "6570936dd485",
       "debut": "2026-12-27T21:00:00+01:00",
@@ -10359,21 +9432,6 @@
    "a_seance_vo": true,
    "seances": {
     "cinematographe": [
-     {
-      "id": "e3072123ede0",
-      "debut": "2026-12-27T18:00:00+01:00",
-      "fin_estimee": "2026-12-27T20:13:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.33488&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20261227&perft=18:00"
-     },
      {
       "id": "0f8576fd89fd",
       "debut": "2026-12-31T14:00:00+01:00",
@@ -10657,19 +9715,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "330c4800effb",
-      "debut": "2026-12-27T17:15:00+01:00",
-      "fin_estimee": "2026-12-27T20:05:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141422/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "3e4df07451fe",
       "debut": "2026-12-27T20:40:00+01:00",
       "fin_estimee": "2026-12-27T23:30:00+01:00",
@@ -10788,19 +9833,6 @@
      }
     ],
     "katorza": [
-     {
-      "id": "4db4d96fc2ee",
-      "debut": "2026-12-27T17:00:00+01:00",
-      "fin_estimee": "2026-12-27T19:50:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000024810&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20261227&perft=17:00"
-     },
      {
       "id": "b0241c7a290d",
       "debut": "2026-12-27T19:55:00+01:00",
@@ -11450,21 +10482,6 @@
    "seances": {
     "cinematographe": [
      {
-      "id": "7792f63998e7",
-      "debut": "2026-12-27T16:30:00+01:00",
-      "fin_estimee": "2026-12-27T19:26:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.19395&tags=Format.Projection.Digital,Localization.Version.Original&perfd=20261227&perft=16:30"
-     },
-     {
       "id": "02dc90d11d22",
       "debut": "2026-12-29T20:00:00+01:00",
       "fin_estimee": "2026-12-29T22:56:00+01:00",
@@ -11882,19 +10899,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "4dd750c5a946",
-      "debut": "2026-12-27T16:15:00+01:00",
-      "fin_estimee": "2026-12-27T17:41:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141437/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "4dd4f9dd1732",
       "debut": "2026-12-28T10:35:00+01:00",
@@ -12673,19 +11677,6 @@
     ],
     "katorza": [
      {
-      "id": "0bd9cd2ba453",
-      "debut": "2026-12-27T16:10:00+01:00",
-      "fin_estimee": "2026-12-27T18:20:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000033622&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:10"
-     },
-     {
       "id": "98219c3b7f22",
       "debut": "2026-12-27T20:25:00+01:00",
       "fin_estimee": "2026-12-27T22:35:00+01:00",
@@ -12871,21 +11862,6 @@
      }
     ],
     "grand_ecran_chapelle": [
-     {
-      "id": "5615deaa2b63",
-      "debut": "2026-12-27T18:10:00+01:00",
-      "fin_estimee": "2026-12-27T20:20:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000033622&tags=Localization.Language.French,BoostPos.XpEtLabels.ArtEtEssai,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20261227&perft=18:10"
-     },
      {
       "id": "2ea0fdf63415",
       "debut": "2026-12-28T13:50:00+01:00",
@@ -13264,21 +12240,6 @@
    "a_seance_vo": true,
    "seances": {
     "cinematographe": [
-     {
-      "id": "cc5897d7f789",
-      "debut": "2026-12-27T16:00:00+01:00",
-      "fin_estimee": "2026-12-27T17:40:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.7234&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20261227&perft=16:00"
-     },
      {
       "id": "ebb2ce4df0f2",
       "debut": "2026-12-29T20:45:00+01:00",
@@ -13674,19 +12635,6 @@
    "a_seance_vo": true,
    "seances": {
     "katorza": [
-     {
-      "id": "859c22b2ec8b",
-      "debut": "2026-12-27T18:05:00+01:00",
-      "fin_estimee": "2026-12-27T20:08:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000047461&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20261227&perft=18:05"
-     },
      {
       "id": "7be4f44060f7",
       "debut": "2026-12-29T14:00:00+01:00",
@@ -14200,19 +13148,6 @@
    "seances": {
     "katorza": [
      {
-      "id": "e9cbcbc45a76",
-      "debut": "2026-12-27T16:05:00+01:00",
-      "fin_estimee": "2026-12-27T18:57:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.294374&tags=Localization.Version.Original,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20261227&perft=16:05"
-     },
-     {
       "id": "561f7e701c7f",
       "debut": "2026-12-27T20:10:00+01:00",
       "fin_estimee": "2026-12-27T23:02:00+01:00",
@@ -14385,19 +13320,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "a124e180b92c",
-      "debut": "2026-12-27T18:45:00+01:00",
-      "fin_estimee": "2026-12-27T21:12:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141448/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "59a168b037e1",
       "debut": "2026-12-27T21:35:00+01:00",
@@ -14635,9 +13557,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14650,9 +13570,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14665,9 +13583,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14680,9 +13596,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14695,9 +13609,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14710,9 +13622,7 @@
       "version": "VO",
       "version_detail": "VOSTFR",
       "tranche": "soiree",
-      "tags": [
-       "preview"
-      ],
+      "tags": [],
       "evenement": null,
       "formats": [],
       "cinepass": true,
@@ -14890,153 +13800,6 @@
  ],
  "seances_speciales": [
   {
-   "cle": "tmdb47620-cinematographe",
-   "tmdb_id": 47620,
-   "titre": "Poison",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47620/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "cc5897d7f789",
-    "debut": "2026-12-27T16:00:00+01:00",
-    "fin_estimee": "2026-12-27T17:40:00+01:00",
-    "debut_texte": "dim. 27/12 16:00",
-    "fin_texte": "17:40",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mar. 29/12 20:45 (VO)",
-    "mer. 30/12 19:00 (VO)",
-    "jeu. 31/12 16:30 (VO)",
-    "ven. 01/01 20:45 (VO)",
-    "dim. 03/01 16:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:40\nSéance : dim. 27/12 16:00 (VO)\nAutres séances : mar. 29/12 20:45 (VO), mer. 30/12 19:00 (VO), jeu. 31/12 16:30 (VO), ven. 01/01 20:45 (VO), dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
-  },
-  {
-   "cle": "tmdb22968-cinematographe",
-   "tmdb_id": 22968,
-   "titre": "Allons donc, papa !",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/22968/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f0bd78832a85",
-    "debut": "2026-12-27T16:15:00+01:00",
-    "fin_estimee": "2026-12-27T17:52:00+01:00",
-    "debut_texte": "dim. 27/12 16:15",
-    "fin_texte": "17:52",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mar. 29/12 18:15 (VO)",
-    "jeu. 31/12 20:30 (VO)",
-    "dim. 03/01 10:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:52\nSéance : dim. 27/12 16:15 (VO)\nAutres séances : mar. 29/12 18:15 (VO), jeu. 31/12 20:30 (VO), dim. 03/01 10:45 (VO)\nClé : tmdb22968-cinematographe"
-  },
-  {
-   "cle": "tmdb429-cinematographe",
-   "tmdb_id": 429,
-   "titre": "Le Bon, la brute et le truand",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/429/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "7792f63998e7",
-    "debut": "2026-12-27T16:30:00+01:00",
-    "fin_estimee": "2026-12-27T19:26:00+01:00",
-    "debut_texte": "dim. 27/12 16:30",
-    "fin_texte": "19:26",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mar. 29/12 20:00 (VO)",
-    "jeu. 31/12 20:00 (VO)",
-    "sam. 02/01 13:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:26\nSéance : dim. 27/12 16:30 (VO)\nAutres séances : mar. 29/12 20:00 (VO), jeu. 31/12 20:00 (VO), sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
-  },
-  {
-   "cle": "tmdb21135-cinematographe",
-   "tmdb_id": 21135,
-   "titre": "L'Eclipse",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/21135/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "e3072123ede0",
-    "debut": "2026-12-27T18:00:00+01:00",
-    "fin_estimee": "2026-12-27T20:13:00+01:00",
-    "debut_texte": "dim. 27/12 18:00",
-    "fin_texte": "20:13",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "jeu. 31/12 14:00 (VO)",
-    "ven. 01/01 20:00 (VO)",
-    "dim. 03/01 17:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:13\nSéance : dim. 27/12 18:00 (VO)\nAutres séances : jeu. 31/12 14:00 (VO), ven. 01/01 20:00 (VO), dim. 03/01 17:45 (VO)\nClé : tmdb21135-cinematographe"
-  },
-  {
-   "cle": "tmdb34474-cinematographe",
-   "tmdb_id": 34474,
-   "titre": "Blonde Vénus",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/34474/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f5256961e110",
-    "debut": "2026-12-27T18:15:00+01:00",
-    "fin_estimee": "2026-12-27T20:03:00+01:00",
-    "debut_texte": "dim. 27/12 18:15",
-    "fin_texte": "20:03",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "lun. 28/12 13:30 (VO)",
-    "ven. 01/01 18:45 (VO)",
-    "dim. 03/01 20:15 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:03\nSéance : dim. 27/12 18:15 (VO)\nAutres séances : lun. 28/12 13:30 (VO), ven. 01/01 18:45 (VO), dim. 03/01 20:15 (VO)\nClé : tmdb34474-cinematographe"
-  },
-  {
    "cle": "tmdb12493-cinematographe",
    "tmdb_id": 12493,
    "titre": "Entre le ciel et l'enfer",
@@ -15148,6 +13911,34 @@
     "mar. 29/12 16:10 (VO française)"
    ],
    "notes": "Katorza — Fin estimée : 12:26\nSéance : lun. 28/12 11:10 (VO française)\nAutres séances : mar. 29/12 16:10 (VO française)\nClé : tmdb1259477-katorza"
+  },
+  {
+   "cle": "tmdb34474-cinematographe",
+   "tmdb_id": 34474,
+   "titre": "Blonde Vénus",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/34474/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "7891de4ba45a",
+    "debut": "2026-12-28T13:30:00+01:00",
+    "fin_estimee": "2026-12-28T15:18:00+01:00",
+    "debut_texte": "lun. 28/12 13:30",
+    "fin_texte": "15:18",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "ven. 01/01 18:45 (VO)",
+    "dim. 03/01 20:15 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:18\nSéance : lun. 28/12 13:30 (VO)\nAutres séances : ven. 01/01 18:45 (VO), dim. 03/01 20:15 (VO)\nClé : tmdb34474-cinematographe"
   },
   {
    "cle": "tmdb880-cinematographe",
@@ -15547,6 +14338,34 @@
    "notes": "Le Cinématographe — Fin estimée : 17:33\nSéance : mar. 29/12 15:45 (VO française)\nAutres séances : jeu. 31/12 13:15 (VO française), dim. 03/01 20:45 (VO française)\nClé : tmdb46326-cinematographe"
   },
   {
+   "cle": "tmdb22968-cinematographe",
+   "tmdb_id": 22968,
+   "titre": "Allons donc, papa !",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/22968/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "6bdfc284285e",
+    "debut": "2026-12-29T18:15:00+01:00",
+    "fin_estimee": "2026-12-29T19:52:00+01:00",
+    "debut_texte": "mar. 29/12 18:15",
+    "fin_texte": "19:52",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "jeu. 31/12 20:30 (VO)",
+    "dim. 03/01 10:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 19:52\nSéance : mar. 29/12 18:15 (VO)\nAutres séances : jeu. 31/12 20:30 (VO), dim. 03/01 10:45 (VO)\nClé : tmdb22968-cinematographe"
+  },
+  {
    "cle": "tmdb31527-cinematographe",
    "tmdb_id": 31527,
    "titre": "L'Impératrice rouge",
@@ -15573,6 +14392,34 @@
     "jeu. 31/12 20:15 (VO)"
    ],
    "notes": "Le Cinématographe — Fin estimée : 20:29\nSéance : mar. 29/12 18:30 (VO)\nAutres séances : mer. 30/12 13:30 (VO), jeu. 31/12 20:15 (VO)\nClé : tmdb31527-cinematographe"
+  },
+  {
+   "cle": "tmdb429-cinematographe",
+   "tmdb_id": 429,
+   "titre": "Le Bon, la brute et le truand",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/429/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "02dc90d11d22",
+    "debut": "2026-12-29T20:00:00+01:00",
+    "fin_estimee": "2026-12-29T22:56:00+01:00",
+    "debut_texte": "mar. 29/12 20:00",
+    "fin_texte": "22:56",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "jeu. 31/12 20:00 (VO)",
+    "sam. 02/01 13:00 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:56\nSéance : mar. 29/12 20:00 (VO)\nAutres séances : jeu. 31/12 20:00 (VO), sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
   },
   {
    "cle": "tmdb949-cinematographe",
@@ -15623,6 +14470,36 @@
    },
    "autres_seances": [],
    "notes": "Ciné Pôle Sud — Fin estimée : 22:10\nSéance : mar. 29/12 20:25 (VO française)\nClé : tmdb1552265-cine_pole_sud"
+  },
+  {
+   "cle": "tmdb47620-cinematographe",
+   "tmdb_id": 47620,
+   "titre": "Poison",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47620/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "ebb2ce4df0f2",
+    "debut": "2026-12-29T20:45:00+01:00",
+    "fin_estimee": "2026-12-29T22:25:00+01:00",
+    "debut_texte": "mar. 29/12 20:45",
+    "fin_texte": "22:25",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "mer. 30/12 19:00 (VO)",
+    "jeu. 31/12 16:30 (VO)",
+    "ven. 01/01 20:45 (VO)",
+    "dim. 03/01 16:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : mar. 29/12 20:45 (VO)\nAutres séances : mer. 30/12 19:00 (VO), jeu. 31/12 16:30 (VO), ven. 01/01 20:45 (VO), dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
   },
   {
    "cle": "tmdb4978-cinematographe",
@@ -15706,37 +14583,6 @@
    "notes": "Le Cinématographe — Fin estimée : 19:01\nSéance : mer. 30/12 16:30 (VO)\nAutres séances : dim. 03/01 14:00 (VO)\nClé : tmdb1585-cinematographe"
   },
   {
-   "cle": "tmdb1765072-pathe_nantes",
-   "tmdb_id": 1765072,
-   "titre": "You Can See Everything",
-   "cinema": "pathe_nantes",
-   "cinema_nom": "Pathé Nantes",
-   "letterboxd": "https://letterboxd.com/tmdb/1765072/",
-   "tags": [
-    "#preview"
-   ],
-   "tags_noms": [
-    "preview"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "a2a9fba7cbaa",
-    "debut": "2026-12-30T20:45:00+01:00",
-    "fin_estimee": "2026-12-30T23:55:00+01:00",
-    "debut_texte": "mer. 30/12 20:45",
-    "fin_texte": "23:55",
-    "version": "VOSTFR"
-   },
-   "autres_seances": [
-    "jeu. 31/12 20:40 (VOSTFR)",
-    "ven. 01/01 20:45 (VOSTFR)",
-    "sam. 02/01 20:45 (VOSTFR)",
-    "lun. 04/01 20:00 (VOSTFR)",
-    "mar. 05/01 20:00 (VOSTFR)"
-   ],
-   "notes": "Pathé Nantes — Fin estimée : 23:55\nSéance : mer. 30/12 20:45 (VOSTFR)\nAutres séances : jeu. 31/12 20:40 (VOSTFR), ven. 01/01 20:45 (VOSTFR), sam. 02/01 20:45 (VOSTFR), lun. 04/01 20:00 (VOSTFR), mar. 05/01 20:00 (VOSTFR)\nClé : tmdb1765072-pathe_nantes"
-  },
-  {
    "cle": "tmdb961-cinematographe",
    "tmdb_id": 961,
    "titre": "Le Mécano de la Générale",
@@ -15760,6 +14606,34 @@
    },
    "autres_seances": [],
    "notes": "Le Cinématographe — Fin estimée : 22:07\nSéance : mer. 30/12 20:45 (Muet)\nClé : tmdb961-cinematographe"
+  },
+  {
+   "cle": "tmdb21135-cinematographe",
+   "tmdb_id": 21135,
+   "titre": "L'Eclipse",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/21135/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "0f8576fd89fd",
+    "debut": "2026-12-31T14:00:00+01:00",
+    "fin_estimee": "2026-12-31T16:13:00+01:00",
+    "debut_texte": "jeu. 31/12 14:00",
+    "fin_texte": "16:13",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "ven. 01/01 20:00 (VO)",
+    "dim. 03/01 17:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 16:13\nSéance : jeu. 31/12 14:00 (VO)\nAutres séances : ven. 01/01 20:00 (VO), dim. 03/01 17:45 (VO)\nClé : tmdb21135-cinematographe"
   },
   {
    "cle": "tmdb289-cinematographe",
