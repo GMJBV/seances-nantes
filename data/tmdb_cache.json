@@ -424,6 +424,13 @@
    "titre": "Le Chat chapeauté",
    "tmdb_id": 1117898
   },
+  "222370": {
+   "le": "2026-12-27T15:27:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Loulou, l'incroyable secret",
+   "tmdb_id": 265838
+  },
   "2252": {
    "le": "2026-12-19T00:59:04+01:00",
    "methode": "original+annee+duree",
@@ -557,6 +564,13 @@
    "titre": "En attendant la neige",
    "tmdb_id": 755881
   },
+  "291857": {
+   "le": "2026-12-27T15:27:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Josée, le tigre et les poissons",
+   "tmdb_id": 652837
+  },
   "294374": {
    "le": "2026-12-21T17:48:59+01:00",
    "methode": "original+annee",
@@ -641,6 +655,13 @@
    "titre": "Violent Night 2",
    "tmdb_id": 1078446
   },
+  "313256": {
+   "le": "2026-12-27T15:27:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Toy Story 5",
+   "tmdb_id": 1084244
+  },
   "313265": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -661,6 +682,13 @@
    "score": 1.0,
    "titre": "Arco",
    "tmdb_id": 804370
+  },
+  "319566": {
+   "le": "2026-12-27T15:27:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Dr. Caligari",
+   "tmdb_id": 35642
   },
   "319971": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -972,6 +1000,15 @@
    "synopsis": "Coupé du pôle Nord et coincé dans le centre commercial délabré de Silver Bell dans le New Jersey, un père Noël toujours aussi blasé et bagarreur (David Harbour) doit défendre les commerçants terrorisés par un chef de gang (Jared Harris) et ses hommes. Privé de sa magie après avoir perdu l'esprit de Noël, il devra retrouver foi en la bonté humaine et appeler en renfort ultime la redoutable Mère Noël (Kristen Bell).",
    "titre": "Violent Night 2",
    "titre_original": "Violent Night 2"
+  },
+  "1084244": {
+   "affiche": "https://image.tmdb.org/t/p/w342/zuqFWxKEwSCBuEihtRWbC9tri7R.jpg",
+   "date_sortie_fr": "2026-06-17",
+   "duree_min": 102,
+   "id": 1084244,
+   "synopsis": "Buzz, Woody, Jessie et le reste de la bande verront leur travail remis en question lorsqu'ils découvriront que ce qui obsède les enfants d'aujourd'hui s’appelle... l'électronique !",
+   "titre": "Toy Story 5",
+   "titre_original": "Toy Story 5"
   },
   "1084728": {
    "affiche": "https://image.tmdb.org/t/p/w342/azWI4Py1Lgo99nKgrRRQK3g4rFZ.jpg",
@@ -1558,6 +1595,15 @@
    "titre": "Un animal, des animaux",
    "titre_original": "Un animal, des animaux"
   },
+  "265838": {
+   "affiche": "https://image.tmdb.org/t/p/w342/oc2XSO4fT74sWfj0D6wgpQshHtm.jpg",
+   "date_sortie_fr": "2013-12-18",
+   "duree_min": 80,
+   "id": 265838,
+   "synopsis": "Loulou est un loup. Tom est un lapin. Etonnamment, Loulou et Tom sont inséparables depuis leur tendre enfance. Aujourd’hui adolescents, ils se la coulent douce au Pays des Lapins.  Mais Loulou qui se croyait orphelin apprend d’une bohémienne que sa mère est vivante. Les deux amis partent alors à sa recherche dans la principauté de Wolfenberg, le Pays des Loups. Ils arrivent en plein Festival de Carne, rendez-vous annuel des plus grands carnassiers du monde. L’amitié de Loulou et Tom survivra-t-elle dans ce pays où les herbivores finissent esclaves ou au menu du jour ? Quel incroyable secret entoure la naissance de Loulou ?",
+   "titre": "Loulou, l'incroyable secret",
+   "titre_original": "Loulou, l'incroyable secret"
+  },
   "272060": {
    "affiche": "https://image.tmdb.org/t/p/w342/m7x7DFItoDCkufOucq0g5aTnXiW.jpg",
    "date_sortie_fr": "1964-08-19",
@@ -1638,6 +1684,15 @@
    "synopsis": "Helen, une ancienne danseuse de cabaret venue d'Allemagne est mariée à un chimiste américain, Edward Faraday, malheureusement gravement irradié par du radium. Pour gagner de l'argent et ainsi faire soigner son mari en Europe, Helen retourne sur scène, dans le rôle de « Vénus blonde », et obtient chaque nuit un vif succès. Elle se sent aussi très attirée par un fringant homme politique : Nick Townsend captivé par la Vénus blonde, qui va lui offrir un soutien financier…",
    "titre": "Blonde Vénus",
    "titre_original": "Blonde Venus"
+  },
+  "35642": {
+   "affiche": "https://image.tmdb.org/t/p/w342/jdN7QH6HfsWEQnnDzxip24GEJiw.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 78,
+   "id": 35642,
+   "synopsis": "Mme Van Houten a montré des signes de perte de contact avec la réalité et son mari discute d'un traitement possible avec le Dr Caligari, qui affirme que Mme Van Houten souffre d'une maladie de la libido. Le personnel souhaite que la Dr Caligari soit renvoyé de son établissement en raison de ses expériences controversées d’injections d’électrochocs et d’hypothalamus. Alors que le Dr Caligari continue à expérimenter avec ses patients, sa fille et son gendre tentent de l'arrêter...",
+   "titre": "Dr. Caligari",
+   "titre_original": "Dr. Caligari"
   },
   "40641": {
    "affiche": "https://image.tmdb.org/t/p/w342/cdHH3cn00f9pAxR9pFS4B0zsFLA.jpg",
@@ -1800,6 +1855,15 @@
    "synopsis": "Irène est en tournée avec Sale affaire, un one woman show, dans le nord de la France. Elle rencontre Dries, un porteur de géants... C'est le début d'une histoire d'amour ! Histoire d'amour, qui a d'étranges résonances avec le spectacle qu'Irène joue sur scène...",
    "titre": "Quand la mer monte",
    "titre_original": "Quand la mer monte"
+  },
+  "652837": {
+   "affiche": "https://image.tmdb.org/t/p/w342/jWEhVhxfERuWVuanGjSdJnJB9Zr.jpg",
+   "date_sortie_fr": "2021-06-16",
+   "duree_min": 98,
+   "id": 652837,
+   "synopsis": "Kumiko, paraplégique depuis l’enfance, vit avec sa grand-mère, qui la sur-protège du monde extérieur. Elle sort peu et s’est créé son propre univers, aidée par la lecture, sa fascination pour la mer et son imagination débordante. Elle demande qu’on l’appelle Josée, du nom d'une jeune héroïne d’un roman de Sagan. Tsuneo, brillant étudiant en biologie marine, aimerait poursuivre ses études au Mexique où il pourrait vivre son rêve, plonger dans les eaux tropicales. Pour cela il lui faut de l’argent et il cherche donc des petits boulots. Un soir, il tombe littéralement sur Josée et la sauve d’une horrible chute. Suite à cette rencontre accidentelle, la grand-mère de Josée engage Tsuneo comme aide-soignant. Josée se révèle autoritaire et têtue, mais Tsunéo est d’une grande patience. Ils apprennent à se connaître et même à s’apprécier. Un jour, il emmène Josée à la mer…",
+   "titre": "Josée, le tigre et les poissons",
+   "titre_original": "ジョゼと虎と魚たち"
   },
   "656527": {
    "affiche": "https://image.tmdb.org/t/p/w342/wvgBnFTpKwcf4V2hWX0Vua0jKth.jpg",
