@@ -7,6 +7,13 @@
    "titre": "Jacques Demy, le rose et le noir",
    "tmdb_id": 1280486
   },
+  "1000001704": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "MacPat le chat chanteur",
+   "tmdb_id": 1205520
+  },
   "1000001705": {
    "candidats": [
     299579,
@@ -126,12 +133,26 @@
    "titre": "Jupiter",
    "tmdb_id": 1502759
   },
+  "1000024109": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Le Faux Soir",
+   "tmdb_id": 1090025
+  },
   "1000024810": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
    "score": 1.0,
    "titre": "La Bola Negra",
    "tmdb_id": 1422041
+  },
+  "1000026193": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Cœurs affamés",
+   "tmdb_id": 1499546
   },
   "1000026311": {
    "le": "2026-12-22T15:56:12+01:00",
@@ -189,6 +210,20 @@
    "titre": "Scrooge",
    "tmdb_id": 1567605
   },
+  "1000036227": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "L’Homme qui s’envola",
+   "tmdb_id": 1588900
+  },
+  "1000036365": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un Monde entre nous",
+   "tmdb_id": 1496928
+  },
   "1000038378": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -224,12 +259,26 @@
    "titre": "Le Noël d'Ernest et Célestine",
    "tmdb_id": 1777575
   },
+  "1000043822": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Congo Boy",
+   "tmdb_id": 1666683
+  },
   "1000044062": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
    "score": 1.0,
    "titre": "Merci d'être venu",
    "tmdb_id": 1670563
+  },
+  "1000044336": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Mon fils président",
+   "tmdb_id": 1731132
   },
   "1000045286": {
    "le": "2026-12-21T17:48:59+01:00",
@@ -253,6 +302,20 @@
    "score": 1.0,
    "titre": "Route Algéricaine",
    "tmdb_id": 1607826
+  },
+  "1000047512": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Petite Casbah",
+   "tmdb_id": 1729224
+  },
+  "1000048761": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Filles d'Abraham",
+   "tmdb_id": 1737842
   },
   "1000051707": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -627,6 +690,13 @@
    "titre": "Du fioul dans les artères",
    "tmdb_id": 1084814
   },
+  "308": {
+   "le": "2026-12-28T18:40:15+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Taxi Driver",
+   "tmdb_id": 103
+  },
   "309453": {
    "candidats": [],
    "le": "2026-12-24T15:47:43+01:00",
@@ -965,6 +1035,15 @@
    "titre": "Avengers : Doomsday",
    "titre_original": "Avengers: Doomsday"
   },
+  "103": {
+   "affiche": "https://image.tmdb.org/t/p/w342/iyHQrfNsjZlfHJ8hyhNi0yAFnZa.jpg",
+   "date_sortie_fr": "1976-06-02",
+   "duree_min": 115,
+   "id": 103,
+   "synopsis": "Vétéran de la Guerre du Vietnam, Travis Bickle est chauffeur de taxi dans la ville de New York. Ses rencontres nocturnes et la violence quotidienne dont il est témoin lui font peu à peu perdre la tête. Il se charge bientôt de délivrer une prostituée mineure de ses souteneurs.",
+   "titre": "Taxi Driver",
+   "titre_original": "Taxi Driver"
+  },
   "1061821": {
    "affiche": "https://image.tmdb.org/t/p/w342/7jRPTuYdxXXRLddO4FQG22axu9e.jpg",
    "date_sortie_fr": "2026-12-16",
@@ -1027,6 +1106,15 @@
    "synopsis": "Étienne est un chauffeur routier dévoué et passionné. Chevillé à la route chaque semaine, au détriment de sa vie affective, Étienne se contente de brèves entrevues sur des parkings avec des anonymes. Mais lorsqu'il rencontre Bartosz, un routier polonais, son cœur chavire. Malgré des itinéraires incompatibles, Étienne est prêt à tout pour donner à cette histoire le temps d'exister.",
    "titre": "Du fioul dans les artères",
    "titre_original": "Du fioul dans les artères"
+  },
+  "1090025": {
+   "affiche": "https://image.tmdb.org/t/p/w342/hlaN8Fjj17phBFnMEl4xGEkDk4U.jpg",
+   "date_sortie_fr": "2027-01-13",
+   "duree_min": 132,
+   "id": 1090025,
+   "synopsis": "1943. Les Nazis occupent la Belgique et font du quotidien national Le Soir leur outil de propagande. Alors qu’il est interdit de commémorer le 11 novembre, un groupe de résistants a une idée folle : et si, pour remonter le moral des Belges, ils parvenaient à imprimer une fausse édition du Soir ? Le même papier, le même titre, le même format, mais truffé d'articles ridiculisant l'occupant. Ceci est la folle aventure et l'histoire vraie du faux numéro d'un vrai journal…",
+   "titre": "Le Faux Soir",
+   "titre_original": "Le Faux Soir"
   },
   "11171": {
    "affiche": "https://image.tmdb.org/t/p/w342/qqiXCXZd893oiP9Tk5Y5FcwCnw3.jpg",
@@ -1099,6 +1187,15 @@
    "synopsis": "Dans une famille de croque-morts, deux sœurs et un frère se retrouvent pour les funérailles de leur mère. Le personnel étant en grève, ils doivent accomplir le protocole funéraire par eux-mêmes.  Comment s’accorder pour brûler maman ?",
    "titre": "Il faut brûler maman",
    "titre_original": "Il faut brûler maman"
+  },
+  "1205520": {
+   "affiche": "https://image.tmdb.org/t/p/w342/a1esw1Pfz3EizkBErGPJmvNb5dI.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 25,
+   "id": 1205520,
+   "synopsis": "En plein cœur de Londres, MacPat et Fred, son ami musicien forment un duo harmonieux pour le plus grand plaisir des passants jusqu’au jour où ils sont séparés. Une belle histoire d’amitié, de chansons et de chatons, par les créateurs de Gruffalo.",
+   "titre": "MacPat le chat chanteur",
+   "titre_original": "Tabby McTat"
   },
   "1216443": {
    "affiche": "https://image.tmdb.org/t/p/w342/12FXzILAlbkj8AIU4n1rOby97VN.jpg",
@@ -1343,6 +1440,24 @@
    "titre": "Un amour d'épouvantail",
    "titre_original": "The Scarecrows' Wedding"
   },
+  "1496928": {
+   "affiche": "https://image.tmdb.org/t/p/w342/eFEGzt5ICT4d0DUinTMKX3r7wOE.jpg",
+   "date_sortie_fr": "2026-12-30",
+   "duree_min": 117,
+   "id": 1496928,
+   "synopsis": "Tsubasa et Gyotaro, deux jeunes garçons de huit ans, deviennent inséparables. Isolés dans leur petit monde, ils partagent des moments inoubliables. Mais en grandissant, leur relation bascule, jusqu’à un incident qui les sépare brutalement. Sur plus de vingt-cinq ans, le récit délicat et poignant d’une amitié dont l’écho traverse les années.",
+   "titre": "Un Monde entre nous",
+   "titre_original": "我々は宇宙人"
+  },
+  "1499546": {
+   "affiche": "https://image.tmdb.org/t/p/w342/tcUCp52WlG8afDIMf8lPp5DvZWh.jpg",
+   "date_sortie_fr": "2026-12-30",
+   "duree_min": 103,
+   "id": 1499546,
+   "synopsis": "À Oslo, Thea et Matteo attendent la naissance de leur bébé. Pendant ce temps, à Mumbai, Carlo demande Greta en mariage en public. Sept ans plus tard, à Rome, Matteo joue au tennis lorsque Greta arrive pour un match, vêtue en mariée. Pour lui, c'est le coup de foudre, mais elle vient de se marier. La vie continue et Matteo ne peut pas oublier Greta. Sept ans plus tard, ils se rencontrent à nouveau par hasard. Ils sont tous deux mariés et ont des enfants d'unions précédentes. L'amour les réunit toujours au pire moment. Librement inspiré du recueil de nouvelles \"Legami\" d'Eshkol Nevo.",
+   "titre": "Les Cœurs affamés",
+   "titre_original": "Succederà questa notte"
+  },
   "1502759": {
    "affiche": "https://image.tmdb.org/t/p/w342/cl7wDxqCkEy0IEuvVq47SrH6dn3.jpg",
    "date_sortie_fr": "2026-11-18",
@@ -1433,6 +1548,15 @@
    "titre": "La vie est belle",
    "titre_original": "It's a Wonderful Life"
   },
+  "1588900": {
+   "affiche": "https://image.tmdb.org/t/p/w342/cLebcaDS18ZKNxoX4Go4CzJpMul.jpg",
+   "date_sortie_fr": "2026-12-30",
+   "duree_min": 97,
+   "id": 1588900,
+   "synopsis": "Quand Paul Chardonnet, riche et charismatique entrepreneur meurt dans le crash de son jet privé. Sa veuve Sarah se retrouve brutalement seule à la tête de l’empire familial. Mais pour cette mère de trois enfants, la situation s'aggrave encore avec l'arrivée de François Schneider, un détective mandaté par une compagnie d’assurance, et spécialisé dans les disparitions : si la mort de Paul Chardonnet ne s’avérait pas accidentelle, sa société se verrait refusée la colossale prime d’assurance promise. À mesure que l'enquête avance, Sarah découvre alors que l’accident tragique de son mari ne manque pas de zones d’ombres…",
+   "titre": "L’Homme qui s’envola",
+   "titre_original": "L’Homme qui s’envola"
+  },
   "1607826": {
    "affiche": "https://image.tmdb.org/t/p/w342/wPMofaJvicrgXNS1vlxrBsyKaaG.jpg",
    "date_sortie_fr": "2026-12-16",
@@ -1460,6 +1584,15 @@
    "titre": "Camembert",
    "titre_original": "Camembert"
   },
+  "1666683": {
+   "affiche": "https://image.tmdb.org/t/p/w342/sx7nDO5b4bj46u2BXbe34b5cph4.jpg",
+   "date_sortie_fr": "2026-11-25",
+   "duree_min": 90,
+   "id": 1666683,
+   "synopsis": "Bangui. Robert a 17 ans et rêve de faire carrière dans la musique. Mais il n'est pas un Centrafricain comme les autres. Il est un réfugié congolais. Lorsque ses parents sont arrêtés, il doit s'occuper seul de ses quatre jeunes frère et sœurs. Il jongle alors entre petits boulots et révisions du bac, tout en évitant les milices qui font régner la terreur dans la ville. Un jour, il apprend qu'un concours musical est organisé. Gagner devient son seul espoir.",
+   "titre": "Congo Boy",
+   "titre_original": "Congo Boy"
+  },
   "1670563": {
    "affiche": "https://image.tmdb.org/t/p/w342/IfFdFMprWquDfJok7WqTJ7Y1an.jpg",
    "date_sortie_fr": "2026-11-25",
@@ -1477,6 +1610,33 @@
    "synopsis": "Doc' Riedenschneider vient d'échaffauder un nouveau plan pour le cambriolage d'une bijouterie dont le butin s'élèverait à un million de dollars. Pour monter son coup, il engage Louis, briseur de coffres, le chauffeur Gus, Dix Handley comme homme de main et Emmerich afin de financer l'opération. Celle-ci se déroule d'abord comme prévue, mais plusieurs petits détails et le comportement de chacun vont venir gripper la machine...",
    "titre": "Quand la ville dort",
    "titre_original": "The Asphalt Jungle"
+  },
+  "1729224": {
+   "affiche": "https://image.tmdb.org/t/p/w342/gqhgoR2Bi0QYDzYBWRuCLBbvmna.jpg",
+   "date_sortie_fr": "2026-10-14",
+   "duree_min": 84,
+   "id": 1729224,
+   "synopsis": "Algérie, juin 1955. Khadidja quitte la Kabylie pour rejoindre son grand frère Malek à Alger. Suite à une altercation au marché, il se fait arrêter par la police et Khadidja se retrouve seule. Heureusement, Lyes, Ahmed et Philippe vont tout mettre en œuvre pour l’aider à retrouver Malek. Depuis les toits de la Casbah, les quatre enfants mènent l’enquête.",
+   "titre": "Petite Casbah",
+   "titre_original": "Petite Casbah"
+  },
+  "1731132": {
+   "affiche": "https://image.tmdb.org/t/p/w342/8SxG3fBizHic6HHBtasnxMKddlQ.jpg",
+   "date_sortie_fr": "2026-12-02",
+   "duree_min": 79,
+   "id": 1731132,
+   "synopsis": "Après avoir traversé l’Europe avec « À BICYCLETTE ! », Mathias embarque à nouveau son ami Philippe pour une aventure singulière à travers la France : accompagner Manolo, le fils cadet qui a pour projet de recueillir les 500 parrainages pour se lancer dans la campagne présidentielle et devenir président ! Une véritable odyssée sous forme de parcours initiatique tendre et humoristique qui révélera à chacun les sentiments profonds qui les unissent.",
+   "titre": "Mon fils président",
+   "titre_original": "Mon fils président"
+  },
+  "1737842": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7fevazXXRQcCMmURid0cqDVKpj6.jpg",
+   "date_sortie_fr": "2026-12-30",
+   "duree_min": 93,
+   "id": 1737842,
+   "synopsis": "Après plusieurs années de rupture, Myriam, jeune femme de culture musulmane qui grandit à Marseille, renoue durant les vacances d’été avec Eva, issue d’une famille juive. Ensemble, elles vivent leur jeunesse hors des cadres imposés. Mais cet été d’insouciance se fissure lorsqu’un drame bouleverse l’équilibre de leur cercle social et familial, et bientôt, leurs propres destins.",
+   "titre": "Les Filles d'Abraham",
+   "titre_original": "Les Filles d'Abraham"
   },
   "1765072": {
    "affiche": "https://image.tmdb.org/t/p/w342/hzRa2W9PIZkAwuijlsSMbte0bfq.jpg",
