@@ -1,120 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-28T18:40:15+01:00",
+ "mis_a_jour": "2026-12-28T23:15:39+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb875-cinematographe",
-   "tmdb_id": 875,
-   "titre": "Shanghai Express",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/875/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "662f65c378d4",
-    "debut": "2026-12-28T18:45:00+01:00",
-    "fin_estimee": "2026-12-28T20:18:00+01:00",
-    "debut_texte": "lun. 28/12 18:45",
-    "fin_texte": "20:18",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mer. 30/12 16:15 (VO)",
-    "ven. 01/01 20:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:18\nSéance : lun. 28/12 18:45 (VO)\nAutres séances : mer. 30/12 16:15 (VO), ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
-  },
-  {
-   "cle": "tmdb4935-cinematographe",
-   "tmdb_id": 4935,
-   "titre": "Le Château ambulant",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/4935/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "99be4677baa9",
-    "debut": "2026-12-28T20:15:00+01:00",
-    "fin_estimee": "2026-12-28T22:29:00+01:00",
-    "debut_texte": "lun. 28/12 20:15",
-    "fin_texte": "22:29",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mar. 29/12 13:45 (VF)",
-    "sam. 02/01 16:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:29\nSéance : lun. 28/12 20:15 (VO)\nAutres séances : mar. 29/12 13:45 (VF), sam. 02/01 16:30 (VO)\nClé : tmdb4935-cinematographe"
-  },
-  {
-   "cle": "tmdb284-cinematographe",
-   "tmdb_id": 284,
-   "titre": "La Garçonnière",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/284/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "78bf6cc2c5ad",
-    "debut": "2026-12-28T20:30:00+01:00",
-    "fin_estimee": "2026-12-28T22:50:00+01:00",
-    "debut_texte": "lun. 28/12 20:30",
-    "fin_texte": "22:50",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 01/01 13:45 (VO)",
-    "dim. 03/01 18:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:50\nSéance : lun. 28/12 20:30 (VO)\nAutres séances : ven. 01/01 13:45 (VO), dim. 03/01 18:00 (VO)\nClé : tmdb284-cinematographe"
-  },
-  {
-   "cle": "tmdb42943-cinematographe",
-   "tmdb_id": 42943,
-   "titre": "La Femme et le pantin",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/42943/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "ddf9542d146e",
-    "debut": "2026-12-28T20:45:00+01:00",
-    "fin_estimee": "2026-12-28T22:20:00+01:00",
-    "debut_texte": "lun. 28/12 20:45",
-    "fin_texte": "22:20",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "mar. 29/12 16:15 (VO)",
-    "jeu. 31/12 13:45 (VO)",
-    "dim. 03/01 13:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:20\nSéance : lun. 28/12 20:45 (VO)\nAutres séances : mar. 29/12 16:15 (VO), jeu. 31/12 13:45 (VO), dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
-  },
   {
    "cle": "tmdb570701-cinematographe",
    "tmdb_id": 570701,
@@ -201,6 +88,33 @@
    "notes": "Le Cinématographe — Fin estimée : 15:35\nSéance : mar. 29/12 13:30 (VO)\nAutres séances : mer. 30/12 20:15 (VO), ven. 01/01 18:15 (VO), sam. 02/01 14:30 (VO), dim. 03/01 15:15 (VO)\nClé : tmdb47117-cinematographe"
   },
   {
+   "cle": "tmdb4935-cinematographe",
+   "tmdb_id": 4935,
+   "titre": "Le Château ambulant",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/4935/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "b09004b30c60",
+    "debut": "2026-12-29T13:45:00+01:00",
+    "fin_estimee": "2026-12-29T15:59:00+01:00",
+    "debut_texte": "mar. 29/12 13:45",
+    "fin_texte": "15:59",
+    "version": "VF"
+   },
+   "autres_seances": [
+    "sam. 02/01 16:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 15:59\nSéance : mar. 29/12 13:45 (VF)\nAutres séances : sam. 02/01 16:30 (VO)\nClé : tmdb4935-cinematographe"
+  },
+  {
    "cle": "tmdb46326-cinematographe",
    "tmdb_id": 46326,
    "titre": "Le Quai des brumes",
@@ -282,6 +196,34 @@
    },
    "autres_seances": [],
    "notes": "Katorza — Fin estimée : 17:26\nSéance : mar. 29/12 16:10 (VO française)\nClé : tmdb1259477-katorza"
+  },
+  {
+   "cle": "tmdb42943-cinematographe",
+   "tmdb_id": 42943,
+   "titre": "La Femme et le pantin",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/42943/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "e123d889abbb",
+    "debut": "2026-12-29T16:15:00+01:00",
+    "fin_estimee": "2026-12-29T17:50:00+01:00",
+    "debut_texte": "mar. 29/12 16:15",
+    "fin_texte": "17:50",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "jeu. 31/12 13:45 (VO)",
+    "dim. 03/01 13:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 17:50\nSéance : mar. 29/12 16:15 (VO)\nAutres séances : jeu. 31/12 13:45 (VO), dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
   },
   {
    "cle": "tmdb64758-cinematographe",
@@ -586,6 +528,33 @@
    "notes": "Le Cinématographe — Fin estimée : 17:42\nSéance : mer. 30/12 15:45 (VO)\nAutres séances : dim. 03/01 20:30 (VO)\nClé : tmdb880-cinematographe"
   },
   {
+   "cle": "tmdb875-cinematographe",
+   "tmdb_id": 875,
+   "titre": "Shanghai Express",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/875/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "70bfaacbbfef",
+    "debut": "2026-12-30T16:15:00+01:00",
+    "fin_estimee": "2026-12-30T17:48:00+01:00",
+    "debut_texte": "mer. 30/12 16:15",
+    "fin_texte": "17:48",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "ven. 01/01 20:30 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : mer. 30/12 16:15 (VO)\nAutres séances : ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
+  },
+  {
    "cle": "tmdb1585-cinematographe",
    "tmdb_id": 1585,
    "titre": "La Vie est belle",
@@ -771,6 +740,33 @@
    },
    "autres_seances": [],
    "notes": "Le Cinématographe — Fin estimée : 19:42\nSéance : jeu. 31/12 17:45 (VO)\nClé : tmdb289-cinematographe"
+  },
+  {
+   "cle": "tmdb284-cinematographe",
+   "tmdb_id": 284,
+   "titre": "La Garçonnière",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/284/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "dfb835d1004d",
+    "debut": "2027-01-01T13:45:00+01:00",
+    "fin_estimee": "2027-01-01T16:05:00+01:00",
+    "debut_texte": "ven. 01/01 13:45",
+    "fin_texte": "16:05",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "dim. 03/01 18:00 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 16:05\nSéance : ven. 01/01 13:45 (VO)\nAutres séances : dim. 03/01 18:00 (VO)\nClé : tmdb284-cinematographe"
   },
   {
    "cle": "tmdb32117-cinematographe",
