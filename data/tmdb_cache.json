@@ -324,6 +324,13 @@
    "titre": "You Can See Everything",
    "tmdb_id": 1765072
   },
+  "1000051781": {
+   "le": "2026-12-29T16:44:16+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Trop chaud ! Le combat des Aînées pour le climat",
+   "tmdb_id": 1472431
+  },
   "1000052290": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -342,7 +349,7 @@
    "candidats": [
     1504729
    ],
-   "le": "2026-12-22T15:56:12+01:00",
+   "le": "2026-12-29T16:44:16+01:00",
    "raison": "score insuffisant (titre_seul) : meilleur 0.30",
    "titre": "Athimanoharam",
    "tmdb_id": null
@@ -500,6 +507,13 @@
    "score": 1.0,
    "titre": "La Garçonnière",
    "tmdb_id": 284
+  },
+  "229490": {
+   "le": "2026-12-29T16:44:16+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La La Land",
+   "tmdb_id": 313369
   },
   "232534": {
    "candidats": [],
@@ -1422,6 +1436,15 @@
    "titre": "Je vois des immeubles tomber comme la foudre",
    "titre_original": "I See Buildings Fall Like Lightning"
   },
+  "1472431": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qeEwk9UCtNsdZzQIHHaLDh9TYFa.jpg",
+   "date_sortie_fr": "2026-12-09",
+   "duree_min": 78,
+   "id": 1472431,
+   "synopsis": null,
+   "titre": "TROP CHAUD – KlimaSeniorinnen vs. Switzerland",
+   "titre_original": "TROP CHAUD – KlimaSeniorinnen vs. Switzerland"
+  },
   "1480672": {
    "affiche": "https://image.tmdb.org/t/p/w342/9f6C9iUTpPOiRm00wJgigTPXd6.jpg",
    "date_sortie_fr": "2026-12-02",
@@ -1808,6 +1831,15 @@
    "synopsis": "Nicolas mène une existence paisible. Il a des parents qui l'aiment, une bande de chouettes copains avec lesquels il s'amuse bien, et il n'a pas du tout envie que cela change… Mais un jour, Nicolas surprend une conversation entre ses parents qui lui laisse penser que sa mère est enceinte. Il panique alors et imagine le pire : bientôt un petit frère sera là, qui prendra tellement de place que ses parents ne s'occuperont plus de lui, et qu'ils finiront même par l'abandonner dans la forêt comme le Petit Poucet…",
    "titre": "Le Petit Nicolas",
    "titre_original": "Le Petit Nicolas"
+  },
+  "313369": {
+   "affiche": "https://image.tmdb.org/t/p/w342/5KIj6aioW1UtUT1IV0qqW5iZbNH.jpg",
+   "date_sortie_fr": "2017-01-25",
+   "duree_min": 128,
+   "id": 313369,
+   "synopsis": "Au cœur de Los Angeles, une actrice en devenir prénommée Mia sert des cafés entre deux auditions. De son côté, Sebastian, passionné de jazz, joue du piano dans des clubs miteux pour assurer sa subsistance. Tous deux sont bien loin de la vie rêvée à laquelle ils aspirent… Le destin va réunir ces doux rêveurs, mais leur coup de foudre résistera-t-il aux tentations, aux déceptions, et à la vie trépidante d’Hollywood ?",
+   "titre": "La La Land",
+   "titre_original": "La La Land"
   },
   "31527": {
    "affiche": "https://image.tmdb.org/t/p/w342/xsto42HkxJI5M6ZranjyJDRUc9r.jpg",
