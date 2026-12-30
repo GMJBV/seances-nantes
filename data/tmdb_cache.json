@@ -189,6 +189,13 @@
    "titre": "Fatherland",
    "tmdb_id": 1437696
   },
+  "1000031372": {
+   "le": "2026-12-30T16:00:02+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Mon grand frère et moi",
+   "tmdb_id": 1461775
+  },
   "1000031926": {
    "le": "2026-12-21T17:48:59+01:00",
    "methode": "original+annee",
@@ -1435,6 +1442,15 @@
    "synopsis": "Cinq amis. Cinq vies. D'innombrables espoirs. Patrick, Shiv, Rian, Oli et Conor ont grandi à Birmingham. Ils jouaient ensemble, séchaient les cours ensemble et rêvaient ensemble du futur. Aujourd'hui, ils ont trente ans et sont rattrapés par le quotidien. Seul Rian a quitté la ville et fait fortune à Londres. Quand il revient s’installer à Birmingham, les secrets enfouis refont surface.",
    "titre": "Je vois des immeubles tomber comme la foudre",
    "titre_original": "I See Buildings Fall Like Lightning"
+  },
+  "1461775": {
+   "affiche": "https://image.tmdb.org/t/p/w342/iTgg1WuXUEiOrT5Jt6H2s3d5NKx.jpg",
+   "date_sortie_fr": "2026-05-06",
+   "duree_min": 127,
+   "id": 1461775,
+   "synopsis": "Entre Riko et son frère aîné, rien n’a jamais été simple. Même après sa mort, ce dernier trouve encore le moyen de lui compliquer la vie : une pile de factures, des souvenirs embarrassants… et un fils ! Aux côtés de son ex-belle-sœur, elle traverse ce capharnaüm entre fous rires et confidences, et redécouvre peu à peu un frère plus proche qu’elle ne l’imaginait… mais toujours aussi encombrant !",
+   "titre": "Mon grand frère et moi",
+   "titre_original": "兄を持ち運べるサイズに"
   },
   "1472431": {
    "affiche": "https://image.tmdb.org/t/p/w342/qeEwk9UCtNsdZzQIHHaLDh9TYFa.jpg",
