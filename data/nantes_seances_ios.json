@@ -1,61 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-30T16:00:02+01:00",
+ "mis_a_jour": "2026-12-30T17:56:46+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb875-cinematographe",
-   "tmdb_id": 875,
-   "titre": "Shanghai Express",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/875/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "70bfaacbbfef",
-    "debut": "2026-12-30T16:15:00+01:00",
-    "fin_estimee": "2026-12-30T17:48:00+01:00",
-    "debut_texte": "mer. 30/12 16:15",
-    "fin_texte": "17:48",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 01/01 20:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : mer. 30/12 16:15 (VO)\nAutres séances : ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
-  },
-  {
-   "cle": "tmdb1585-cinematographe",
-   "tmdb_id": 1585,
-   "titre": "La Vie est belle",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/1585/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "523de8897050",
-    "debut": "2026-12-30T16:30:00+01:00",
-    "fin_estimee": "2026-12-30T19:01:00+01:00",
-    "debut_texte": "mer. 30/12 16:30",
-    "fin_texte": "19:01",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 14:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:01\nSéance : mer. 30/12 16:30 (VO)\nAutres séances : dim. 03/01 14:00 (VO)\nClé : tmdb1585-cinematographe"
-  },
   {
    "cle": "tmdb11293-cinematographe",
    "tmdb_id": 11293,
@@ -600,6 +546,31 @@
    "notes": "Le Cinématographe — Fin estimée : 20:33\nSéance : ven. 01/01 18:45 (VO)\nAutres séances : dim. 03/01 20:15 (VO)\nClé : tmdb34474-cinematographe"
   },
   {
+   "cle": "tmdb875-cinematographe",
+   "tmdb_id": 875,
+   "titre": "Shanghai Express",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/875/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "9398040b183b",
+    "debut": "2027-01-01T20:30:00+01:00",
+    "fin_estimee": "2027-01-01T22:03:00+01:00",
+    "debut_texte": "ven. 01/01 20:30",
+    "fin_texte": "22:03",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 22:03\nSéance : ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
+  },
+  {
    "cle": "tmdb1421903-cineville_saint_sebastien",
    "tmdb_id": 1421903,
    "titre": "Werwulf : La Bête Maudite",
@@ -798,6 +769,31 @@
    },
    "autres_seances": [],
    "notes": "Cinéville Saint-Sébastien — Fin estimée : 12:18\nSéance : dim. 03/01 11:15 (VO française)\nClé : tmdb681985-cineville_saint_sebastien"
+  },
+  {
+   "cle": "tmdb1585-cinematographe",
+   "tmdb_id": 1585,
+   "titre": "La Vie est belle",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/1585/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "f7c6dc27fe1e",
+    "debut": "2027-01-03T14:00:00+01:00",
+    "fin_estimee": "2027-01-03T16:31:00+01:00",
+    "debut_texte": "dim. 03/01 14:00",
+    "fin_texte": "16:31",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 16:31\nSéance : dim. 03/01 14:00 (VO)\nClé : tmdb1585-cinematographe"
   },
   {
    "cle": "tmdb13320-cinematographe",
