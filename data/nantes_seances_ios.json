@@ -1,193 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2026-12-31T16:14:34+01:00",
+ "mis_a_jour": "2026-12-31T20:43:56+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb47620-cinematographe",
-   "tmdb_id": 47620,
-   "titre": "Poison",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47620/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "5eea1d48e0e7",
-    "debut": "2026-12-31T16:30:00+01:00",
-    "fin_estimee": "2026-12-31T18:10:00+01:00",
-    "debut_texte": "jeu. 31/12 16:30",
-    "fin_texte": "18:10",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "ven. 01/01 20:45 (VO)",
-    "dim. 03/01 16:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 18:10\nSéance : jeu. 31/12 16:30 (VO)\nAutres séances : ven. 01/01 20:45 (VO), dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
-  },
-  {
-   "cle": "tmdb12493-cinematographe",
-   "tmdb_id": 12493,
-   "titre": "Entre le ciel et l'enfer",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/12493/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "f50ce9f44c97",
-    "debut": "2026-12-31T17:30:00+01:00",
-    "fin_estimee": "2026-12-31T20:08:00+01:00",
-    "debut_texte": "jeu. 31/12 17:30",
-    "fin_texte": "20:08",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "sam. 02/01 20:30 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 20:08\nSéance : jeu. 31/12 17:30 (VO)\nAutres séances : sam. 02/01 20:30 (VO)\nClé : tmdb12493-cinematographe"
-  },
-  {
-   "cle": "tmdb289-cinematographe",
-   "tmdb_id": 289,
-   "titre": "Casablanca",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/289/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "2052075517fe",
-    "debut": "2026-12-31T17:45:00+01:00",
-    "fin_estimee": "2026-12-31T19:42:00+01:00",
-    "debut_texte": "jeu. 31/12 17:45",
-    "fin_texte": "19:42",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 19:42\nSéance : jeu. 31/12 17:45 (VO)\nClé : tmdb289-cinematographe"
-  },
-  {
-   "cle": "tmdb28978-cinematographe",
-   "tmdb_id": 28978,
-   "titre": "Le Cirque",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/28978/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "dc36d8ebab69",
-    "debut": "2026-12-31T18:30:00+01:00",
-    "fin_estimee": "2026-12-31T19:57:00+01:00",
-    "debut_texte": "jeu. 31/12 18:30",
-    "fin_texte": "19:57",
-    "version": "Muet"
-   },
-   "autres_seances": [
-    "sam. 02/01 20:15 (Muet)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 19:57\nSéance : jeu. 31/12 18:30 (Muet)\nAutres séances : sam. 02/01 20:15 (Muet)\nClé : tmdb28978-cinematographe"
-  },
-  {
-   "cle": "tmdb429-cinematographe",
-   "tmdb_id": 429,
-   "titre": "Le Bon, la brute et le truand",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/429/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "22b11de30565",
-    "debut": "2026-12-31T20:00:00+01:00",
-    "fin_estimee": "2026-12-31T22:56:00+01:00",
-    "debut_texte": "jeu. 31/12 20:00",
-    "fin_texte": "22:56",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "sam. 02/01 13:00 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:56\nSéance : jeu. 31/12 20:00 (VO)\nAutres séances : sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
-  },
-  {
-   "cle": "tmdb31527-cinematographe",
-   "tmdb_id": 31527,
-   "titre": "L'Impératrice rouge",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/31527/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "99d94f5f126c",
-    "debut": "2026-12-31T20:15:00+01:00",
-    "fin_estimee": "2026-12-31T22:14:00+01:00",
-    "debut_texte": "jeu. 31/12 20:15",
-    "fin_texte": "22:14",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 22:14\nSéance : jeu. 31/12 20:15 (VO)\nClé : tmdb31527-cinematographe"
-  },
-  {
-   "cle": "tmdb22968-cinematographe",
-   "tmdb_id": 22968,
-   "titre": "Allons donc, papa !",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/22968/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "483a980a171c",
-    "debut": "2026-12-31T20:30:00+01:00",
-    "fin_estimee": "2026-12-31T22:07:00+01:00",
-    "debut_texte": "jeu. 31/12 20:30",
-    "fin_texte": "22:07",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 10:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:07\nSéance : jeu. 31/12 20:30 (VO)\nAutres séances : dim. 03/01 10:45 (VO)\nClé : tmdb22968-cinematographe"
-  },
   {
    "cle": "tmdb32646-cinematographe",
    "tmdb_id": 32646,
@@ -456,6 +270,33 @@
    "notes": "Le Cinématographe — Fin estimée : 22:03\nSéance : ven. 01/01 20:30 (VO)\nClé : tmdb875-cinematographe"
   },
   {
+   "cle": "tmdb47620-cinematographe",
+   "tmdb_id": 47620,
+   "titre": "Poison",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47620/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "6784dc06cd92",
+    "debut": "2027-01-01T20:45:00+01:00",
+    "fin_estimee": "2027-01-01T22:25:00+01:00",
+    "debut_texte": "ven. 01/01 20:45",
+    "fin_texte": "22:25",
+    "version": "VO"
+   },
+   "autres_seances": [
+    "dim. 03/01 16:45 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : ven. 01/01 20:45 (VO)\nAutres séances : dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
+  },
+  {
    "cle": "tmdb1421903-cineville_saint_sebastien",
    "tmdb_id": 1421903,
    "titre": "Werwulf : La Bête Maudite",
@@ -504,6 +345,31 @@
    },
    "autres_seances": [],
    "notes": "Pathé Atlantis — Fin estimée : 00:15\nSéance : ven. 01/01 22:00 (VF)\nClé : tmdb1421903-pathe_atlantis"
+  },
+  {
+   "cle": "tmdb429-cinematographe",
+   "tmdb_id": 429,
+   "titre": "Le Bon, la brute et le truand",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/429/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "85d523b42e3a",
+    "debut": "2027-01-02T13:00:00+01:00",
+    "fin_estimee": "2027-01-02T15:56:00+01:00",
+    "debut_texte": "sam. 02/01 13:00",
+    "fin_texte": "15:56",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 15:56\nSéance : sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
   },
   {
    "cle": "tmdb893366-grand_ecran_chapelle",
@@ -606,6 +472,81 @@
    },
    "autres_seances": [],
    "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : sam. 02/01 16:45 (Muet)\nClé : tmdb943042-cinematographe"
+  },
+  {
+   "cle": "tmdb28978-cinematographe",
+   "tmdb_id": 28978,
+   "titre": "Le Cirque",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/28978/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "f17a5f53bf0f",
+    "debut": "2027-01-02T20:15:00+01:00",
+    "fin_estimee": "2027-01-02T21:42:00+01:00",
+    "debut_texte": "sam. 02/01 20:15",
+    "fin_texte": "21:42",
+    "version": "Muet"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 21:42\nSéance : sam. 02/01 20:15 (Muet)\nClé : tmdb28978-cinematographe"
+  },
+  {
+   "cle": "tmdb12493-cinematographe",
+   "tmdb_id": 12493,
+   "titre": "Entre le ciel et l'enfer",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/12493/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "7d09ad20a2a9",
+    "debut": "2027-01-02T20:30:00+01:00",
+    "fin_estimee": "2027-01-02T23:08:00+01:00",
+    "debut_texte": "sam. 02/01 20:30",
+    "fin_texte": "23:08",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 23:08\nSéance : sam. 02/01 20:30 (VO)\nClé : tmdb12493-cinematographe"
+  },
+  {
+   "cle": "tmdb22968-cinematographe",
+   "tmdb_id": 22968,
+   "titre": "Allons donc, papa !",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/22968/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "cf9c82125781",
+    "debut": "2027-01-03T10:45:00+01:00",
+    "fin_estimee": "2027-01-03T12:22:00+01:00",
+    "debut_texte": "dim. 03/01 10:45",
+    "fin_texte": "12:22",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 12:22\nSéance : dim. 03/01 10:45 (VO)\nClé : tmdb22968-cinematographe"
   },
   {
    "cle": "tmdb4978-cinematographe",
@@ -1878,10 +1819,6 @@
    "titre": "Carmen, l’oiseau rebelle"
   },
   {
-   "tmdb_id": 289,
-   "titre": "Casablanca"
-  },
-  {
    "tmdb_id": 1421967,
    "titre": "Changer l'eau des fleurs"
   },
@@ -2000,10 +1937,6 @@
   {
    "tmdb_id": 283723,
    "titre": "L'Expérience Blocher"
-  },
-  {
-   "tmdb_id": 31527,
-   "titre": "L'Impératrice rouge"
   },
   {
    "tmdb_id": 200011,
@@ -2274,5 +2207,5 @@
    "titre": "Zébulon, le dragon"
   }
  ],
- "ids_a_l_affiche": ",22968,1300926,880,32117,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,289,1421967,11216,1568223,499,1666683,11299,157160,35642,13320,1170608,69605,12493,681985,219924,1216443,4978,1454699,1782614,1510333,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,31527,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1585,152797,429,4935,28978,947493,1090025,943042,185949,137193,1777575,893366,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,40641,265838,677558,1588900,1205520,1563891,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,32646,144599,1423983,875,1187326,103,1609274,1084244,1472431,1488459,262150,1430815,137,1496928,884692,1078446,1421903,791523,1765072,570701,"
+ "ids_a_l_affiche": ",22968,1300926,880,32117,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,1421967,11216,1568223,499,1666683,11299,157160,35642,13320,1170608,69605,12493,681985,219924,1216443,4978,1454699,1782614,1510333,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1585,152797,429,4935,28978,947493,1090025,943042,185949,137193,1777575,893366,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,40641,265838,677558,1588900,1205520,1563891,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,32646,144599,1423983,875,1187326,103,1609274,1084244,1472431,1488459,262150,1430815,137,1496928,884692,1078446,1421903,791523,1765072,570701,"
 }
