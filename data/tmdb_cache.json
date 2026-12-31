@@ -74,6 +74,13 @@
    "titre": "Sham",
    "tmdb_id": 1423983
   },
+  "1000015954": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Juste une illusion",
+   "tmdb_id": 1404684
+  },
   "1000016814": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -265,6 +272,13 @@
    "score": 1.0,
    "titre": "Le Noël d'Ernest et Célestine",
    "tmdb_id": 1777575
+  },
+  "1000042858": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Fujiko",
+   "tmdb_id": 1454699
   },
   "1000043822": {
    "le": "2026-12-28T18:40:15+01:00",
@@ -494,6 +508,13 @@
    "titre": "Le Bon, la brute et le truand",
    "tmdb_id": 429
   },
+  "194371": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Le Jour des Corneilles",
+   "tmdb_id": 137193
+  },
   "204864": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -507,6 +528,13 @@
    "score": 1.0,
    "titre": "Loulou, l'incroyable secret",
    "tmdb_id": 265838
+  },
+  "222820": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "L'Expérience Blocher",
+   "tmdb_id": 283723
   },
   "2252": {
    "le": "2026-12-19T00:59:04+01:00",
@@ -536,12 +564,26 @@
    "titre": "Le Cirque",
    "tmdb_id": 28978
   },
+  "245614": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Les Nouvelles aventures de Pat et Mat",
+   "tmdb_id": 376810
+  },
   "253125": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
    "score": 1.0,
    "titre": "Santa & Cie",
    "tmdb_id": 451500
+  },
+  "257425": {
+   "le": "2026-12-31T16:14:34+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Tad l'explorateur et la lampe magique",
+   "tmdb_id": 1187326
   },
   "257584": {
    "le": "2026-12-21T17:48:59+01:00",
@@ -629,7 +671,7 @@
   },
   "279289": {
    "candidats": [],
-   "le": "2026-12-24T15:47:43+01:00",
+   "le": "2026-12-31T16:14:34+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "Connaissance du monde : Corée du Sud, le pays du matin calme",
    "tmdb_id": null
@@ -720,7 +762,7 @@
   },
   "309453": {
    "candidats": [],
-   "le": "2026-12-24T15:47:43+01:00",
+   "le": "2026-12-31T16:14:34+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "La Farandole des couleurs",
    "tmdb_id": null
@@ -991,6 +1033,15 @@
    "titre": "Twin Peaks - Fire Walk With Me",
    "tmdb_id": 1923
   },
+  "780": {
+   "candidats": [
+    42638
+   ],
+   "le": "2026-12-31T16:14:34+01:00",
+   "raison": "score insuffisant (titre_seul) : meilleur 0.70",
+   "titre": "La Reine Kelly",
+   "tmdb_id": null
+  },
   "8066": {
    "le": "2026-12-19T00:55:33+01:00",
    "methode": "original+annee",
@@ -1033,6 +1084,7 @@
   "299579": 81,
   "339543": 84,
   "364520": 90,
+  "42638": 75,
   "54436": 86,
   "775312": 10,
   "943042": 48
@@ -1200,6 +1252,15 @@
    "titre": "Dune : Troisième partie",
    "titre_original": "Dune: Part Three"
   },
+  "1187326": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qCfO9njHx6TFOGXb4PdvLxRttLM.jpg",
+   "date_sortie_fr": "2026-08-26",
+   "duree_min": 94,
+   "id": 1187326,
+   "synopsis": "Tad et Sara sont désormais les heureux parents d'Oli, une adorable et intrépide petite fille de deux ans. Le bonheur de la petite famille fait un peu de l'ombre à Momie, qui a l'impression de passer au second plan. Alors qu'en vacances à Londres, la bande met la main sur la lampe merveilleuse des Mille et Une Nuits, Momie formule un vœu inattendu : voyager dans le temps pour retourner à l'époque de sa jeunesse où tout le monde l'adorait.",
+   "titre": "‎Tad l'explorateur et la Lampe magique",
+   "titre_original": "Tadeo Jones y la lámpara maravillosa"
+  },
   "1193614": {
    "affiche": "https://image.tmdb.org/t/p/w342/3KDbl3m07R9hsFgM04JetRSJWeR.jpg",
    "date_sortie_fr": "2026-11-11",
@@ -1317,6 +1378,15 @@
    "titre": "Un jour sans fin",
    "titre_original": "Groundhog Day"
   },
+  "137193": {
+   "affiche": "https://image.tmdb.org/t/p/w342/2ApdoaPtXpuSckjM2MnlnGwv5cj.jpg",
+   "date_sortie_fr": "2012-10-24",
+   "duree_min": 95,
+   "id": 137193,
+   "synopsis": "Le fils Courge vit au cœur de la forêt, élevé par son père, un colosse tyrannique qui y règne en maitre et lui interdit d'en sortir. Ignorant tout de la société des hommes, le garçon grandit en sauvage, avec pour seuls compagnons les fantômes placides qui hantent la forêt. Jusqu’au jour où il sera obligé de se rendre au village le plus proche et fera la rencontre de la jeune Manon…",
+   "titre": "Le Jour des Corneilles",
+   "titre_original": "Le Jour des Corneilles"
+  },
   "1378791": {
    "affiche": "https://image.tmdb.org/t/p/w342/zXZel9xntywX8PV7GgeP5fRYH33.jpg",
    "date_sortie_fr": "2026-12-09",
@@ -1343,6 +1413,15 @@
    "synopsis": "Henry Focker, fils de Greg et Pam, fait face au chaos familial lorsqu'il décide d'épouser une femme têtue qui semble totalement incompatible avec lui.",
    "titre": "Mon beau-père, ma belle-fille et moi",
    "titre_original": "Focker In-Law"
+  },
+  "1404684": {
+   "affiche": "https://image.tmdb.org/t/p/w342/dx2TBCvWuTNsCMkVGMpoymlih2x.jpg",
+   "date_sortie_fr": "2026-04-15",
+   "duree_min": 116,
+   "id": 1404684,
+   "synopsis": "Nous sommes en 1985, Vincent, bientôt 13 ans, vit en banlieue parisienne dans une famille de la classe moyenne, entre un grand frère distant et des parents en conflit permanent. Alors qu’il n’est « déjà plus » un enfant et qu’il n’est « pas encore » un adulte nous allons partager ses questions et ses doutes sur l’identité, l’amitié, la famille, la religion, le désir et les premiers élans amoureux.",
+   "titre": "Juste une illusion",
+   "titre_original": "Juste une illusion"
   },
   "1418998": {
    "affiche": "https://image.tmdb.org/t/p/w342/hwEZ6fOtXX9mIZHSZPoOJW7AvmP.jpg",
@@ -1433,6 +1512,15 @@
    "synopsis": "Boca Chica, Texas. Niché entre le golfe du Mexique et le Rio Grande, ce village est rythmé par le clapotis des vagues. Mais cette région sauvage est en proie à des transformations irréversibles. Les marais ont été asséchés, les plages fermées et les maisons rachetées : l’ombre qui plane sur la plage est celle d’une fusée de cinquante étages, prête à être lancée dans l’espace.",
    "titre": "Les Horizons disparus",
    "titre_original": "Shifting Baselines"
+  },
+  "1454699": {
+   "affiche": "https://image.tmdb.org/t/p/w342/qLUuecUlsm4kvFIw6kDm56daxKz.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 94,
+   "id": 1454699,
+   "synopsis": "Shizuoka, 1977. Fujiko donne naissance à Mari au milieu d’une tempête et d’une coupure d’électricité. Bien décidée à élever seule sa fille, elle se jette à corps perdu dans sa nouvelle vie, rythmée par les petits boulots, les galères et les préjugés tenaces. Mais avec son énergie débordante et son indomptable joie de vivre, Fujiko pourrait bien faire vaciller les certitudes du Japon de son époque.",
+   "titre": "FUJIKO",
+   "titre_original": "FUJIKO"
   },
   "1455247": {
    "affiche": "https://image.tmdb.org/t/p/w342/74i91K9bufHaMJ4LslBWk7CrNbt.jpg",
@@ -1812,6 +1900,15 @@
    "titre": "La dérive",
    "titre_original": "La Dérive"
   },
+  "283723": {
+   "affiche": "https://image.tmdb.org/t/p/w342/7Aol41AjvxAcHASRvaGlDnU2Rco.jpg",
+   "date_sortie_fr": "2014-02-19",
+   "duree_min": 100,
+   "id": 283723,
+   "synopsis": "L’expérience Blocher, c’est l’histoire du leader politique le plus haï et admiré de Suisse. C’est aussi l’histoire d’un face à face, étrange et singulier, entre un réalisateur et un homme de pouvoir. Une fable sur le pouvoir qui capture l’esprit d’une époque où, partout dans cette Europe en crise, se lève le vent des nationalismes.",
+   "titre": "L'expérience Blocher",
+   "titre_original": "L'expérience Blocher"
+  },
   "284": {
    "affiche": "https://image.tmdb.org/t/p/w342/jLnfigRYCOtWctAKEbAjPFnUiBg.jpg",
    "date_sortie_fr": "1960-09-15",
@@ -1901,6 +1998,15 @@
    "synopsis": "Mme Van Houten a montré des signes de perte de contact avec la réalité et son mari discute d'un traitement possible avec le Dr Caligari, qui affirme que Mme Van Houten souffre d'une maladie de la libido. Le personnel souhaite que la Dr Caligari soit renvoyé de son établissement en raison de ses expériences controversées d’injections d’électrochocs et d’hypothalamus. Alors que le Dr Caligari continue à expérimenter avec ses patients, sa fille et son gendre tentent de l'arrêter...",
    "titre": "Dr. Caligari",
    "titre_original": "Dr. Caligari"
+  },
+  "376810": {
+   "affiche": "https://image.tmdb.org/t/p/w342/ih0QYROOKk3aaxLxorrzdx97URZ.jpg",
+   "date_sortie_fr": "2016-09-21",
+   "duree_min": 80,
+   "id": 376810,
+   "synopsis": "Les deux inséparables bricoleurs ont encore des idées à la pelle pour améliorer leur quotidien. Un brin gaffeurs, mais surtout très marteaux, ils nous font toujours autant rire dans cette nouvelle sélection de courts métrages.",
+   "titre": "Les nouvelles aventures de Pat et Mat",
+   "titre_original": "Pat & Mat ve filmu"
   },
   "40641": {
    "affiche": "https://image.tmdb.org/t/p/w342/cdHH3cn00f9pAxR9pFS4B0zsFLA.jpg",
