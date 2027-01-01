@@ -46,6 +46,13 @@
    "titre": "Hunger Games : Lever de soleil sur la moisson",
    "tmdb_id": 1300968
   },
+  "1000008742": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "The Drama",
+   "tmdb_id": 1325734
+  },
   "1000010370": {
    "le": "2026-12-24T15:47:43+01:00",
    "methode": "fr+annee",
@@ -294,6 +301,13 @@
    "titre": "Merci d'être venu",
    "tmdb_id": 1670563
   },
+  "1000044335": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "titre_seul",
+   "score": 0.88,
+   "titre": "Un jeu dangereux",
+   "tmdb_id": 1701371
+  },
   "1000044336": {
    "le": "2026-12-28T18:40:15+01:00",
    "methode": "original+annee",
@@ -301,12 +315,28 @@
    "titre": "Mon fils président",
    "tmdb_id": 1731132
   },
+  "1000044691": {
+   "candidats": [
+    1676026
+   ],
+   "le": "2027-01-01T16:45:52+01:00",
+   "raison": "score insuffisant (titre_seul) : meilleur 0.69",
+   "titre": "Les Profs 3",
+   "tmdb_id": null
+  },
   "1000045286": {
    "le": "2026-12-21T17:48:59+01:00",
    "methode": "titre_seul",
    "score": 0.88,
    "titre": "Un amour d’épouvantail",
    "tmdb_id": 1488459
+  },
+  "1000045707": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Les Souvenirs",
+   "tmdb_id": 1637456
   },
   "1000046705": {
    "candidats": [
@@ -337,6 +367,13 @@
    "score": 1.0,
    "titre": "Les Filles d'Abraham",
    "tmdb_id": 1737842
+  },
+  "1000049433": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Everest: The Other Side",
+   "tmdb_id": 1603262
   },
   "1000051707": {
    "le": "2026-12-19T00:55:33+01:00",
@@ -437,6 +474,13 @@
    "score": 1.0,
    "titre": "Heat",
    "tmdb_id": 949
+  },
+  "145646": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Skyfall",
+   "tmdb_id": 37724
   },
   "14679": {
    "le": "2026-12-22T15:56:12+01:00",
@@ -998,6 +1042,13 @@
    "titre": "Lola",
    "tmdb_id": 40641
   },
+  "66160": {
+   "le": "2027-01-01T16:45:52+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Un Condamné à mort s'est échappé",
+   "tmdb_id": 15244
+  },
   "6728": {
    "le": "2026-12-22T15:56:12+01:00",
    "methode": "original+annee",
@@ -1360,6 +1411,15 @@
    "titre": "Gabin",
    "titre_original": "Gabin"
   },
+  "1325734": {
+   "affiche": "https://image.tmdb.org/t/p/w342/37r0FZuv9OAQgMApDoJ8gvd5LWs.jpg",
+   "date_sortie_fr": "2026-04-01",
+   "duree_min": 105,
+   "id": 1325734,
+   "synopsis": "Un couple comblé voit son bonheur mis à l’épreuve lorsqu’un rebondissement inattendu vient tout bouleverser à une semaine de son mariage.",
+   "titre": "The Drama",
+   "titre_original": "The Drama"
+  },
   "13320": {
    "affiche": "https://image.tmdb.org/t/p/w342/yrEN1CZbU3rsRoF0Fclpvp4WTiJ.jpg",
    "date_sortie_fr": "1957-11-15",
@@ -1603,6 +1663,15 @@
    "titre": "Hair, Paper, Water...",
    "titre_original": "Tóc, giấy và nước..."
   },
+  "15244": {
+   "affiche": "https://image.tmdb.org/t/p/w342/dnO2vhjXstEjEJxDmT6R2lPBnFB.jpg",
+   "date_sortie_fr": "1956-11-11",
+   "duree_min": 99,
+   "id": 15244,
+   "synopsis": "En 1943, un résistant, Fontaine (François Leterrier), est arrêté par les Allemands et emprisonné à la prison Montluc à Lyon. Il met tout en œuvre pour s'évader, imagine un plan, et parvient à force de courage et de travail à s'en procurer les instruments.",
+   "titre": "Un condamné à mort s'est échappé",
+   "titre_original": "Un condamné à mort s'est échappé"
+  },
   "152797": {
    "affiche": "https://image.tmdb.org/t/p/w342/y5L8XgNYk6JvG4b83JMLaaWOMdT.jpg",
    "date_sortie_fr": null,
@@ -1684,6 +1753,15 @@
    "titre": "L’Homme qui s’envola",
    "titre_original": "L’Homme qui s’envola"
   },
+  "1603262": {
+   "affiche": "https://image.tmdb.org/t/p/w342/2m9ts8LfjG8d4xcUtx66aApngJL.jpg",
+   "date_sortie_fr": "2027-01-13",
+   "duree_min": 115,
+   "id": 1603262,
+   "synopsis": "Un portrait intime de deux êtres unis par l'amour, l'ambition et la quête de l'impossible. Jim Morrison et Hilaree Nelson, skieurs-alpinistes d'élite, sont tombés éperdument amoureux alors qu'ils atteignaient les sommets de leur discipline. Leur détermination a fini par se cristalliser autour d'un rêve commun : gravir et descendre à skis la face nord directe de l'Everest — l'ascension la plus difficile et la plus périlleuse de la montagne ainsi que l'itinéraire de ski le plus convoité au monde. Un exploit que seule une poignée d'individus a accompli, mais que personne n'a jamais réussi à réaliser à skis.",
+   "titre": "Everest : The Other Side",
+   "titre_original": "Everest: The Other Side"
+  },
   "1607826": {
    "affiche": "https://image.tmdb.org/t/p/w342/wPMofaJvicrgXNS1vlxrBsyKaaG.jpg",
    "date_sortie_fr": "2026-12-16",
@@ -1711,6 +1789,15 @@
    "titre": "Camembert",
    "titre_original": "Camembert"
   },
+  "1637456": {
+   "affiche": "https://image.tmdb.org/t/p/w342/9hShb0eM5G8MLRtl97VaxY9VoUC.jpg",
+   "date_sortie_fr": "2027-01-06",
+   "duree_min": 97,
+   "id": 1637456,
+   "synopsis": "Yuta se rend dans une petite ville de Kyushu pour prendre soin de son beau-père Makoto, qui se remet d’une fracture à la jambe. Tout en l’aidant dans son studio photo traditionnel, il commence à filmer les détails du quotidien et partage ces images avec sa femme Yuki et leur fille Hana, restées à Tokyo. Au fil de ces échanges se dessine le portrait d’une famille unie par les souvenirs.",
+   "titre": "Les Souvenirs",
+   "titre_original": "メモリィズ"
+  },
   "1666683": {
    "affiche": "https://image.tmdb.org/t/p/w342/sx7nDO5b4bj46u2BXbe34b5cph4.jpg",
    "date_sortie_fr": "2026-11-25",
@@ -1737,6 +1824,15 @@
    "synopsis": "Doc' Riedenschneider vient d'échaffauder un nouveau plan pour le cambriolage d'une bijouterie dont le butin s'élèverait à un million de dollars. Pour monter son coup, il engage Louis, briseur de coffres, le chauffeur Gus, Dix Handley comme homme de main et Emmerich afin de financer l'opération. Celle-ci se déroule d'abord comme prévue, mais plusieurs petits détails et le comportement de chacun vont venir gripper la machine...",
    "titre": "Quand la ville dort",
    "titre_original": "The Asphalt Jungle"
+  },
+  "1701371": {
+   "affiche": "https://image.tmdb.org/t/p/w342/xNwzrtZcWrOghr3wc8LbsmKwFQP.jpg",
+   "date_sortie_fr": "2027-01-20",
+   "duree_min": 94,
+   "id": 1701371,
+   "synopsis": "Dans une villa d’été, un couple marié depuis vingt ans invite une jeune femme énigmatique. Entre désir, jalousie et non-dits, un jeu dangereux s’installe où chacun joue son rôle. Leurs enfants, à distance, surveillent et s’inquiètent : qui joue avec qui ? Leur mère est-elle en danger ?",
+   "titre": "Un jeu dangereux",
+   "titre_original": "Un jeu dangereux"
   },
   "1729224": {
    "affiche": "https://image.tmdb.org/t/p/w342/gqhgoR2Bi0QYDzYBWRuCLBbvmna.jpg",
@@ -2007,6 +2103,15 @@
    "synopsis": "Les deux inséparables bricoleurs ont encore des idées à la pelle pour améliorer leur quotidien. Un brin gaffeurs, mais surtout très marteaux, ils nous font toujours autant rire dans cette nouvelle sélection de courts métrages.",
    "titre": "Les nouvelles aventures de Pat et Mat",
    "titre_original": "Pat & Mat ve filmu"
+  },
+  "37724": {
+   "affiche": "https://image.tmdb.org/t/p/w342/nNFECkwmrYoUQ17EnPTcSlRictV.jpg",
+   "date_sortie_fr": "2012-10-24",
+   "duree_min": 143,
+   "id": 37724,
+   "synopsis": "Lorsque la dernière mission de Bond tourne mal, plusieurs agents infiltrés se retrouvent exposés dans le monde entier. Le MI6 est attaqué, et M est obligée de relocaliser l’Agence. Ces événements ébranlent son autorité, et elle est remise en cause par Mallory, le nouveau président de l’ISC, le comité chargé du renseignement et de la sécurité. Le MI6 est à présent sous le coup d’une double menace, intérieure et extérieure. Il ne reste à M qu’un seul allié de confiance vers qui se tourner: Bond. Plus que jamais, 007 va devoir agir dans l’ombre. Avec l’aide d’Ève, un agent de terrain, il se lance sur la piste du mystérieux Silva, dont il doit identifier coûte que coûte l’objectif secret et mortel.",
+   "titre": "Skyfall",
+   "titre_original": "Skyfall"
   },
   "40641": {
    "affiche": "https://image.tmdb.org/t/p/w342/cdHH3cn00f9pAxR9pFS4B0zsFLA.jpg",
