@@ -1,159 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2027-01-02T15:24:19+01:00",
+ "mis_a_jour": "2027-01-02T19:08:14+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb11293-cinematographe",
-   "tmdb_id": 11293,
-   "titre": "La Barbe à papa",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/11293/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "dbf0d4e60337",
-    "debut": "2027-01-02T15:30:00+01:00",
-    "fin_estimee": "2027-01-02T17:27:00+01:00",
-    "debut_texte": "sam. 02/01 15:30",
-    "fin_texte": "17:27",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 13:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:27\nSéance : sam. 02/01 15:30 (VO)\nAutres séances : dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
-  },
-  {
-   "cle": "tmdb4935-cinematographe",
-   "tmdb_id": 4935,
-   "titre": "Le Château ambulant",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/4935/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "740f0d2465ae",
-    "debut": "2027-01-02T16:30:00+01:00",
-    "fin_estimee": "2027-01-02T18:44:00+01:00",
-    "debut_texte": "sam. 02/01 16:30",
-    "fin_texte": "18:44",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 18:44\nSéance : sam. 02/01 16:30 (VO)\nClé : tmdb4935-cinematographe"
-  },
-  {
-   "cle": "tmdb943042-cinematographe",
-   "tmdb_id": 943042,
-   "titre": "Le Grand jour du Lièvre",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/943042/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "7754629ff796",
-    "debut": "2027-01-02T16:45:00+01:00",
-    "fin_estimee": "2027-01-02T17:48:00+01:00",
-    "debut_texte": "sam. 02/01 16:45",
-    "fin_texte": "17:48",
-    "version": "Muet"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : sam. 02/01 16:45 (Muet)\nClé : tmdb943042-cinematographe"
-  },
-  {
-   "cle": "tmdb137-cinematographe",
-   "tmdb_id": 137,
-   "titre": "Un jour sans fin",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/137/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "4119e6004307",
-    "debut": "2027-01-02T17:45:00+01:00",
-    "fin_estimee": "2027-01-02T19:41:00+01:00",
-    "debut_texte": "sam. 02/01 17:45",
-    "fin_texte": "19:41",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 19:41\nSéance : sam. 02/01 17:45 (VO)\nClé : tmdb137-cinematographe"
-  },
-  {
-   "cle": "tmdb32646-cinematographe",
-   "tmdb_id": 32646,
-   "titre": "Safe",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/32646/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "c1553288ca60",
-    "debut": "2027-01-02T18:00:00+01:00",
-    "fin_estimee": "2027-01-02T20:13:00+01:00",
-    "debut_texte": "sam. 02/01 18:00",
-    "fin_texte": "20:13",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 20:13\nSéance : sam. 02/01 18:00 (VO)\nClé : tmdb32646-cinematographe"
-  },
-  {
-   "cle": "tmdb32117-cinematographe",
-   "tmdb_id": 32117,
-   "titre": "Aprile",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/32117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "6edeb2146231",
-    "debut": "2027-01-02T19:00:00+01:00",
-    "fin_estimee": "2027-01-02T20:33:00+01:00",
-    "debut_texte": "sam. 02/01 19:00",
-    "fin_texte": "20:33",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 20:33\nSéance : sam. 02/01 19:00 (VO)\nClé : tmdb32117-cinematographe"
-  },
   {
    "cle": "tmdb28978-cinematographe",
    "tmdb_id": 28978,
@@ -353,6 +201,31 @@
    },
    "autres_seances": [],
    "notes": "Le Cinématographe — Fin estimée : 15:05\nSéance : dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
+  },
+  {
+   "cle": "tmdb11293-cinematographe",
+   "tmdb_id": 11293,
+   "titre": "La Barbe à papa",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/11293/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "4a8dc9ac7904",
+    "debut": "2027-01-03T13:45:00+01:00",
+    "fin_estimee": "2027-01-03T15:42:00+01:00",
+    "debut_texte": "dim. 03/01 13:45",
+    "fin_texte": "15:42",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 15:42\nSéance : dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
   },
   {
    "cle": "tmdb1585-cinematographe",
@@ -1759,10 +1632,6 @@
    "titre": "Antonia et ses filles"
   },
   {
-   "tmdb_id": 32117,
-   "titre": "Aprile"
-  },
-  {
    "tmdb_id": 804370,
    "titre": "Arco"
   },
@@ -1971,10 +1840,6 @@
    "titre": "Le Bel Indifférent"
   },
   {
-   "tmdb_id": 4935,
-   "titre": "Le Château ambulant"
-  },
-  {
    "tmdb_id": 28978,
    "titre": "Le Cirque"
   },
@@ -1985,10 +1850,6 @@
   {
    "tmdb_id": 1090025,
    "titre": "Le Faux Soir"
-  },
-  {
-   "tmdb_id": 943042,
-   "titre": "Le Grand jour du Lièvre"
   },
   {
    "tmdb_id": 185949,
@@ -2111,10 +1972,6 @@
    "titre": "Qui sera tué demain ?"
   },
   {
-   "tmdb_id": 32646,
-   "titre": "Safe"
-  },
-  {
    "tmdb_id": 144599,
    "titre": "Salut les Cubains"
   },
@@ -2171,10 +2028,6 @@
    "titre": "Un jeu dangereux"
   },
   {
-   "tmdb_id": 137,
-   "titre": "Un jour sans fin"
-  },
-  {
    "tmdb_id": 1496928,
    "titre": "Un Monde entre nous"
   },
@@ -2199,5 +2052,5 @@
    "titre": "Zébulon, le dragon"
   }
  ],
- "ids_a_l_affiche": ",22968,1300926,880,32117,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,1421967,11216,1568223,499,1666683,11299,1560309,157160,35642,13320,1170608,69605,12493,681985,219924,1603262,1216443,4978,1454699,1782614,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1137635,1585,152797,4935,28978,947493,1090025,943042,185949,137193,1777575,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,1637456,40641,265838,677558,1588900,1205520,1563891,936075,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,32646,144599,1423983,37724,1187326,103,1325734,1609274,1084244,1472431,1488459,262150,1430815,15244,1701371,137,1496928,884692,1078446,791523,1765072,570701,"
+ "ids_a_l_affiche": ",22968,1300926,880,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,1421967,11216,1568223,499,1666683,11299,1560309,157160,35642,13320,1170608,69605,12493,681985,219924,1603262,1216443,4978,1454699,1782614,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1137635,1585,152797,28978,947493,1090025,185949,137193,1777575,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,1637456,40641,265838,677558,1588900,1205520,1563891,936075,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,144599,1423983,37724,1187326,103,1325734,1609274,1084244,1472431,1488459,262150,1430815,15244,1701371,1496928,884692,1078446,791523,1765072,570701,"
 }

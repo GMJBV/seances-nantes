@@ -1,6 +1,6 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2027-01-02T15:24:19+01:00",
+ "mis_a_jour": "2027-01-02T19:08:14+01:00",
  "horizon": {
   "debut": "2027-01-02",
   "fin": "2027-01-15"
@@ -9,44 +9,44 @@
  "statut_sources": {
   "pathe_nantes": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 187,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 171,
    "erreur": null
   },
   "pathe_atlantis": {
    "statut": "echec_donnees_conservees",
    "derniere_reussite": "2026-12-30T20:20:16+01:00",
-   "nb_seances": 210,
+   "nb_seances": 191,
    "erreur": "P0667 2027-01-13 : film sans « movie »/« showtimes »"
   },
   "katorza": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 76,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 66,
    "erreur": null
   },
   "cineville_saint_sebastien": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 146,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 132,
    "erreur": null
   },
   "cine_pole_sud": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 182,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 166,
    "erreur": null
   },
   "grand_ecran_chapelle": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 98,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 88,
    "erreur": null
   },
   "cinematographe": {
    "statut": "ok",
-   "derniere_reussite": "2027-01-02T15:24:19+01:00",
-   "nb_seances": 163,
+   "derniere_reussite": "2027-01-02T19:08:14+01:00",
+   "nb_seances": 157,
    "erreur": null
   }
  },
@@ -144,19 +144,6 @@
    "seances": {
     "cineville_saint_sebastien": [
      {
-      "id": "e31f088eac06",
-      "debut": "2027-01-02T15:35:00+01:00",
-      "fin_estimee": "2027-01-02T17:26:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000004507&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:35"
-     },
-     {
       "id": "ac7cfe0e61ef",
       "debut": "2027-01-03T11:05:00+01:00",
       "fin_estimee": "2027-01-03T12:56:00+01:00",
@@ -197,19 +184,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "81dc7259f494",
-      "debut": "2027-01-02T16:00:00+01:00",
-      "fin_estimee": "2027-01-02T17:51:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004507&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:00"
-     },
      {
       "id": "868d53be8936",
       "debut": "2027-01-03T10:50:00+01:00",
@@ -335,32 +309,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "5b1fbc31d2b7",
-      "debut": "2027-01-02T15:50:00+01:00",
-      "fin_estimee": "2027-01-02T17:41:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172859/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "dcd14356c985",
-      "debut": "2027-01-02T18:15:00+01:00",
-      "fin_estimee": "2027-01-02T20:06:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172873/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "b2e8168360ad",
       "debut": "2027-01-03T10:30:00+01:00",
@@ -528,39 +476,6 @@
    }
   },
   {
-   "cle": "tmdb32117",
-   "tmdb_id": 32117,
-   "allocine_id": 8101,
-   "titre": "Aprile",
-   "titre_original": "Aprile",
-   "annee": 1998,
-   "duree_min": 78,
-   "date_sortie_fr": "1998-05-20",
-   "affiche": "https://image.tmdb.org/t/p/w342/o91KMDyn5hQWXUsdeGahn9WiDFS.jpg",
-   "synopsis": "Journal filmé qui commence le 28 mars 1994, le jour du resultat des éléctions où la droite a gagné, pour se terminer en août 1997, le jour du quarante-quatrième anniversaire de l'auteur. Pendant ce temps, le gouvernement a changé, un bébé est né, une comédie musicale est en gestation et un documentaire sur l'Italie est realisé...",
-   "letterboxd": "https://letterboxd.com/tmdb/32117/",
-   "a_seance_vo": true,
-   "seances": {
-    "cinematographe": [
-     {
-      "id": "6edeb2146231",
-      "debut": "2027-01-02T19:00:00+01:00",
-      "fin_estimee": "2027-01-02T20:33:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.8101&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=19:00"
-     }
-    ]
-   }
-  },
-  {
    "cle": "tmdb804370",
    "tmdb_id": 804370,
    "allocine_id": 317579,
@@ -610,19 +525,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "cb8a0588d004",
-      "debut": "2027-01-02T17:15:00+01:00",
-      "fin_estimee": "2027-01-02T18:56:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141799/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "043f99bf7c16",
       "debut": "2027-01-03T10:45:00+01:00",
@@ -756,32 +658,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "7e9d2e58c886",
-      "debut": "2027-01-02T15:30:00+01:00",
-      "fin_estimee": "2027-01-02T17:11:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:30"
-     },
-     {
-      "id": "9a6f6f15bbda",
-      "debut": "2027-01-02T17:45:00+01:00",
-      "fin_estimee": "2027-01-02T19:26:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:45"
-     },
-     {
       "id": "3cc939ace99e",
       "debut": "2027-01-02T19:40:00+01:00",
       "fin_estimee": "2027-01-02T21:21:00+01:00",
@@ -914,21 +790,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "b71f6c265ed7",
-      "debut": "2027-01-02T18:05:00+01:00",
-      "fin_estimee": "2027-01-02T19:46:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:05"
-     },
-     {
       "id": "88bb891d4e7e",
       "debut": "2027-01-02T20:10:00+01:00",
       "fin_estimee": "2027-01-02T21:51:00+01:00",
@@ -1046,36 +907,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "241c6cb8b1fa",
-      "debut": "2027-01-02T15:40:00+01:00",
-      "fin_estimee": "2027-01-02T17:21:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:40"
-     },
-     {
-      "id": "797850cd8813",
-      "debut": "2027-01-02T18:40:00+01:00",
-      "fin_estimee": "2027-01-02T20:21:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.313265&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:40"
-     },
-     {
       "id": "8838ef9f86f4",
       "debut": "2027-01-03T10:50:00+01:00",
       "fin_estimee": "2027-01-03T12:31:00+01:00",
@@ -1137,32 +968,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "2bffb355040a",
-      "debut": "2027-01-02T15:35:00+01:00",
-      "fin_estimee": "2027-01-02T17:16:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172857/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "e095a254ae92",
-      "debut": "2027-01-02T17:50:00+01:00",
-      "fin_estimee": "2027-01-02T19:31:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172867/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "7232e22d452e",
       "debut": "2027-01-02T20:00:00+01:00",
@@ -1381,45 +1186,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "0a48453a762a",
-      "debut": "2027-01-02T15:45:00+01:00",
-      "fin_estimee": "2027-01-02T18:45:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141846/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "6da7e71d94c7",
-      "debut": "2027-01-02T17:20:00+01:00",
-      "fin_estimee": "2027-01-02T20:20:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141833/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "2d246cec9de9",
-      "debut": "2027-01-02T18:50:00+01:00",
-      "fin_estimee": "2027-01-02T21:50:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141804/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "a451ebdb1e0d",
       "debut": "2027-01-02T20:45:00+01:00",
@@ -1656,19 +1422,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "928c5c4a095f",
-      "debut": "2027-01-02T16:15:00+01:00",
-      "fin_estimee": "2027-01-02T19:15:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:15"
-     },
      {
       "id": "b21199ab41d6",
       "debut": "2027-01-02T19:15:00+01:00",
@@ -1960,38 +1713,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "e5d1bdf7f097",
-      "debut": "2027-01-02T17:00:00+01:00",
-      "fin_estimee": "2027-01-02T20:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:00"
-     },
-     {
-      "id": "3bcd1570a5cb",
-      "debut": "2027-01-02T18:35:00+01:00",
-      "fin_estimee": "2027-01-02T21:35:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:35"
-     },
-     {
       "id": "e63fc9274ade",
       "debut": "2027-01-02T20:30:00+01:00",
       "fin_estimee": "2027-01-02T23:30:00+01:00",
@@ -2254,22 +1975,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "479a14c4c53a",
-      "debut": "2027-01-02T17:00:00+01:00",
-      "fin_estimee": "2027-01-02T20:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.269068&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:00"
-     },
-     {
       "id": "7340303c1f73",
       "debut": "2027-01-02T20:30:00+01:00",
       "fin_estimee": "2027-01-02T23:30:00+01:00",
@@ -2461,49 +2166,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "34f5f2225971",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T19:30:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172863/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "54f6372256f2",
-      "debut": "2027-01-02T17:45:00+01:00",
-      "fin_estimee": "2027-01-02T20:45:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "3D",
-       "4DX",
-       "Grand format"
-      ],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172866/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "bf934b3970a3",
-      "debut": "2027-01-02T18:00:00+01:00",
-      "fin_estimee": "2027-01-02T21:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172868/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "b72bde3d0ec1",
       "debut": "2027-01-02T19:50:00+01:00",
@@ -2932,32 +2594,6 @@
    "seances": {
     "cineville_saint_sebastien": [
      {
-      "id": "777c51d74832",
-      "debut": "2027-01-02T15:45:00+01:00",
-      "fin_estimee": "2027-01-02T17:30:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000031926&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:45"
-     },
-     {
-      "id": "b336a5d41247",
-      "debut": "2027-01-02T17:50:00+01:00",
-      "fin_estimee": "2027-01-02T19:35:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000031926&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:50"
-     },
-     {
       "id": "4f62eb9e23b9",
       "debut": "2027-01-02T21:00:00+01:00",
       "fin_estimee": "2027-01-02T22:45:00+01:00",
@@ -3141,21 +2777,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "52e1a8b3453a",
-      "debut": "2027-01-02T16:25:00+01:00",
-      "fin_estimee": "2027-01-02T18:10:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000031926&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:25"
-     },
      {
       "id": "c4a7bcec3a1a",
       "debut": "2027-01-02T20:05:00+01:00",
@@ -3350,21 +2971,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "babf79448b4b",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T17:55:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000031926&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:10"
-     },
-     {
       "id": "a5668626e2da",
       "debut": "2027-01-02T21:00:00+01:00",
       "fin_estimee": "2027-01-02T22:45:00+01:00",
@@ -3516,32 +3122,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "7384505e5c08",
-      "debut": "2027-01-02T16:00:00+01:00",
-      "fin_estimee": "2027-01-02T17:45:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172860/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "c4829ba7ee55",
-      "debut": "2027-01-02T18:15:00+01:00",
-      "fin_estimee": "2027-01-02T20:00:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172872/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "678104f1869d",
       "debut": "2027-01-02T20:25:00+01:00",
@@ -3776,19 +3356,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "0169d8535e28",
-      "debut": "2027-01-02T16:20:00+01:00",
-      "fin_estimee": "2027-01-02T18:18:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141851/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "d8c7feeda9ca",
       "debut": "2027-01-03T10:40:00+01:00",
       "fin_estimee": "2027-01-03T12:38:00+01:00",
@@ -3881,19 +3448,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "c4a11aa5547b",
-      "debut": "2027-01-02T17:25:00+01:00",
-      "fin_estimee": "2027-01-02T19:23:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:25"
-     },
      {
       "id": "227ea276e44f",
       "debut": "2027-01-02T19:40:00+01:00",
@@ -4001,47 +3555,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "e0f0c01aece3",
-      "debut": "2027-01-02T15:45:00+01:00",
-      "fin_estimee": "2027-01-02T17:43:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:45"
-     },
-     {
-      "id": "e828caa243a9",
-      "debut": "2027-01-02T17:50:00+01:00",
-      "fin_estimee": "2027-01-02T19:48:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:50"
-     },
-     {
-      "id": "1ff226bc5155",
-      "debut": "2027-01-02T19:05:00+01:00",
-      "fin_estimee": "2027-01-02T21:03:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=19:05"
-     },
-     {
       "id": "5f3121884497",
       "debut": "2027-01-03T10:50:00+01:00",
       "fin_estimee": "2027-01-03T12:48:00+01:00",
@@ -4139,21 +3652,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "527cd682f915",
-      "debut": "2027-01-02T16:20:00+01:00",
-      "fin_estimee": "2027-01-02T18:18:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.312529&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible,Internal.Data.AlmostSoldOut&perfd=20270102&perft=16:20"
-     },
-     {
       "id": "0f4847bc3f12",
       "debut": "2027-01-03T13:50:00+01:00",
       "fin_estimee": "2027-01-03T15:48:00+01:00",
@@ -4185,32 +3683,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "4844fa957ee8",
-      "debut": "2027-01-02T15:40:00+01:00",
-      "fin_estimee": "2027-01-02T17:38:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172858/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "f1afb00724f6",
-      "debut": "2027-01-02T18:00:00+01:00",
-      "fin_estimee": "2027-01-02T19:58:00+01:00",
-      "version": "VF",
-      "version_detail": "VF (SME)",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172869/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "c64cc7f76dfc",
       "debut": "2027-01-03T10:50:00+01:00",
@@ -4554,19 +4026,6 @@
    "seances": {
     "katorza": [
      {
-      "id": "7d37e604d265",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:15:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.319971&tags=Localization.Language.French,Format.Projection.Digital&perfd=20270102&perft=16:30"
-     },
-     {
       "id": "bc9a13abc9c1",
       "debut": "2027-01-03T11:15:00+01:00",
       "fin_estimee": "2027-01-03T13:00:00+01:00",
@@ -4610,32 +4069,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "855e32f08809",
-      "debut": "2027-01-02T15:55:00+01:00",
-      "fin_estimee": "2027-01-02T18:28:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141847/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "d32c0d30e15a",
-      "debut": "2027-01-02T18:35:00+01:00",
-      "fin_estimee": "2027-01-02T21:08:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141803/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "5c73552a1953",
       "debut": "2027-01-02T21:30:00+01:00",
@@ -4808,19 +4241,6 @@
     ],
     "katorza": [
      {
-      "id": "154d05a33952",
-      "debut": "2027-01-02T18:20:00+01:00",
-      "fin_estimee": "2027-01-02T20:53:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française (SME)",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.OpenCaption&perfd=20270102&perft=18:20"
-     },
-     {
       "id": "3b858669998f",
       "debut": "2027-01-02T21:00:00+01:00",
       "fin_estimee": "2027-01-02T23:33:00+01:00",
@@ -4952,32 +4372,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "c02bf9bfe66f",
-      "debut": "2027-01-02T16:15:00+01:00",
-      "fin_estimee": "2027-01-02T18:48:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:15"
-     },
-     {
-      "id": "5d4d0356326d",
-      "debut": "2027-01-02T18:45:00+01:00",
-      "fin_estimee": "2027-01-02T21:18:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:45"
-     },
      {
       "id": "2964635fa513",
       "debut": "2027-01-02T21:35:00+01:00",
@@ -5162,36 +4556,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "027466404bb6",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:43:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible,Internal.Data.AlmostSoldOut&perfd=20270102&perft=16:10"
-     },
-     {
-      "id": "f61062a5ae02",
-      "debut": "2027-01-02T19:00:00+01:00",
-      "fin_estimee": "2027-01-02T21:33:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=19:00"
-     },
      {
       "id": "e22a15807681",
       "debut": "2027-01-02T21:40:00+01:00",
@@ -5424,36 +4788,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "6d9ca11f55fb",
-      "debut": "2027-01-02T15:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:03:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:30"
-     },
-     {
-      "id": "bb1424907102",
-      "debut": "2027-01-02T18:10:00+01:00",
-      "fin_estimee": "2027-01-02T20:43:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.1000018371&tags=Localization.Language.French,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:10"
-     },
-     {
       "id": "f1e0a24cf5c6",
       "debut": "2027-01-02T21:00:00+01:00",
       "fin_estimee": "2027-01-02T23:33:00+01:00",
@@ -5622,19 +4956,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "e5c65626d6db",
-      "debut": "2027-01-02T17:15:00+01:00",
-      "fin_estimee": "2027-01-02T19:48:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172865/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "9082d8af1dd5",
       "debut": "2027-01-02T20:30:00+01:00",
@@ -6462,32 +5783,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "ebbaac07bb21",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:55:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141849/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "c5b0725f462c",
-      "debut": "2027-01-02T17:40:00+01:00",
-      "fin_estimee": "2027-01-02T20:25:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141801/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "bc3225bead83",
       "debut": "2027-01-02T19:30:00+01:00",
       "fin_estimee": "2027-01-02T22:15:00+01:00",
@@ -6737,19 +6032,6 @@
     ],
     "katorza": [
      {
-      "id": "431f9e2dbc6f",
-      "debut": "2027-01-02T17:00:00+01:00",
-      "fin_estimee": "2027-01-02T19:45:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.324508&tags=Localization.Version.Original,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:00"
-     },
-     {
       "id": "80f943c875a1",
       "debut": "2027-01-02T20:00:00+01:00",
       "fin_estimee": "2027-01-02T22:45:00+01:00",
@@ -6881,32 +6163,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "bfd8ee4a20f4",
-      "debut": "2027-01-02T16:15:00+01:00",
-      "fin_estimee": "2027-01-02T19:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:15"
-     },
-     {
-      "id": "15e20d781e01",
-      "debut": "2027-01-02T17:45:00+01:00",
-      "fin_estimee": "2027-01-02T20:30:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,BoostPos.XpEtLabels.Orium,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:45"
-     },
      {
       "id": "b79d056cd80f",
       "debut": "2027-01-02T19:55:00+01:00",
@@ -7143,36 +6399,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "466bd9ac3e30",
-      "debut": "2027-01-02T16:45:00+01:00",
-      "fin_estimee": "2027-01-02T19:30:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:45"
-     },
-     {
-      "id": "11c2b70b81b3",
-      "debut": "2027-01-02T18:15:00+01:00",
-      "fin_estimee": "2027-01-02T21:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:15"
-     },
      {
       "id": "7ce40062391f",
       "debut": "2027-01-02T20:15:00+01:00",
@@ -7437,21 +6663,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "3c464060af28",
-      "debut": "2027-01-02T17:40:00+01:00",
-      "fin_estimee": "2027-01-02T20:25:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.324508&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:40"
-     },
-     {
       "id": "d211cce7be9b",
       "debut": "2027-01-02T20:00:00+01:00",
       "fin_estimee": "2027-01-02T22:45:00+01:00",
@@ -7652,62 +6863,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "5bac778ae313",
-      "debut": "2027-01-02T15:40:00+01:00",
-      "fin_estimee": "2027-01-02T18:25:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "IMAX"
-      ],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172183/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "41713bc2a068",
-      "debut": "2027-01-02T16:35:00+01:00",
-      "fin_estimee": "2027-01-02T19:20:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172864/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "0825b4887c91",
-      "debut": "2027-01-02T18:15:00+01:00",
-      "fin_estimee": "2027-01-02T21:00:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172871/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "557c17c5dc42",
-      "debut": "2027-01-02T19:00:00+01:00",
-      "fin_estimee": "2027-01-02T21:45:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "IMAX"
-      ],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172191/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "24a600a439bb",
       "debut": "2027-01-02T20:00:00+01:00",
@@ -8564,19 +7719,6 @@
    "seances": {
     "katorza": [
      {
-      "id": "65c64727906d",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T17:38:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000052290&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:30"
-     },
-     {
       "id": "bfca274de742",
       "debut": "2027-01-03T10:45:00+01:00",
       "fin_estimee": "2027-01-03T11:53:00+01:00",
@@ -8607,19 +7749,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "2eaaffa851d2",
-      "debut": "2027-01-02T17:20:00+01:00",
-      "fin_estimee": "2027-01-02T20:14:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141800/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "05b0c21c2522",
       "debut": "2027-01-02T21:10:00+01:00",
@@ -8713,19 +7842,6 @@
      }
     ],
     "cineville_saint_sebastien": [
-     {
-      "id": "130bab36fb73",
-      "debut": "2027-01-02T17:45:00+01:00",
-      "fin_estimee": "2027-01-02T20:39:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=17:45"
-     },
      {
       "id": "6decab892d31",
       "debut": "2027-01-02T21:30:00+01:00",
@@ -8832,19 +7948,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "6b6a8c6f3dcb",
-      "debut": "2027-01-02T15:50:00+01:00",
-      "fin_estimee": "2027-01-02T18:44:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000004528&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:50"
-     },
      {
       "id": "a87d986ad07c",
       "debut": "2027-01-02T21:20:00+01:00",
@@ -9056,19 +8159,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "58c088607074",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:33:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141848/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "7295e9afed45",
       "debut": "2027-01-02T19:10:00+01:00",
       "fin_estimee": "2027-01-02T21:33:00+01:00",
@@ -9252,19 +8342,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "61030c4b127b",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:53:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000002678&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:30"
-     },
      {
       "id": "823d7278618c",
       "debut": "2027-01-02T19:15:00+01:00",
@@ -9457,19 +8534,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "e0ed192d8de8",
-      "debut": "2027-01-02T16:15:00+01:00",
-      "fin_estimee": "2027-01-02T18:38:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172861/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "db1c8da05ac4",
       "debut": "2027-01-02T19:10:00+01:00",
@@ -9763,21 +8827,6 @@
    "letterboxd": "https://letterboxd.com/tmdb/1455247/",
    "a_seance_vo": true,
    "seances": {
-    "katorza": [
-     {
-      "id": "42639db87e99",
-      "debut": "2027-01-02T18:25:00+01:00",
-      "fin_estimee": "2027-01-02T20:29:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000022460&tags=Localization.Version.Original,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:25"
-     }
-    ],
     "grand_ecran_chapelle": [
      {
       "id": "df55ea768a8b",
@@ -9907,32 +8956,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "8f49e83d1591",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141832/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
-      "id": "713e17e8c4fd",
-      "debut": "2027-01-02T19:00:00+01:00",
-      "fin_estimee": "2027-01-02T21:16:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141805/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "bef06d638545",
       "debut": "2027-01-02T21:45:00+01:00",
@@ -10118,32 +9141,6 @@
     ],
     "cineville_saint_sebastien": [
      {
-      "id": "0bbda6486d27",
-      "debut": "2027-01-02T16:15:00+01:00",
-      "fin_estimee": "2027-01-02T18:31:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:15"
-     },
-     {
-      "id": "3b4ebbe61849",
-      "debut": "2027-01-02T19:00:00+01:00",
-      "fin_estimee": "2027-01-02T21:16:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P4024&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=19:00"
-     },
-     {
       "id": "4bdd73344621",
       "debut": "2027-01-02T21:50:00+01:00",
       "fin_estimee": "2027-01-03T00:06:00+01:00",
@@ -10327,23 +9324,6 @@
      }
     ],
     "cine_pole_sud": [
-     {
-      "id": "41e17a1f89fc",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Dolby Atmos",
-       "4K",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Experience.DolbyAtmos,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:30"
-     },
      {
       "id": "e632af62846f",
       "debut": "2027-01-02T19:15:00+01:00",
@@ -10636,38 +9616,6 @@
     ],
     "grand_ecran_chapelle": [
      {
-      "id": "6e3737fc9e2a",
-      "debut": "2027-01-02T16:40:00+01:00",
-      "fin_estimee": "2027-01-02T18:56:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "4K",
-       "Fauteuils inclinables",
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Auditorium.Comfort.ElectricReclinerSeats,BoostPos.Son.SonImmersif,BoostPos.XpEtLabels.Cinemax,Format.Projection.4k,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:40"
-     },
-     {
-      "id": "5b332dae7ec5",
-      "debut": "2027-01-02T18:10:00+01:00",
-      "fin_estimee": "2027-01-02T20:26:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [
-       "Laser"
-      ],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=W4424&gid_entity=movie.movie._.274111&tags=Localization.Language.French,Showtime.Accessibility.Dubbed,Format.Projection.Digital,Format.Projection.Laser,Format.Sound.71,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:10"
-     },
-     {
       "id": "36cbcede53d7",
       "debut": "2027-01-02T21:00:00+01:00",
       "fin_estimee": "2027-01-02T23:16:00+01:00",
@@ -10821,19 +9769,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "0850ee4d755f",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:46:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172862/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "427f7d0c35ac",
       "debut": "2027-01-02T19:15:00+01:00",
@@ -11588,21 +10523,6 @@
    "seances": {
     "cinematographe": [
      {
-      "id": "dbf0d4e60337",
-      "debut": "2027-01-02T15:30:00+01:00",
-      "fin_estimee": "2027-01-02T17:27:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.71577&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=15:30"
-     },
-     {
       "id": "4a8dc9ac7904",
       "debut": "2027-01-03T13:45:00+01:00",
       "fin_estimee": "2027-01-03T15:42:00+01:00",
@@ -11741,19 +10661,6 @@
      }
     ],
     "katorza": [
-     {
-      "id": "371c03ac6a5d",
-      "debut": "2027-01-02T16:55:00+01:00",
-      "fin_estimee": "2027-01-02T19:45:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000024810&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20270102&perft=16:55"
-     },
      {
       "id": "57efbb9739f9",
       "debut": "2027-01-02T20:10:00+01:00",
@@ -12570,39 +11477,6 @@
    }
   },
   {
-   "cle": "tmdb4935",
-   "tmdb_id": 4935,
-   "allocine_id": 50409,
-   "titre": "Le Château ambulant",
-   "titre_original": "ハウルの動く城",
-   "annee": 2004,
-   "duree_min": 119,
-   "date_sortie_fr": "2005-01-12",
-   "affiche": "https://image.tmdb.org/t/p/w342/45PVXJUYfH6yIINcQKelQ0SJPvh.jpg",
-   "synopsis": "La jeune Sophie, âgée de 18 ans, travaille sans relâche dans la boutique de chapelier que tenait son père avant de mourir. Lors de l’une de ses rares sorties en ville, elle fait la connaissance de Hauru le Magicien. Celui‐ci est extrêmement séduisant, mais n’a pas beaucoup de caractère… Se méprenant sur leur relation, une sorcière jette un épouvantable sort sur Sophie et la transforme en vieille femme de 90 ans. Accablée, Sophie s’enfuit et erre dans les terres désolées. Par hasard, elle pénètre dans le Château Ambulant de Hauru et, cachant sa véritable identité, s’y fait engager comme femme de ménage. Cette « vieille dame » aussi mystérieuse que dynamique va bientôt redonner une nouvelle vie à l’ancienne demeure. Plus énergique que jamais, Sophie accomplit des miracles. Quel fabuleux destin l’attend  ? Et si son histoire avec Hauru n’en était qu’à son véritable commencement  ?",
-   "letterboxd": "https://letterboxd.com/tmdb/4935/",
-   "a_seance_vo": true,
-   "seances": {
-    "cinematographe": [
-     {
-      "id": "740f0d2465ae",
-      "debut": "2027-01-02T16:30:00+01:00",
-      "fin_estimee": "2027-01-02T18:44:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.50409&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=16:30"
-     }
-    ]
-   }
-  },
-  {
    "cle": "tmdb28978",
    "tmdb_id": 28978,
    "allocine_id": 2406,
@@ -12712,39 +11586,6 @@
       "formats": [],
       "cinepass": true,
       "reservation": "https://s.pathe.fr/en/V3070S172059/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     }
-    ]
-   }
-  },
-  {
-   "cle": "tmdb943042",
-   "tmdb_id": 943042,
-   "allocine_id": 299135,
-   "titre": "Le Grand jour du Lièvre",
-   "titre_original": "Le grand jour du lièvre",
-   "annee": 2020,
-   "duree_min": 48,
-   "date_sortie_fr": "2022-03-23",
-   "affiche": "https://image.tmdb.org/t/p/w342/9ANnTrU9PUtd88C2RlfbpClmH1Q.jpg",
-   "synopsis": "Programme de 4 films d’animations en marionnettes par les Studios AB.  Programme :  - Les Petits pois de Dace Rīdūze (2020, 14') : Huit petits pois profitent de la chaleur de leur cosse toute douillette. Mais un ver affamé vient perturber leur tranquillité !  - Le Grand jour du lièvre de Dace Rīdūze (2015, 10') : Pâques approche à grands pas. Toute la famille Lapin travaille dur afin que les œufs soient prêts à temps !  - Vaïkiki de Māris Brinkmanis (2017, 10 ') : Un soir dans une pâtisserie, une truffe au chocolat tombe de son étagère et atterrit dans une assiette de sucreries.  - Le Grain de poussière de Dace Rīdūze (2018, 13') : Dès qu’un petit garçon quitte sa chambre, des petits grains de poussière sortent de leur cachette et mènent la belle vie.",
-   "letterboxd": "https://letterboxd.com/tmdb/943042/",
-   "a_seance_vo": true,
-   "seances": {
-    "cinematographe": [
-     {
-      "id": "7754629ff796",
-      "debut": "2027-01-02T16:45:00+01:00",
-      "fin_estimee": "2027-01-02T17:48:00+01:00",
-      "version": "VO",
-      "version_detail": "Muet",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.299135&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=16:45"
      }
     ]
    }
@@ -13033,19 +11874,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "cee66bd6218f",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:08:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141850/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "823e3ed0fd40",
       "debut": "2027-01-02T19:15:00+01:00",
       "fin_estimee": "2027-01-02T21:13:00+01:00",
@@ -13190,19 +12018,6 @@
      }
     ],
     "katorza": [
-     {
-      "id": "7e027f6c8f6c",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:08:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000026193&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20270102&perft=16:10"
-     },
      {
       "id": "8afc4b6f18ec",
       "debut": "2027-01-02T20:40:00+01:00",
@@ -14160,19 +12975,6 @@
     ],
     "cine_pole_sud": [
      {
-      "id": "08ed28ace96d",
-      "debut": "2027-01-02T15:40:00+01:00",
-      "fin_estimee": "2027-01-02T17:32:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P5385&gid_entity=movie.movie._.1000036227&tags=Localization.Language.French,Format.Projection.Digital,Format.Sound.DolbyDigital,Showtime.Accessibility.Accessible&perfd=20270102&perft=15:40"
-     },
-     {
       "id": "7c7b663c15dd",
       "debut": "2027-01-02T22:10:00+01:00",
       "fin_estimee": "2027-01-03T00:02:00+01:00",
@@ -14439,19 +13241,6 @@
      }
     ],
     "katorza": [
-     {
-      "id": "fc11725a1c27",
-      "debut": "2027-01-02T18:10:00+01:00",
-      "fin_estimee": "2027-01-02T20:20:00+01:00",
-      "version": "VO",
-      "version_detail": "VO française",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000033622&tags=Localization.Language.French,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=18:10"
-     },
      {
       "id": "290c36951b51",
       "debut": "2027-01-03T11:00:00+01:00",
@@ -15561,39 +14350,6 @@
    }
   },
   {
-   "cle": "tmdb32646",
-   "tmdb_id": 32646,
-   "allocine_id": 12587,
-   "titre": "Safe",
-   "titre_original": "Safe",
-   "annee": 1995,
-   "duree_min": 118,
-   "date_sortie_fr": "1996-04-17",
-   "affiche": "https://image.tmdb.org/t/p/w342/tpWqk0ZfqABK49XAMMwD1OUwLZW.jpg",
-   "synopsis": "Carol White, une femme au foyer aisée et passive, partage son temps entre les séances d'aérobic, la cuisine et les achats pour sa maison. Son univers douillet bascule lorsqu'elle développe une allergie à ce qui l'entoure. En proie a la dépression, elle finit dans un inquiétant centre de traitement new-age.",
-   "letterboxd": "https://letterboxd.com/tmdb/32646/",
-   "a_seance_vo": true,
-   "seances": {
-    "cinematographe": [
-     {
-      "id": "c1553288ca60",
-      "debut": "2027-01-02T18:00:00+01:00",
-      "fin_estimee": "2027-01-02T20:13:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.12587&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=18:00"
-     }
-    ]
-   }
-  },
-  {
    "cle": "tmdb144599",
    "tmdb_id": 144599,
    "allocine_id": 1517,
@@ -15925,19 +14681,6 @@
    "seances": {
     "katorza": [
      {
-      "id": "9624cf3336f1",
-      "debut": "2027-01-02T18:15:00+01:00",
-      "fin_estimee": "2027-01-02T20:24:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000039482&tags=Localization.Version.Original,Format.Projection.Digital&perfd=20270102&perft=18:15"
-     },
-     {
       "id": "0135eb20eb42",
       "debut": "2027-01-03T18:15:00+01:00",
       "fin_estimee": "2027-01-03T20:24:00+01:00",
@@ -16267,39 +15010,6 @@
    }
   },
   {
-   "cle": "tmdb137",
-   "tmdb_id": 137,
-   "allocine_id": 8066,
-   "titre": "Un jour sans fin",
-   "titre_original": "Groundhog Day",
-   "annee": 1993,
-   "duree_min": 101,
-   "date_sortie_fr": "1993-07-28",
-   "affiche": "https://image.tmdb.org/t/p/w342/49ThJPqijvMmBCPuwVK2FDayi0N.jpg",
-   "synopsis": "Phil Connors, présentateur météo grincheux et arrogant, doit tourner un reportage sur la fête de la marmotte. Mais lorsqu'il se réveille le lendemain, il découvre avec stupeur que la date n'a pas changé et qu'il est condamné à revivre un par un les événements de la veille. Connors se voit dès lors obligé de faire face à la répétition infinie du Jour de la marmotte.",
-   "letterboxd": "https://letterboxd.com/tmdb/137/",
-   "a_seance_vo": true,
-   "seances": {
-    "cinematographe": [
-     {
-      "id": "4119e6004307",
-      "debut": "2027-01-02T17:45:00+01:00",
-      "fin_estimee": "2027-01-02T19:41:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [
-       "rediff"
-      ],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P1199&gid_entity=movie.movie._.8066&tags=Format.Projection.Digital,Localization.Version.Original,Format.Sound.Dolby71&perfd=20270102&perft=17:45"
-     }
-    ]
-   }
-  },
-  {
    "cle": "tmdb1496928",
    "tmdb_id": 1496928,
    "allocine_id": 1000036365,
@@ -16314,19 +15024,6 @@
    "a_seance_vo": true,
    "seances": {
     "katorza": [
-     {
-      "id": "54cc354e371c",
-      "debut": "2027-01-02T16:10:00+01:00",
-      "fin_estimee": "2027-01-02T18:22:00+01:00",
-      "version": "VO",
-      "version_detail": "VO",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": false,
-      "reservation": "https://relay.mvtx.us/ticketing/dbz?code_theater=P0052&gid_entity=movie.movie._.1000036365&tags=Localization.Version.Original,Format.Projection.Digital,Showtime.Accessibility.Accessible&perfd=20270102&perft=16:10"
-     },
      {
       "id": "049594e74b0e",
       "debut": "2027-01-03T11:05:00+01:00",
@@ -16605,19 +15302,6 @@
    "seances": {
     "pathe_nantes": [
      {
-      "id": "5b02c3419763",
-      "debut": "2027-01-02T18:30:00+01:00",
-      "fin_estimee": "2027-01-02T20:57:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141802/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
-     {
       "id": "f2478cb635f6",
       "debut": "2027-01-03T10:30:00+01:00",
       "fin_estimee": "2027-01-03T12:57:00+01:00",
@@ -16725,19 +15409,6 @@
      }
     ],
     "pathe_atlantis": [
-     {
-      "id": "804cc7e9d00d",
-      "debut": "2027-01-02T18:00:00+01:00",
-      "fin_estimee": "2027-01-02T20:27:00+01:00",
-      "version": "VF",
-      "version_detail": "VF",
-      "tranche": "soiree",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3070S172870/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "c74c68a9c45f",
       "debut": "2027-01-02T22:10:00+01:00",
@@ -16847,19 +15518,6 @@
    "a_seance_vo": true,
    "seances": {
     "pathe_nantes": [
-     {
-      "id": "ca9a8e1d3631",
-      "debut": "2027-01-02T17:05:00+01:00",
-      "fin_estimee": "2027-01-02T20:15:00+01:00",
-      "version": "VO",
-      "version_detail": "VOSTFR",
-      "tranche": "apres_midi",
-      "tags": [],
-      "evenement": null,
-      "formats": [],
-      "cinepass": true,
-      "reservation": "https://s.pathe.fr/en/V3343S141798/booking?utm_source=allocine&utm_medium=allocine&utm_campaign=partenaire-allocine&partenaire=allocine"
-     },
      {
       "id": "8542346d85dc",
       "debut": "2027-01-02T20:45:00+01:00",
@@ -17129,158 +15787,6 @@
  ],
  "seances_speciales": [
   {
-   "cle": "tmdb11293-cinematographe",
-   "tmdb_id": 11293,
-   "titre": "La Barbe à papa",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/11293/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "dbf0d4e60337",
-    "debut": "2027-01-02T15:30:00+01:00",
-    "fin_estimee": "2027-01-02T17:27:00+01:00",
-    "debut_texte": "sam. 02/01 15:30",
-    "fin_texte": "17:27",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 13:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 17:27\nSéance : sam. 02/01 15:30 (VO)\nAutres séances : dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
-  },
-  {
-   "cle": "tmdb4935-cinematographe",
-   "tmdb_id": 4935,
-   "titre": "Le Château ambulant",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/4935/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "740f0d2465ae",
-    "debut": "2027-01-02T16:30:00+01:00",
-    "fin_estimee": "2027-01-02T18:44:00+01:00",
-    "debut_texte": "sam. 02/01 16:30",
-    "fin_texte": "18:44",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 18:44\nSéance : sam. 02/01 16:30 (VO)\nClé : tmdb4935-cinematographe"
-  },
-  {
-   "cle": "tmdb943042-cinematographe",
-   "tmdb_id": 943042,
-   "titre": "Le Grand jour du Lièvre",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/943042/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "7754629ff796",
-    "debut": "2027-01-02T16:45:00+01:00",
-    "fin_estimee": "2027-01-02T17:48:00+01:00",
-    "debut_texte": "sam. 02/01 16:45",
-    "fin_texte": "17:48",
-    "version": "Muet"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 17:48\nSéance : sam. 02/01 16:45 (Muet)\nClé : tmdb943042-cinematographe"
-  },
-  {
-   "cle": "tmdb137-cinematographe",
-   "tmdb_id": 137,
-   "titre": "Un jour sans fin",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/137/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "4119e6004307",
-    "debut": "2027-01-02T17:45:00+01:00",
-    "fin_estimee": "2027-01-02T19:41:00+01:00",
-    "debut_texte": "sam. 02/01 17:45",
-    "fin_texte": "19:41",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 19:41\nSéance : sam. 02/01 17:45 (VO)\nClé : tmdb137-cinematographe"
-  },
-  {
-   "cle": "tmdb32646-cinematographe",
-   "tmdb_id": 32646,
-   "titre": "Safe",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/32646/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "c1553288ca60",
-    "debut": "2027-01-02T18:00:00+01:00",
-    "fin_estimee": "2027-01-02T20:13:00+01:00",
-    "debut_texte": "sam. 02/01 18:00",
-    "fin_texte": "20:13",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 20:13\nSéance : sam. 02/01 18:00 (VO)\nClé : tmdb32646-cinematographe"
-  },
-  {
-   "cle": "tmdb32117-cinematographe",
-   "tmdb_id": 32117,
-   "titre": "Aprile",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/32117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "6edeb2146231",
-    "debut": "2027-01-02T19:00:00+01:00",
-    "fin_estimee": "2027-01-02T20:33:00+01:00",
-    "debut_texte": "sam. 02/01 19:00",
-    "fin_texte": "20:33",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 20:33\nSéance : sam. 02/01 19:00 (VO)\nClé : tmdb32117-cinematographe"
-  },
-  {
    "cle": "tmdb28978-cinematographe",
    "tmdb_id": 28978,
    "titre": "Le Cirque",
@@ -17479,6 +15985,31 @@
    },
    "autres_seances": [],
    "notes": "Le Cinématographe — Fin estimée : 15:05\nSéance : dim. 03/01 13:30 (VO)\nClé : tmdb42943-cinematographe"
+  },
+  {
+   "cle": "tmdb11293-cinematographe",
+   "tmdb_id": 11293,
+   "titre": "La Barbe à papa",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/11293/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "4a8dc9ac7904",
+    "debut": "2027-01-03T13:45:00+01:00",
+    "fin_estimee": "2027-01-03T15:42:00+01:00",
+    "debut_texte": "dim. 03/01 13:45",
+    "fin_texte": "15:42",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 15:42\nSéance : dim. 03/01 13:45 (VO)\nClé : tmdb11293-cinematographe"
   },
   {
    "cle": "tmdb1585-cinematographe",
