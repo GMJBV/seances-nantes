@@ -1,161 +1,7 @@
 {
  "version_schema": 1,
- "mis_a_jour": "2027-01-01T20:42:00+01:00",
+ "mis_a_jour": "2027-01-02T15:24:19+01:00",
  "seances_speciales": [
-  {
-   "cle": "tmdb47620-cinematographe",
-   "tmdb_id": 47620,
-   "titre": "Poison",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47620/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "6784dc06cd92",
-    "debut": "2027-01-01T20:45:00+01:00",
-    "fin_estimee": "2027-01-01T22:25:00+01:00",
-    "debut_texte": "ven. 01/01 20:45",
-    "fin_texte": "22:25",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 16:45 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : ven. 01/01 20:45 (VO)\nAutres séances : dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
-  },
-  {
-   "cle": "tmdb1421903-cineville_saint_sebastien",
-   "tmdb_id": 1421903,
-   "titre": "Werwulf : La Bête Maudite",
-   "cinema": "cineville_saint_sebastien",
-   "cinema_nom": "Cinéville Saint-Sébastien",
-   "letterboxd": "https://letterboxd.com/tmdb/1421903/",
-   "tags": [
-    "#preview"
-   ],
-   "tags_noms": [
-    "preview"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "7e694dcdeff6",
-    "debut": "2027-01-01T22:00:00+01:00",
-    "fin_estimee": "2027-01-02T00:15:00+01:00",
-    "debut_texte": "ven. 01/01 22:00",
-    "fin_texte": "00:15",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Cinéville Saint-Sébastien — Fin estimée : 00:15\nSéance : ven. 01/01 22:00 (VO)\nClé : tmdb1421903-cineville_saint_sebastien"
-  },
-  {
-   "cle": "tmdb1421903-pathe_atlantis",
-   "tmdb_id": 1421903,
-   "titre": "Werwulf : La Bête Maudite",
-   "cinema": "pathe_atlantis",
-   "cinema_nom": "Pathé Atlantis",
-   "letterboxd": "https://letterboxd.com/tmdb/1421903/",
-   "tags": [
-    "#preview"
-   ],
-   "tags_noms": [
-    "preview"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "5a166cdc1401",
-    "debut": "2027-01-01T22:00:00+01:00",
-    "fin_estimee": "2027-01-02T00:15:00+01:00",
-    "debut_texte": "ven. 01/01 22:00",
-    "fin_texte": "00:15",
-    "version": "VF"
-   },
-   "autres_seances": [],
-   "notes": "Pathé Atlantis — Fin estimée : 00:15\nSéance : ven. 01/01 22:00 (VF)\nClé : tmdb1421903-pathe_atlantis"
-  },
-  {
-   "cle": "tmdb429-cinematographe",
-   "tmdb_id": 429,
-   "titre": "Le Bon, la brute et le truand",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/429/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "85d523b42e3a",
-    "debut": "2027-01-02T13:00:00+01:00",
-    "fin_estimee": "2027-01-02T15:56:00+01:00",
-    "debut_texte": "sam. 02/01 13:00",
-    "fin_texte": "15:56",
-    "version": "VO"
-   },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 15:56\nSéance : sam. 02/01 13:00 (VO)\nClé : tmdb429-cinematographe"
-  },
-  {
-   "cle": "tmdb893366-grand_ecran_chapelle",
-   "tmdb_id": 893366,
-   "titre": "Le Petit Nicolas - Qu’est-ce qu’on attend pour être heureux ?",
-   "cinema": "grand_ecran_chapelle",
-   "cinema_nom": "Grand Écran",
-   "letterboxd": "https://letterboxd.com/tmdb/893366/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "b45ab214d898",
-    "debut": "2027-01-02T13:45:00+01:00",
-    "fin_estimee": "2027-01-02T15:22:00+01:00",
-    "debut_texte": "sam. 02/01 13:45",
-    "fin_texte": "15:22",
-    "version": "VO française"
-   },
-   "autres_seances": [],
-   "notes": "Grand Écran — Fin estimée : 15:22\nSéance : sam. 02/01 13:45 (VO française)\nClé : tmdb893366-grand_ecran_chapelle"
-  },
-  {
-   "cle": "tmdb47117-cinematographe",
-   "tmdb_id": 47117,
-   "titre": "La Faille",
-   "cinema": "cinematographe",
-   "cinema_nom": "Le Cinématographe",
-   "letterboxd": "https://letterboxd.com/tmdb/47117/",
-   "tags": [
-    "#rediff"
-   ],
-   "tags_noms": [
-    "rediff"
-   ],
-   "evenement": null,
-   "prochaine": {
-    "id": "cc859552c710",
-    "debut": "2027-01-02T14:30:00+01:00",
-    "fin_estimee": "2027-01-02T16:35:00+01:00",
-    "debut_texte": "sam. 02/01 14:30",
-    "fin_texte": "16:35",
-    "version": "VO"
-   },
-   "autres_seances": [
-    "dim. 03/01 15:15 (VO)"
-   ],
-   "notes": "Le Cinématographe — Fin estimée : 16:35\nSéance : sam. 02/01 14:30 (VO)\nAutres séances : dim. 03/01 15:15 (VO)\nClé : tmdb47117-cinematographe"
-  },
   {
    "cle": "tmdb11293-cinematographe",
    "tmdb_id": 11293,
@@ -534,6 +380,56 @@
    "notes": "Le Cinématographe — Fin estimée : 16:31\nSéance : dim. 03/01 14:00 (VO)\nClé : tmdb1585-cinematographe"
   },
   {
+   "cle": "tmdb47117-cinematographe",
+   "tmdb_id": 47117,
+   "titre": "La Faille",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47117/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "5c0eec773746",
+    "debut": "2027-01-03T15:15:00+01:00",
+    "fin_estimee": "2027-01-03T17:20:00+01:00",
+    "debut_texte": "dim. 03/01 15:15",
+    "fin_texte": "17:20",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 17:20\nSéance : dim. 03/01 15:15 (VO)\nClé : tmdb47117-cinematographe"
+  },
+  {
+   "cle": "tmdb47620-cinematographe",
+   "tmdb_id": 47620,
+   "titre": "Poison",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/47620/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "203ee911b0dc",
+    "debut": "2027-01-03T16:45:00+01:00",
+    "fin_estimee": "2027-01-03T18:25:00+01:00",
+    "debut_texte": "dim. 03/01 16:45",
+    "fin_texte": "18:25",
+    "version": "VO"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 18:25\nSéance : dim. 03/01 16:45 (VO)\nClé : tmdb47620-cinematographe"
+  },
+  {
    "cle": "tmdb21135-cinematographe",
    "tmdb_id": 21135,
    "titre": "L'Eclipse",
@@ -869,9 +765,10 @@
     "ven. 08/01 14:30 (VO française)",
     "sam. 09/01 16:45 (VO française)",
     "dim. 10/01 18:45 (VO française)",
-    "mer. 13/01 14:30 (VO française)"
+    "mer. 13/01 14:30 (VO française)",
+    "ven. 15/01 20:45 (VO française)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 18:17\nSéance : lun. 04/01 16:30 (VO française)\nAutres séances : mar. 05/01 20:45 (VO française), ven. 08/01 14:30 (VO française), sam. 09/01 16:45 (VO française), dim. 10/01 18:45 (VO française), mer. 13/01 14:30 (VO française)\nClé : tmdb200011-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 18:17\nSéance : lun. 04/01 16:30 (VO française)\nAutres séances : mar. 05/01 20:45 (VO française), ven. 08/01 14:30 (VO française), sam. 09/01 16:45 (VO française), dim. 10/01 18:45 (VO française), mer. 13/01 14:30 (VO française), ven. 15/01 20:45 (VO française)\nClé : tmdb200011-cinematographe"
   },
   {
    "cle": "tmdb85942-cinematographe",
@@ -901,9 +798,10 @@
     "dim. 10/01 20:30 (VO)",
     "lun. 11/01 16:15 (VO)",
     "mar. 12/01 16:30 (VO)",
-    "jeu. 14/01 18:45 (VO)"
+    "jeu. 14/01 18:45 (VO)",
+    "ven. 15/01 21:00 (VO)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 20:22\nSéance : lun. 04/01 18:30 (VO)\nAutres séances : mar. 05/01 16:30 (VO), ven. 08/01 14:00 (VO), dim. 10/01 20:30 (VO), lun. 11/01 16:15 (VO), mar. 12/01 16:30 (VO), jeu. 14/01 18:45 (VO)\nClé : tmdb85942-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 20:22\nSéance : lun. 04/01 18:30 (VO)\nAutres séances : mar. 05/01 16:30 (VO), ven. 08/01 14:00 (VO), dim. 10/01 20:30 (VO), lun. 11/01 16:15 (VO), mar. 12/01 16:30 (VO), jeu. 14/01 18:45 (VO), ven. 15/01 21:00 (VO)\nClé : tmdb85942-cinematographe"
   },
   {
    "cle": "tmdb11171-cinematographe",
@@ -934,9 +832,10 @@
     "sam. 09/01 20:30 (VO)",
     "dim. 10/01 18:00 (VO)",
     "mar. 12/01 16:15 (VO)",
-    "mer. 13/01 13:45 (VO)"
+    "mer. 13/01 13:45 (VO)",
+    "ven. 15/01 13:45 (VO)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 22:15\nSéance : lun. 04/01 20:15 (VO)\nAutres séances : mar. 05/01 18:00 (VO), jeu. 07/01 14:00 (VO), ven. 08/01 16:15 (VO), sam. 09/01 20:30 (VO), dim. 10/01 18:00 (VO), mar. 12/01 16:15 (VO), mer. 13/01 13:45 (VO)\nClé : tmdb11171-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 22:15\nSéance : lun. 04/01 20:15 (VO)\nAutres séances : mar. 05/01 18:00 (VO), jeu. 07/01 14:00 (VO), ven. 08/01 16:15 (VO), sam. 09/01 20:30 (VO), dim. 10/01 18:00 (VO), mar. 12/01 16:15 (VO), mer. 13/01 13:45 (VO), ven. 15/01 13:45 (VO)\nClé : tmdb11171-cinematographe"
   },
   {
    "cle": "tmdb157160-cinematographe",
@@ -1050,9 +949,10 @@
    "autres_seances": [
     "jeu. 07/01 16:15 (VO française)",
     "lun. 11/01 20:30 (VO française)",
-    "mar. 12/01 18:45 (VO française)"
+    "mar. 12/01 18:45 (VO française)",
+    "ven. 15/01 17:00 (VO française)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 16:25\nSéance : mer. 06/01 14:30 (VO française)\nAutres séances : jeu. 07/01 16:15 (VO française), lun. 11/01 20:30 (VO française), mar. 12/01 18:45 (VO française)\nClé : tmdb42743-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 16:25\nSéance : mer. 06/01 14:30 (VO française)\nAutres séances : jeu. 07/01 16:15 (VO française), lun. 11/01 20:30 (VO française), mar. 12/01 18:45 (VO française), ven. 15/01 17:00 (VO française)\nClé : tmdb42743-cinematographe"
   },
   {
    "cle": "tmdb262150-cinematographe",
@@ -1136,9 +1036,10 @@
     "sam. 09/01 20:15 (VO)",
     "lun. 11/01 13:45 (VO)",
     "mer. 13/01 17:45 (VO)",
-    "jeu. 14/01 20:15 (VO)"
+    "jeu. 14/01 20:15 (VO)",
+    "ven. 15/01 17:45 (VO)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 20:08\nSéance : mer. 06/01 18:00 (VO)\nAutres séances : ven. 08/01 16:00 (VO), sam. 09/01 20:15 (VO), lun. 11/01 13:45 (VO), mer. 13/01 17:45 (VO), jeu. 14/01 20:15 (VO)\nClé : tmdb16958-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 20:08\nSéance : mer. 06/01 18:00 (VO)\nAutres séances : ven. 08/01 16:00 (VO), sam. 09/01 20:15 (VO), lun. 11/01 13:45 (VO), mer. 13/01 17:45 (VO), jeu. 14/01 20:15 (VO), ven. 15/01 17:45 (VO)\nClé : tmdb16958-cinematographe"
   },
   {
    "cle": "tmdb185949-cinematographe",
@@ -1271,8 +1172,10 @@
     "fin_texte": "20:30",
     "version": "VO française"
    },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 20:30\nSéance : jeu. 07/01 18:15 (VO française)\nClé : tmdb2433-cinematographe"
+   "autres_seances": [
+    "ven. 15/01 14:15 (VO française)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 20:30\nSéance : jeu. 07/01 18:15 (VO française)\nAutres séances : ven. 15/01 14:15 (VO française)\nClé : tmdb2433-cinematographe"
   },
   {
    "cle": "tmdb10764-pathe_nantes",
@@ -1405,9 +1308,10 @@
    "autres_seances": [
     "sam. 09/01 18:30 (VO française)",
     "lun. 11/01 18:15 (VO française)",
-    "mar. 12/01 20:30 (VO française)"
+    "mar. 12/01 20:30 (VO française)",
+    "ven. 15/01 16:45 (VO française)"
    ],
-   "notes": "Le Cinématographe — Fin estimée : 22:15\nSéance : ven. 08/01 20:30 (VO française)\nAutres séances : sam. 09/01 18:30 (VO française), lun. 11/01 18:15 (VO française), mar. 12/01 20:30 (VO française)\nClé : tmdb499-cinematographe"
+   "notes": "Le Cinématographe — Fin estimée : 22:15\nSéance : ven. 08/01 20:30 (VO française)\nAutres séances : sam. 09/01 18:30 (VO française), lun. 11/01 18:15 (VO française), mar. 12/01 20:30 (VO française), ven. 15/01 16:45 (VO française)\nClé : tmdb499-cinematographe"
   },
   {
    "cle": "tmdb11299-cineville_saint_sebastien",
@@ -1710,8 +1614,10 @@
     "fin_texte": "22:25",
     "version": "VO"
    },
-   "autres_seances": [],
-   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : mer. 13/01 20:30 (VO)\nClé : tmdb283723-cinematographe"
+   "autres_seances": [
+    "ven. 15/01 19:00 (VO)"
+   ],
+   "notes": "Le Cinématographe — Fin estimée : 22:25\nSéance : mer. 13/01 20:30 (VO)\nAutres séances : ven. 15/01 19:00 (VO)\nClé : tmdb283723-cinematographe"
   },
   {
    "cle": "tmdb37724-pathe_nantes",
@@ -1812,6 +1718,31 @@
    },
    "autres_seances": [],
    "notes": "Cinéville Saint-Sébastien — Fin estimée : 23:25\nOnly Session\nSéance : jeu. 14/01 21:15 (VO)\nClé : tmdb1603262-cineville_saint_sebastien"
+  },
+  {
+   "cle": "tmdb1137635-cinematographe",
+   "tmdb_id": 1137635,
+   "titre": "La Rivière",
+   "cinema": "cinematographe",
+   "cinema_nom": "Le Cinématographe",
+   "letterboxd": "https://letterboxd.com/tmdb/1137635/",
+   "tags": [
+    "#rediff"
+   ],
+   "tags_noms": [
+    "rediff"
+   ],
+   "evenement": null,
+   "prochaine": {
+    "id": "b4d87c162386",
+    "debut": "2027-01-15T20:15:00+01:00",
+    "fin_estimee": "2027-01-15T22:14:00+01:00",
+    "debut_texte": "ven. 15/01 20:15",
+    "fin_texte": "22:14",
+    "version": "VO française"
+   },
+   "autres_seances": [],
+   "notes": "Le Cinématographe — Fin estimée : 22:14\nSéance : ven. 15/01 20:15 (VO française)\nClé : tmdb1137635-cinematographe"
   }
  ],
  "a_l_affiche": [
@@ -1888,6 +1819,10 @@
    "titre": "Cowboy Bebop"
   },
   {
+   "tmdb_id": 1560309,
+   "titre": "De toutes les nuits, les amants"
+  },
+  {
    "tmdb_id": 157160,
    "titre": "Documenteur"
   },
@@ -1938,10 +1873,6 @@
   {
    "tmdb_id": 1782614,
    "titre": "Gruffalo, de père en fils"
-  },
-  {
-   "tmdb_id": 1510333,
-   "titre": "Hair, Paper, Water..."
   },
   {
    "tmdb_id": 1300968,
@@ -2028,16 +1959,16 @@
    "titre": "La Pointe Courte"
   },
   {
+   "tmdb_id": 1137635,
+   "titre": "La Rivière"
+  },
+  {
    "tmdb_id": 1585,
    "titre": "La Vie est belle"
   },
   {
    "tmdb_id": 152797,
    "titre": "Le Bel Indifférent"
-  },
-  {
-   "tmdb_id": 429,
-   "titre": "Le Bon, la brute et le truand"
   },
   {
    "tmdb_id": 4935,
@@ -2070,10 +2001,6 @@
   {
    "tmdb_id": 1777575,
    "titre": "Le Noël d'Ernest et Célestine"
-  },
-  {
-   "tmdb_id": 893366,
-   "titre": "Le Petit Nicolas - Qu’est-ce qu’on attend pour être heureux ?"
   },
   {
    "tmdb_id": 46326,
@@ -2138,6 +2065,10 @@
   {
    "tmdb_id": 1563891,
    "titre": "Mariage au goût d'orange"
+  },
+  {
+   "tmdb_id": 936075,
+   "titre": "Michael"
   },
   {
    "tmdb_id": 85942,
@@ -2256,10 +2187,6 @@
    "titre": "Violent Night 2"
   },
   {
-   "tmdb_id": 1421903,
-   "titre": "Werwulf : La Bête Maudite"
-  },
-  {
    "tmdb_id": 791523,
    "titre": "Wildwood : La Prophétie de la forêt"
   },
@@ -2272,5 +2199,5 @@
    "titre": "Zébulon, le dragon"
   }
  ],
- "ids_a_l_affiche": ",22968,1300926,880,32117,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,1421967,11216,1568223,499,1666683,11299,157160,35642,13320,1170608,69605,12493,681985,219924,1603262,1216443,4978,1454699,1782614,1510333,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1585,152797,429,4935,28978,947493,1090025,943042,185949,137193,1777575,893366,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,1637456,40641,265838,677558,1588900,1205520,1563891,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,32646,144599,1423983,37724,1187326,103,1325734,1609274,1084244,1472431,1488459,262150,1430815,15244,1701371,137,1496928,884692,1078446,1421903,791523,1765072,570701,"
+ "ids_a_l_affiche": ",22968,1300926,880,32117,804370,1084728,1003596,1552265,1538497,34474,1613021,1061821,1421967,11216,1568223,499,1666683,11299,1560309,157160,35642,13320,1170608,69605,12493,681985,219924,1603262,1216443,4978,1454699,1782614,1300968,1286656,1280486,41789,1455247,652837,1260649,1502759,1404684,21135,283723,200011,11293,1422041,272060,47117,10757,42943,284,313369,54436,1137635,1585,152797,4935,28978,947493,1090025,943042,185949,137193,1777575,46326,42743,1499546,2433,1737842,1449737,376810,656527,57399,1637456,40641,265838,677558,1588900,1205520,1563891,936075,85942,1731132,1461775,11171,1729224,47620,64758,16958,10764,99543,32646,144599,1423983,37724,1187326,103,1325734,1609274,1084244,1472431,1488459,262150,1430815,15244,1701371,137,1496928,884692,1078446,791523,1765072,570701,"
 }

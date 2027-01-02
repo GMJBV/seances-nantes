@@ -259,6 +259,13 @@
    "titre": "King",
    "tmdb_id": 1145110
   },
+  "1000039472": {
+   "le": "2027-01-02T15:24:19+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "De toutes les nuits, les amants",
+   "tmdb_id": 1560309
+  },
   "1000039482": {
    "le": "2026-12-21T17:48:59+01:00",
    "methode": "original+annee",
@@ -442,7 +449,7 @@
   },
   "122": {
    "candidats": [],
-   "le": "2026-12-26T15:06:07+01:00",
+   "le": "2027-01-02T15:24:19+01:00",
    "raison": "aucun résultat TMDB",
    "titre": "Avoir 20 ans dans les Aurès",
    "tmdb_id": null
@@ -720,6 +727,13 @@
    "titre": "Connaissance du monde : Corée du Sud, le pays du matin calme",
    "tmdb_id": null
   },
+  "279306": {
+   "le": "2027-01-02T15:24:19+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "Michael",
+   "tmdb_id": 936075
+  },
   "280118": {
    "le": "2026-12-24T15:47:43+01:00",
    "methode": "titre_seul",
@@ -852,6 +866,13 @@
    "score": 1.0,
    "titre": "Camembert",
    "tmdb_id": 1613021
+  },
+  "317133": {
+   "le": "2027-01-02T15:24:19+01:00",
+   "methode": "original+annee",
+   "score": 1.0,
+   "titre": "La Rivière",
+   "tmdb_id": 1137635
   },
   "317579": {
    "le": "2026-12-26T15:06:07+01:00",
@@ -1285,6 +1306,15 @@
    "titre": "Cowboy Bebop, le film",
    "titre_original": "カウボーイビバップ 天国の扉"
   },
+  "1137635": {
+   "affiche": "https://image.tmdb.org/t/p/w342/uEE6gyryqzShhIZ1ZBjwBp8JTvZ.jpg",
+   "date_sortie_fr": "2023-11-15",
+   "duree_min": 104,
+   "id": 1137635,
+   "synopsis": "Entre Pyrénées et Atlantique coulent des rivières puissantes qu’on appelle les gaves. Les champs de maïs les assoiffent, les barrages bloquent la circulation du saumon. L’activité humaine bouleverse le cycle de l’eau et la biodiversité de la rivière. Des hommes et des femmes tendent leur regard curieux et amoureux vers ce monde fascinant fait de beauté et de désastre.",
+   "titre": "La Rivière",
+   "titre_original": "La Rivière"
+  },
   "1145110": {
    "affiche": "https://image.tmdb.org/t/p/w342/ig2wp3Z937gFbfW5UjKaazsZwXE.jpg",
    "date_sortie_fr": "2026-12-24",
@@ -1698,6 +1728,15 @@
    "synopsis": "Pour apaiser des relations explosives, la France décide de prêter La Joconde, trésor ​ national, aux États-Unis. À bord du tout nouveau paquebot France, André Malraux, fantasque ministre de la ​ Culture missionné par De Gaulle, entame la traversée. Mais voilà, en plein milieu de l’Atlantique, le chef-d’œuvre disparaît. Il faut à tout prix éviter que la croisière ne vire à l’incident diplomatique mondial. La traversée s'annonce mouvementée.",
    "titre": "Avis de tempête",
    "titre_original": "Avis de tempête"
+  },
+  "1560309": {
+   "affiche": "https://image.tmdb.org/t/p/w342/30aOyR0ujZafWN1fs7bULZ2HJAx.jpg",
+   "date_sortie_fr": null,
+   "duree_min": 139,
+   "id": 1560309,
+   "synopsis": "Fuyuko mène une vie discrète et solitaire, rythmée par son travail de correctrice et quelques rares sorties avec une collègue extravertie. Sa rencontre fortuite avec un professeur de physique, avec qui elle partage une fascination pour la lumière, vient peu à peu bousculer ses habitudes. À son contact, Fuyuko commence à regarder le monde différemment, sort de son isolement et se confronte, pour la première fois, à ce qu’elle n’avait jamais osé vivre.",
+   "titre": "De toutes les nuits, les amants",
+   "titre_original": "すべて真夜中の恋人たち"
   },
   "1563891": {
    "affiche": "https://image.tmdb.org/t/p/w342/zxXlaXcxhDRaKzHEtUIO9rku1j3.jpg",
@@ -2400,6 +2439,15 @@
    "synopsis": "Penchés sur une large feuille blanche quelque part entre Montmartre et Saint-Germain-des-Prés, Jean-Jacques Sempé et René Goscinny donnent vie à un petit garçon rieur et malicieux, le Petit Nicolas. Entre camaraderie, disputes, bagarres, jeux, bêtises, et punitions à la pelle, Nicolas vit une enfance faite de joies et d’apprentissages. Au fil du récit, le garçon se glisse dans l’atelier de ses créateurs, et les interpelle avec drôlerie. Sempé et Goscinny lui raconteront leur rencontre, leur amitié, mais aussi leurs parcours, leurs secrets et leur enfance.",
    "titre": "Le Petit Nicolas - Qu'est-ce qu'on attend pour être heureux ?",
    "titre_original": "Le Petit Nicolas - Qu'est-ce qu'on attend pour être heureux ?"
+  },
+  "936075": {
+   "affiche": "https://image.tmdb.org/t/p/w342/2sDgNilJGVFpl1x4DMzYHjk0L0f.jpg",
+   "date_sortie_fr": "2026-04-22",
+   "duree_min": 127,
+   "id": 936075,
+   "synopsis": "Michael dresse le portrait cinématographique de la vie et de l’héritage de l’un des artistes les plus influents de notre époque.  Le film raconte l’histoire de Michael Jackson au-delà de la musique, depuis la découverte d’un talent hors du commun en tant que leader des Jackson Five, jusqu’à l’artiste visionnaire dont l’ambition créative a alimenté une quête incessante pour devenir le plus grand artiste au monde.  Mettant en lumière sa vie hors scène et ses performances les plus emblématiques de ses débuts en solo, le film offre au public une place au premier rang pour découvrir Michael Jackson comme jamais auparavant.",
+   "titre": "Michael",
+   "titre_original": "Michael"
   },
   "943042": {
    "affiche": "https://image.tmdb.org/t/p/w342/9ANnTrU9PUtd88C2RlfbpClmH1Q.jpg",
